@@ -4,7 +4,8 @@ Este inventário foi preparado a partir de `Atuação de Márcio Lobato — proj
 
 ## Como completar cada atividade
 
-- Coloque mapas, plantas, capturas de painéis e telas em `public/atividades/<slug>/`.
+- As 21 pastas de imagens já estão preparadas em `public/atividades/<slug>/`. Consulte o [guia das pastas e dos arquivos de cada atividade](GUIA_PASTA_ATIVIDADES.md) para localizar a pasta correta.
+- Coloque mapas, plantas, capturas de painéis e telas na pasta correspondente em `public/atividades/`.
 - Acrescente contexto e detalhes em `src/content/activities/<slug>.ts`, nos campos `papel`, `descricao` e, quando couber, `setorSolicitante`.
 - Ao registrar uma imagem, informe `src`, `alt`, `width` e `height`; a legenda é opcional. O caminho começa em `/atividades/<slug>/`.
 - Cada `.ts` contém o registro completo da atividade. Não há um segundo índice para editar: o projeto encontra os arquivos automaticamente.
