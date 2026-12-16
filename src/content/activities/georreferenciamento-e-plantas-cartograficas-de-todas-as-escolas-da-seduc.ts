@@ -5,9 +5,9 @@ const activity = {
   categoria: "cartografia",
   periodo: "2023–2025",
   atuacao: "execucao",
-  papel: "Georreferenciei as escolas da SEDUC e produzi as plantas cartográficas que alimentaram o Portal GEO.",
+  papel: "Georreferenciei as escolas da SEDUC, uma a uma, e produzi as plantas cartográficas que alimentaram o Portal GEO.",
   descricao:
-    "Rascunho: levantamento realizado escola por escola entre 2023 e 2025. As plantas cartográficas resultantes alimentaram o Portal GEO.",
+    "O levantamento foi realizado escola por escola entre 2023 e 2025 e constitui o projeto cartográfico mais extenso do período. As plantas resultantes alimentaram o Portal GEO.",
   imagens: [],
   destaque: true,
 } satisfies RascunhoAtividade;

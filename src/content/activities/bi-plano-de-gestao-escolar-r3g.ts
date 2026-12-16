@@ -7,7 +7,7 @@ const activity = {
   atuacao: "autoria",
   papel: "Criei o painel de acompanhamento das ações da SEDUC e dos cronogramas dos planos de gestão.",
   descricao:
-    "Rascunho: painel criado para o Núcleo de Inteligência e Gestão. Apresenta o status das ações da SEDUC, as etapas de execução e os cronogramas de entrega por tipo de plano.",
+    "O painel oferece uma visão integrada do andamento das ações da SEDUC, com quantitativos e status atualizados. Organiza os estágios de execução e os cronogramas de entrega por tipo de plano, com dados alimentados pelo Núcleo de Inteligência e Gestão.",
   itemRelatorio: "2.23",
   imagens: [],
   destaque: true,
