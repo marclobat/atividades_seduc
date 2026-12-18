@@ -22,4 +22,10 @@ export const perfil = {
   ],
   /** Endereço do currículo publicado, sem https:// */
   curriculo: "marcio-lobato.vercel.app",
+  /**
+   * Relatório formal, assinado no gov.br, em public/. Vai como está: regravar ou
+   * comprimir o PDF quebra a assinatura. O tamanho aparece no botão da capa e o
+   * verificador confere com o arquivo (em MB de 1.048.576 bytes, uma casa).
+   */
+  relatorioFormal: { arquivo: "/documentos/relatorio-de-atividades-marcio-lobato.pdf", tamanho: "3,7 MB" },
 };

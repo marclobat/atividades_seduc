@@ -204,3 +204,12 @@ Pedido do Márcio: a troca de tema já existia, mas o botão era só um ícone p
 - **Borda e nome do tema:** o botão (`.btn--tema`) leva borda em `--tinta-2` e o nome do tema para onde vai, "Escuro" com a lua ou "Claro" com o sol. Mede 36 px de altura com mouse e 44 × 44 px no toque. Abaixo de 640 px fica só o ícone, com a borda. O leitor de tela ouve "Usar o tema escuro" ou "Usar o tema claro".
 - **Sem piscar:** o ícone e o texto saem do CSS (variante `dark:`), pelo `data-theme` que o script do layout aplica antes da primeira pintura. O botão já chega certo no HTML e não troca de texto quando o React carrega. Com isso, o `TemaAlternar` não lê mais o tema com `useSyncExternalStore`: o clique lê o atributo na hora.
 - **Topo no celular de 360 px:** a barra transbordava e o botão encostava na borda da tela. Abaixo de 640 px, os espaços entre o nome, os links e o botão passaram a 12 px, e a margem lateral de 20 px voltou.
+
+## 12. Relatório formal assinado para baixar (18/12/2026)
+
+Pedido do Márcio: oferecer no site o relatório formal (25 páginas, no modelo de ata da SEDUC, assinado no gov.br), além do "Imprimir ou salvar em PDF", que imprime a própria página.
+
+- **Terceiro botão na capa:** "Relatório formal assinado · PDF, 3,7 MB", com borda, igual ao de imprimir. Abre o PDF numa aba nova, onde o navegador mostra, imprime e baixa. No computador, fica na linha de baixo dos outros dois. No celular, o tamanho desce para uma segunda linha dentro do botão. Na impressão do site o botão some, como os outros.
+- **PDF intocado:** o arquivo fica em `public/documentos/relatorio-de-atividades-marcio-lobato.pdf`, idêntico ao assinado (mesmo SHA-256). Regravar ou comprimir o PDF quebra a assinatura do gov.br.
+- **Endereço e tamanho em `perfil.relatorioFormal`** (`src/data/perfil.ts`).
+- **Verificador:** é a única exceção à regra "só WebP de atividade em `public/`". O verificador confere que o arquivo é PDF e que o tamanho anunciado no botão bate com o do arquivo, para o rótulo não ficar desatualizado quando o PDF for trocado.

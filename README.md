@@ -18,5 +18,6 @@ Relatório das atividades que Márcio Lobato, analista de dados, fez na SEDUC-AM
 - Atividades: `src/data/atividades.ts`. A ordem do arquivo é a ordem do site. Para acrescentar uma, inclua um objeto e ponha as imagens tratadas em `public/atividades/<slug>/` (com a `miniatura.webp` da folha do índice).
 - Título, apresentação e endereço do currículo: `src/data/perfil.ts`.
 - PDF: o botão "Imprimir ou salvar em PDF" da capa abre a impressão do navegador; as regras de `@media print` em `src/app/globals.css` cuidam das quebras de página.
+- Relatório formal assinado: `public/documentos/relatorio-de-atividades-marcio-lobato.pdf`, aberto pelo terceiro botão da capa. Para trocar, substitua o arquivo sem regravá-lo (regravar quebra a assinatura) e acerte `perfil.relatorioFormal.tamanho`; o `verificar` avisa se o tamanho não bater.
 - Texto entre colchetes, `[assim]`, é pendente: aparece destacado em desenvolvimento e some no build de produção.
 - Tudo em `public/` fica acessível por endereço. Originais, imagens sem tratamento e textos de trabalho ficam em `material/`.

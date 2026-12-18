@@ -1,3 +1,4 @@
+import { FileDown } from "lucide-react";
 import type { CSSProperties } from "react";
 
 import { BotaoImprimir } from "@/components/BotaoImprimir";
@@ -78,6 +79,19 @@ function Capa() {
                 </a>
               )}
               <BotaoImprimir />
+              {/* Abre numa aba nova, onde o navegador lê, imprime e baixa o PDF. */}
+              <a
+                href={perfil.relatorioFormal.arquivo}
+                target="_blank"
+                rel="noreferrer"
+                type="application/pdf"
+                className="btn btn--contorno max-sm:flex-wrap max-sm:gap-y-1 max-sm:whitespace-normal"
+              >
+                <FileDown className="size-4 shrink-0" aria-hidden="true" />
+                Relatório formal assinado
+                <span className="sr-only">, </span>
+                <span className="text-tinta-2">PDF, {perfil.relatorioFormal.tamanho}</span>
+              </a>
             </div>
           </div>
         </div>

@@ -13,7 +13,9 @@
  *   diferentes; atividade com imagem tem a miniatura do cartão;
  * - atividades relacionadas;
  * - nada sem tratamento em public/: só WebP dentro de public/atividades/<slug>/
- *   de uma atividade da lista, sem PNG, JPG, markdown nem pastas soltas;
+ *   de uma atividade da lista, sem PNG, JPG, markdown nem pastas soltas; a
+ *   única exceção é o relatório formal assinado (perfil.relatorioFormal), que
+ *   precisa ser PDF e ter o tamanho que o botão da capa anuncia;
  * - pontuação: aspas e apóstrofos retos, " - " no lugar de travessão, "...",
  *   hífen em intervalo de anos, espaço duplo, colchete sem fechar.
  *
@@ -197,8 +199,23 @@ const usados = new Set(
     (a.imagens ?? []).length ? [...a.imagens.map((i) => i.src), `/atividades/${a.slug}/miniatura.webp`] : [],
   ),
 );
+// A única exceção: o relatório formal assinado (perfil.relatorioFormal), um PDF
+// que vai como está. Confere que é PDF e que o tamanho do botão bate com o arquivo.
+const formal = perfil.relatorioFormal;
+const ondeFormal = "perfil.ts › perfil.relatorioFormal";
+if (!existsSync(arquivo(formal.arquivo))) {
+  erro(ondeFormal, `arquivo não existe: public${formal.arquivo}`);
+} else {
+  const bytes = readFileSync(arquivo(formal.arquivo));
+  if (bytes.subarray(0, 5).toString("latin1") !== "%PDF-") erro(ondeFormal, `public${formal.arquivo} não é um PDF`);
+  const real = `${(bytes.length / 1048576).toFixed(1).replace(".", ",")} MB`;
+  if (formal.tamanho !== real)
+    erro(ondeFormal, `o botão diz ${formal.tamanho}, mas public${formal.arquivo} tem ${real}: corrija o tamanho`);
+}
+
 for (const caminho of arquivosEm(join(raiz, "public"))) {
   const servido = `/${relative(join(raiz, "public"), caminho).split("\\").join("/")}`;
+  if (servido === formal.arquivo) continue;
   if (!servido.startsWith("/atividades/"))
     erro(`public${servido}`, "arquivo fora de public/atividades/: tudo em public/ fica acessível por endereço");
   else if (!servido.endsWith(".webp"))
