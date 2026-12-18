@@ -351,7 +351,7 @@
     min-height: 64px;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
+    gap: 12px;
   }
   .topo__marca {
     font-family: var(--font-display);
@@ -359,9 +359,10 @@
     font-size: var(--text-corpo);
     white-space: nowrap;
   }
+  /* No celular de 360 px, o nome, o índice, o currículo e o tema cabem com 12 px entre eles. */
   .topo__nav {
     display: flex;
-    gap: 16px;
+    gap: 12px;
     white-space: nowrap;
     font-family: var(--font-mono);
     font-size: var(--text-legenda);
@@ -369,6 +370,9 @@
   }
 
   @media (min-width: 640px) {
+    .topo__barra {
+      gap: 16px;
+    }
     .topo__nav {
       gap: 24px;
     }
@@ -404,11 +408,24 @@
     border-color: var(--tinta);
     color: var(--tinta);
   }
-  /* No toque, o alvo mínimo de 44 px (tema, menu, fechar). */
+  /* Tema, no topo: borda e nome do tema para ninguém deixar de ver, mais baixo
+     que os outros botões para caber na barra. No celular, só o ícone. */
+  .btn--tema {
+    min-height: 36px;
+    gap: 8px;
+    padding: 0 12px;
+    border-color: var(--tinta-2);
+    color: var(--tinta);
+  }
+  /* No toque, o alvo mínimo de 44 px (tema, fechar). */
   @media (pointer: coarse) {
     .btn--icone {
       min-height: 44px;
       width: 44px;
+    }
+    .btn--tema {
+      min-height: 44px;
+      min-width: 44px;
     }
   }
   @media (hover: hover) and (pointer: fine) {
@@ -419,7 +436,8 @@
       background: var(--verde-hover);
     }
     .btn--contorno:hover,
-    .btn--icone:hover {
+    .btn--icone:hover,
+    .btn--tema:hover {
       background: color-mix(in srgb, var(--tinta) 6%, transparent);
       border-color: var(--tinta);
     }

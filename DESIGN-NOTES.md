@@ -196,3 +196,11 @@ Pedido do Márcio: deixar claro que são as atividades que ele fez, no tempo em 
   - O cabeçalho da frente fecha com um fio inteiro na cor dela, e a primeira atividade não repete o fio.
 - **Pranchas:** a moldura é sempre 4:3, com a imagem inteira dentro (print de celular, login ou painel), e as figuras de uma linha têm a mesma altura. Com quatro pranchas, a grade fica em 2 × 2.
 - Assim, a seção 9 fica atualizada em dois pontos: o fio verde de "O que eu fiz" e o rótulo "Atividade 14 · Autoria · Em uso" saíram.
+
+## 11. Botão de tema visível (18/12/2026)
+
+Pedido do Márcio: a troca de tema já existia, mas o botão era só um ícone pequeno, sem borda, fácil de passar despercebido.
+
+- **Borda e nome do tema:** o botão (`.btn--tema`) leva borda em `--tinta-2` e o nome do tema para onde vai, "Escuro" com a lua ou "Claro" com o sol. Mede 36 px de altura com mouse e 44 × 44 px no toque. Abaixo de 640 px fica só o ícone, com a borda. O leitor de tela ouve "Usar o tema escuro" ou "Usar o tema claro".
+- **Sem piscar:** o ícone e o texto saem do CSS (variante `dark:`), pelo `data-theme` que o script do layout aplica antes da primeira pintura. O botão já chega certo no HTML e não troca de texto quando o React carrega. Com isso, o `TemaAlternar` não lê mais o tema com `useSyncExternalStore`: o clique lê o atributo na hora.
+- **Topo no celular de 360 px:** a barra transbordava e o botão encostava na borda da tela. Abaixo de 640 px, os espaços entre o nome, os links e o botão passaram a 12 px, e a margem lateral de 20 px voltou.

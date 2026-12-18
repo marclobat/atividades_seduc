@@ -20,7 +20,7 @@ export function Cabecalho() {
         <a href="#inicio" className="topo__marca inline-flex min-h-11 items-center">
           {perfil.nome}
         </a>
-        <div className="flex items-center gap-5 sm:gap-6">
+        <div className="flex items-center gap-3 sm:gap-6">
           <nav aria-label="Relatório" className="topo__nav flex">
             <a href="#indice" className="link">
               Índice
