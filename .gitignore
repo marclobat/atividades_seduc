@@ -43,3 +43,6 @@ next-env.d.ts
 
 # Gerado automaticamente a partir dos arquivos de atividades
 /src/content/activities.generated.ts
+
+# capturas de tela (npm run capturas)
+/capturas/

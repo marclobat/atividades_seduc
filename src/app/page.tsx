@@ -1,87 +1,126 @@
-import { activities } from "@/content";
-import { CATEGORIAS, TIPOS_ATUACAO } from "@/content/types";
+import type { CSSProperties } from "react";
 
-const categoryLabels = {
-  sistemas: "Sistemas",
-  geoprocessamento: "Geoprocessamento",
-  bi: "Business Intelligence",
-  cartografia: "Cartografia",
-} as const;
+import { BotaoImprimir } from "@/components/BotaoImprimir";
+import { Cabecalho } from "@/components/Cabecalho";
+import { FolhaAtividade } from "@/components/FolhaAtividade";
+import { Pendencias } from "@/components/Pendencias";
+import { QuadroDeArticulacao } from "@/components/QuadroDeArticulacao";
+import { QuadroGeral } from "@/components/QuadroGeral";
+import { RelevoInteiro } from "@/components/Relevo";
+import { Rodape } from "@/components/Rodape";
+import { Texto } from "@/components/Texto";
+import { atividades, atividadesEmCurso, ehPropria, frentes } from "@/data/atividades";
+import { perfil } from "@/data/perfil";
+import { linkDoCurriculo } from "@/lib/links";
 
-const activityLabels = {
-  autoria: "Autoria",
-  execucao: "Execução",
-  participacao: "Participação",
-  manutencao: "Manutenção",
-  apoio: "Apoio",
-} as const;
+/*
+ * O relatório inteiro numa página: a capa com o quadro de articulação (o
+ * índice, como o de uma série de cartas), as atividades em sequência, já
+ * abertas, agrupadas por frente de trabalho, e o quadro geral em tabela.
+ * Identidade do currículo (papel, tinta, verde, ocre, gratícula e curvas de
+ * nível), montada como relatório para o diretor.
+ */
 
-export default function Home() {
-  const categoryCounts = CATEGORIAS.map((category) => ({
-    category,
-    count: activities.filter((activity) => activity.categoria === category).length,
-  }));
+/** O primeiro print com dados fictícios leva o aviso inteiro; os demais, o curto. */
+const primeiraFicticia = atividades.find((a) => a.imagens?.some((i) => i.ficticia))?.slug;
 
+/**
+ * A margem da capa, como o rodapé de uma carta: os números do relatório numa
+ * linha, contados a partir das atividades.
+ */
+function Margem() {
+  const itens: [number, string][] = [
+    [atividades.length, "atividades"],
+    [atividades.filter(ehPropria).length, "de autoria ou execução minha"],
+    [atividadesEmCurso().length, "seguem em 2027"],
+    [frentes.length, "frentes"],
+  ];
   return (
-    <main className="mx-auto min-h-screen w-full max-w-5xl px-6 py-12 text-slate-900 sm:px-10">
-      <header className="border-b border-slate-200 pb-8">
-        <p className="text-sm font-semibold uppercase tracking-[0.12em] text-blue-900">
-          SEDUC-AM · GETAG / DETIN
-        </p>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-          Márcio Victor Neves Lobato
-        </h1>
-        <p className="mt-3 max-w-2xl text-lg leading-7 text-slate-700">
-          Portfólio de atividades em geoprocessamento, cartografia, Business Intelligence e sistemas.
-        </p>
-      </header>
+    <ul className="capa__margem" aria-label="O relatório em números">
+      {itens.map(([n, rotulo]) => (
+        <li key={rotulo}>
+          <span className="capa__margem-num">{n}</span> {rotulo}
+        </li>
+      ))}
+    </ul>
+  );
+}
 
-      <section className="mt-8" aria-labelledby="contagem-titulo">
-        <h2 id="contagem-titulo" className="text-lg font-semibold">
-          Atividades por categoria
-        </h2>
-        <ul className="mt-3 flex flex-wrap gap-3">
-          {categoryCounts.map(({ category, count }) => (
-            <li
-              className="rounded border border-slate-200 bg-white px-4 py-3 text-sm"
-              key={category}
-            >
-              <span className="font-medium">{categoryLabels[category]}</span>
-              <span className="ml-2 text-slate-600">{count}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-10" aria-labelledby="exemplos-titulo">
-        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-3">
-          <h2 id="exemplos-titulo" className="text-xl font-semibold">
-            Atividades de exemplo
-          </h2>
-          <p className="text-sm text-slate-600">{activities.length} registros carregados</p>
+function Capa() {
+  const curriculo = linkDoCurriculo();
+  return (
+    <section aria-labelledby="titulo" id="inicio" className="graticula relative overflow-hidden" data-enter>
+      <RelevoInteiro className="relevo-fundo text-[var(--relevo)] opacity-40" />
+      <div className="wrap relative pb-bloco pt-abertura">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,460px)] lg:items-end lg:gap-14">
+          <div className="min-w-0">
+            <h1 id="titulo" className="titulo-display capa__titulo" data-entra>
+              {perfil.titulo}
+            </h1>
+            <p className="mt-5 text-corpo font-medium" data-entra style={{ "--i": 1 } as CSSProperties}>
+              Relatório de {perfil.nome}, {perfil.cargo.toLowerCase()} na {perfil.setor}.{" "}
+              <span className="font-normal text-tinta-2">{perfil.chamada}</span>
+            </p>
+            <div data-entra style={{ "--i": 1 } as CSSProperties}>
+              <Margem />
+            </div>
+          </div>
+          <div className="min-w-0" data-entra style={{ "--i": 2 } as CSSProperties}>
+            {perfil.apresentacao.map((p) => (
+              <p key={p} className="mb-3 max-w-medida text-corpo-p text-tinta-2 last:mb-0">
+                <Texto>{p}</Texto>
+              </p>
+            ))}
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              {curriculo && (
+                <a href={curriculo} target="_blank" rel="noreferrer" className="btn btn--cheio">
+                  Ver o currículo
+                </a>
+              )}
+              <BotaoImprimir />
+            </div>
+          </div>
         </div>
-        <ul className="divide-y divide-slate-200">
-          {activities.map((activity) => (
-            <li className="grid gap-3 py-5 sm:grid-cols-[1fr_auto] sm:items-start" key={activity.slug}>
-              <div>
-                <h3 className="text-lg font-semibold">{activity.titulo}</h3>
-                <p className="mt-1 max-w-3xl leading-6 text-slate-700">{activity.papel}</p>
-                <p className="mt-2 text-sm text-slate-600">
-                  {categoryLabels[activity.categoria]} · {activityLabels[activity.atuacao]}
-                  {activity.itemRelatorio ? ` · Item ${activity.itemRelatorio}` : ""}
-                </p>
-              </div>
-              <span className="w-fit rounded bg-slate-100 px-3 py-1 text-sm font-medium text-slate-800">
-                {activity.periodo}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </section>
 
-      <p className="mt-8 border-t border-slate-200 pt-4 text-sm text-slate-600">
-        Tipos de atuação disponíveis: {TIPOS_ATUACAO.map((type) => activityLabels[type]).join(", ")}.
-      </p>
-    </main>
+        <div className="mt-bloco" data-entra style={{ "--i": 3 } as CSSProperties}>
+          <QuadroDeArticulacao />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default function Relatorio() {
+  return (
+    <>
+      <Cabecalho />
+      <main id="conteudo">
+        <Capa />
+        {frentes.map((f) => {
+          const daFrente = atividades.filter((a) => a.frente === f.id);
+          return (
+            <section key={f.id} id={`frente-${f.id}`} aria-labelledby={`frente-${f.id}-titulo`} className="parte" data-area={f.id}>
+              <div className="wrap">
+                <header className="parte__cabeca">
+                  <h2 id={`frente-${f.id}-titulo`} className="titulo-display parte__titulo">
+                    <span className="amostra" aria-hidden="true" />
+                    {f.nome}
+                  </h2>
+                  <p className="parte__texto">
+                    {f.descricao} {daFrente.length} atividades.
+                  </p>
+                </header>
+                {daFrente.map((a) => (
+                  <FolhaAtividade key={a.slug} atividade={a} avisoCompleto={a.slug === primeiraFicticia} />
+                ))}
+              </div>
+            </section>
+          );
+        })}
+        <QuadroGeral />
+      </main>
+      <Rodape />
+      <Pendencias />
+    </>
   );
 }

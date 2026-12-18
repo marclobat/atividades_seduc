@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Atividades que fiz na SEDUC-AM
 
-## Getting Started
+Relatório das atividades que Márcio Lobato, analista de dados, fez na SEDUC-AM (GETAG/DETIN) desde que entrou, em 2023, numa página só, para mandar à direção: a capa com o link para o currículo e o índice das atividades (desenhado como o quadro de articulação de uma série de cartas), as 24 atividades em sequência, agrupadas em quatro frentes (base geográfica das escolas, mapas e plantas, painéis de gestão e sistemas), e o quadro geral em tabela. Cada atividade tem a âncora `#<slug>`. Usa a identidade do currículo (`curriculo_marcio_lobato`) num layout próprio de relatório; ver [DESIGN-NOTES.md](DESIGN-NOTES.md) e [documentacao/PLANO-DE-IMPLEMENTACAO.md](documentacao/PLANO-DE-IMPLEMENTACAO.md).
 
-First, run the development server:
+## Comandos
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+| Comando | O que faz |
+| --- | --- |
+| `npm run dev` | Servidor de desenvolvimento (campos pendentes aparecem destacados) |
+| `npm run build` | Confere o conteúdo (`verificar`) e gera o site |
+| `npm run start` | Serve o build |
+| `npm run lint` / `npm run typecheck` | ESLint e TypeScript |
+| `npm run verificar` | Campos, imagens, relacionadas, pontuação e nada sem tratamento em `public/` |
+| `npm run capturas` | Fotografa a página a 390, 768 e 1440 px, nos dois temas, e gera `capturas/relatorio.pdf` (com o site no ar) |
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Conteúdo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Atividades: `src/data/atividades.ts`. A ordem do arquivo é a ordem do site. Para acrescentar uma, inclua um objeto e ponha as imagens tratadas em `public/atividades/<slug>/` (com a `miniatura.webp` da folha do índice).
+- Título, apresentação e endereço do currículo: `src/data/perfil.ts`.
+- PDF: o botão "Imprimir ou salvar em PDF" da capa abre a impressão do navegador; as regras de `@media print` em `src/app/globals.css` cuidam das quebras de página.
+- Texto entre colchetes, `[assim]`, é pendente: aparece destacado em desenvolvimento e some no build de produção.
+- Tudo em `public/` fica acessível por endereço. Originais, imagens sem tratamento e textos de trabalho ficam em `material/`.

@@ -149,3 +149,50 @@ Mobile primeiro. Pontos de quebra do Tailwind: 640 (`sm`: duas colunas, margem d
 **Candidatos para a proposta:** a descida de mapas (`DescidaDeMapas`) e o mapa do Amazonas (`MapaAmazonas`), que mostram a escala do trabalho, do estado à escola.
 
 **Obrigatório e novo aqui:** `noindex` (`robots: { index: false, follow: false }` nos metadados e `robots.ts` com `disallow: /`); `next/image` com `alt` descritivo; ESLint sem erros; projeto Vercel separado.
+
+## 7. Diferenças registradas na implementação (18/12/2026)
+
+- **TypeScript 5.9, e não 7.** O `typescript-eslint`, usado pelo `eslint-config-next`, aceita só TypeScript abaixo de 6.1. O `tsconfig.json` é o mesmo do currículo.
+- **Imagens com `next/image`.** O otimizador do Next gera as versões menores, então não há arquivos `-800.webp`; a folha do índice usa a `miniatura.webp`. O Visor continua com `<img>`, porque troca a imagem ao abrir e aproxima com `transform`.
+- **Ferramentas só com o nome**, sem logo (`ChipFerramenta` simplificado; o CSS dos logos saiu).
+- **Descida de mapas fora**, por enquanto (era opcional na proposta). O CSS dela saiu; a escala viva do Visor virou `.visor__escala`.
+- **Quatro frentes no lugar das quatro áreas**, com os mesmos tons: base geográfica (verde), mapas e plantas (lilás), painéis (azul), sistemas (areia).
+- **Quadro geral em tabela** (`.tabela--blocos`, que vira blocos no celular) e `@media print`.
+
+## 8. De cópia do currículo para relatório (18/12/2026)
+
+A primeira versão repetia a página inicial do currículo (abertura com o nome, destaques, em andamento, contato e uma página por atividade). O site passou a ser um relatório para a direção, numa página só, com a mesma identidade e um layout próprio:
+
+- **Uma rota.** Saíram as páginas `/atividades/<slug>`; cada atividade é um bloco com a âncora `#<slug>`.
+- **Capa:** título, autoria, dois parágrafos de apresentação, "Ver o currículo" e "Imprimir ou salvar em PDF".
+- **Quadro de articulação** (`QuadroDeArticulacao`): o índice desenhado como o de uma série de cartas. As 24 atividades são folhas numeradas, encostadas umas nas outras, numa faixa por frente; cada folha mostra a miniatura ou, sem imagem, um trecho das curvas de nível. É o elemento marcante da página.
+- **Atividade** (`FolhaAtividade`): a ficha (período, atuação, situação, item do relatório, setor, ferramentas e atividades ligadas) numa coluna fixa à esquerda a partir de 1024 px e, ao lado, título, resumo, figura, "O que é", "O que eu fiz", "Entregas", "O que segue em 2027" e as pranchas. As figuras levam o número da atividade (Fig. 10.3).
+- **Atividade sem imagem não tem figura.** O mapa do Amazonas repetido em 13 atividades não dizia nada ao leitor; saiu, com os dados dele.
+- **Pouco movimento:** só a entrada da capa. Saíram a revelação na rolagem e o topo que recolhe.
+- **Impressão:** cada frente e o quadro geral começam em página nova; figura, ficha e linha da tabela não quebram; a ficha vira duas colunas.
+- **Saíram:** cartões, mosaico de destaques, filtros, navegação do celular, gaveta, convite, faixa verde, selos, `LinkRotulo`, `Escala`, `CabecaSecao`, `Revelar`, `MapaAmazonas` e o campo `destaque` dos dados.
+
+## 9. O que é meu e o que foi participação (18/12/2026)
+
+O relatório tratava as 24 atividades do mesmo jeito: a atuação só aparecia na ficha. Para o diretor ver de cara o que é do Márcio, sem mudar dados, ordem nem layout, tudo calculado a partir de `atuacao`, `situacao` e `periodo` (`ehPropria`, `estaEmCurso`, `anosDoPeriodo`, `anosDoRelatorio` em `src/data/atividades.ts`):
+
+- **Quadro de articulação:** o número da folha vem cheio, em verde, quando a atuação é autoria ou execução, e só com o contorno nas outras; um ponto ocre no canto marca o que segue em 2027. Legenda no cabeçalho do quadro; o leitor de tela ouve a atuação no link da folha. Abaixo de 480 px, duas folhas por linha (com três, os títulos quebravam no meio da palavra).
+- **Capa:** uma linha de números sob o subtítulo (`.capa__margem`): atividades, quantas são de autoria ou execução, quantas seguem em 2027, frentes.
+- **Atividade:** o rótulo virou "Atividade 14 · Autoria · Em uso", com a atuação própria em verde; "O que eu fiz" ganhou o fio verde à esquerda (o ocre continua sendo de "O que segue em 2027").
+- **Quadro geral:** o período ganhou uma linha do tempo, uma casa por ano (`.anos`), com o eixo no cabeçalho da coluna.
+- **Impressão:** as marcas saem em cor (`print-color-adjust: exact`) e o quadro geral cabe no A4 (antes, Situação e Item ficavam de fora da página).
+
+## 10. Título, cargo e passe de clareza (18/12/2026)
+
+Pedido do Márcio: deixar claro que são as atividades que ele fez, no tempo em que está na SEDUC, com o cargo de analista de dados na GETAG/DETIN. Ele também achou muita coisa difícil de entender. O passe seguiu o método da skill `impeccable`, instalada no projeto do currículo: modo Read, layout, clarify e piso de acabamento. A identidade não mudou.
+
+- **Textos:** o título passou a "Atividades que fiz na SEDUC-AM", sem anos. O subtítulo ficou "Relatório de Márcio Lobato, analista de dados na GETAG/DETIN. Tudo o que fiz desde que entrei na Secretaria, em 2023." (campo `perfil.chamada`). A apresentação diz "na GETAG/DETIN" no lugar de "na equipe de geoprocessamento". O título da aba é `título | nome`.
+- **Palavras do leitor:** "Quadro de articulação" virou "Índice das atividades"; o desenho continua o de uma série de cartas, mas o nome não é jargão. "Ligada a" virou "Atividades relacionadas", e "Relatório GETAG 2025 / Item" virou "No Relatório Anual GETAG 2025 / item". No quadro geral, a coluna passou a "Item no relatório".
+- **Glossário das atuações** (`SIGNIFICADO_DA_ATUACAO`), embaixo da legenda do índice, com os textos aprovados pelo Márcio.
+- **Cada coisa dita uma vez:** saiu o rótulo acima do título ("eyebrow"). O número abre o título, na mesma caixinha do índice: cheia em verde quando o trabalho é dele, só com o contorno nas outras. Embaixo do título vem uma linha "Atuação · Situação · Período". A ficha não repete esses três campos.
+- **Sem fios de um lado só:**
+  - "O que eu fiz" virou um quadro fechado (fundo `--folha`, borda `--linha`), o único do texto.
+  - "O que segue em 2027" leva o ponto ocre do índice.
+  - O cabeçalho da frente fecha com um fio inteiro na cor dela, e a primeira atividade não repete o fio.
+- **Pranchas:** a moldura é sempre 4:3, com a imagem inteira dentro (print de celular, login ou painel), e as figuras de uma linha têm a mesma altura. Com quatro pranchas, a grade fica em 2 × 2.
+- Assim, a seção 9 fica atualizada em dois pontos: o fio verde de "O que eu fiz" e o rótulo "Atividade 14 · Autoria · Em uso" saíram.

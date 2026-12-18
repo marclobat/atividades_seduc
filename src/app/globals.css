@@ -1,34 +1,1415 @@
 @import "tailwindcss";
 
+/* Modo escuro pelo atributo data-theme no <html> (ver layout.tsx). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Prancha de mapa: papel off-white, tinta quase preta, verde-petróleo e ocre
+ * de apoio. Sem gradientes de cor, bordas sólidas finas, títulos em Space
+ * Grotesk e rótulos em IBM Plex Mono (o desenho do HTML de referência).
+ *
+ * O ocre de texto (--ocre-texto) é mais escuro que o ocre de traço (--ocre)
+ * para os rótulos pequenos passarem no contraste AA sobre o papel.
+ */
 :root {
-  color-scheme: light;
-  --background: #ffffff;
-  --foreground: #172033;
+  --papel: #f2efe7;
+  --papel-2: #ede9df;
+  --folha: #fbf9f4;
+  --folha-hover: #fffdf8;
+  --tinta: #1a1917;
+  --tinta-2: #5f5a51;
+  --linha: #d9d3c6;
+  --quadricula: #ded8c9;
+  --relevo: #c9c0ae;
+
+  --verde: #1e3a33;
+  --verde-hover: #2b4f45;
+  --sobre-verde: #f2efe7;
+  --verde-texto: #1e3a33;
+  --ocre: #a8681e;
+  --ocre-texto: #8a5416;
+  --pendente: #f3e7a8;
+
+  /* Margem lateral; no celular deitado, nunca menor que a área segura (entalhe da tela). */
+  --gut: max(20px, env(safe-area-inset-left), env(safe-area-inset-right));
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme="dark"] {
+  --papel: #121714;
+  --papel-2: #161c18;
+  --folha: #1a211d;
+  --folha-hover: #1f2823;
+  --tinta: #ece7dc;
+  --tinta-2: #a8a194;
+  --linha: #2f3832;
+  --quadricula: #1f2722;
+  --relevo: #34403a;
+
+  --verde: #9ccbb8;
+  --verde-hover: #b6dacb;
+  --sobre-verde: #10201b;
+  --verde-texto: #9ccbb8;
+  --ocre: #d9a441;
+  --ocre-texto: #e0b05a;
+  --pendente: #5c5320;
+
+  color-scheme: dark;
+}
+
+/*
+ * Cores de cada frente de trabalho: o papel da folha do índice e a cor das
+ * curvas de nível. Valem para qualquer elemento com data-area (folhas do
+ * quadro de articulação, partes e atividades do relatório).
+ */
+[data-area="base"] {
+  --area-papel: #e3e7dc;
+  --area-curva: #9fb08f;
+}
+[data-area="paineis"] {
+  --area-papel: #dfe4ea;
+  --area-curva: #93a5b8;
+}
+[data-area="sistemas"] {
+  --area-papel: #ede6d6;
+  --area-curva: #c0ac80;
+}
+[data-area="mapas"] {
+  --area-papel: #e7e2ec;
+  --area-curva: #ac9dbc;
+}
+[data-theme="dark"] [data-area="base"],
+[data-theme="dark"][data-area="base"] {
+  --area-papel: #1d2720;
+  --area-curva: #57735a;
+}
+[data-theme="dark"] [data-area="paineis"] {
+  --area-papel: #1c232b;
+  --area-curva: #56708c;
+}
+[data-theme="dark"] [data-area="sistemas"] {
+  --area-papel: #29241a;
+  --area-curva: #86714a;
+}
+[data-theme="dark"] [data-area="mapas"] {
+  --area-papel: #241f2b;
+  --area-curva: #756790;
+}
+
+/*
+ * Respiros verticais. Seção: entre o fio de cima e o conteúdo de uma seção,
+ * de uma parte ou de uma atividade. Abertura: o topo da capa e do 404.
+ * Dentro das seções, três intervalos fixos: bloco 48, grupo 24 e item 12
+ * (utilitários mt-bloco, gap-grupo, py-item…).
+ */
+:root {
+  --esp-secao: 56px;
+  --esp-abertura: 56px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gut: max(40px, env(safe-area-inset-left), env(safe-area-inset-right));
+    --esp-abertura: 80px;
+  }
+}
+@media (min-width: 768px) {
+  :root {
+    --esp-secao: 72px;
+  }
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --spacing-secao: var(--esp-secao);
+  --spacing-abertura: var(--esp-abertura);
+  --color-papel: var(--papel);
+  --color-papel-2: var(--papel-2);
+  --color-folha: var(--folha);
+  --color-tinta: var(--tinta);
+  --color-tinta-2: var(--tinta-2);
+  --color-linha: var(--linha);
+  --color-verde: var(--verde);
+  --color-ocre: var(--ocre);
+  --color-ocre-texto: var(--ocre-texto);
+  --color-pendente: var(--pendente);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 }
 
-* {
-  box-sizing: border-box;
+/*
+ * Escala tipográfica. Use estes degraus (text-rotulo, text-corpo…), nunca
+ * text-[NNpx]; cada um já traz a entrelinha certa para o tamanho.
+ *   mono:    11 rótulo em caixa alta · 12 dado, data, contagem, ação
+ *   texto:   13 legenda · 15 corpo em coluna estreita · 17 corpo
+ *   títulos: 20 · 24 · 28 · 32 (números) · seção e página em clamp
+ * O título da capa é a única exceção, com tamanho próprio (.capa__titulo).
+ */
+@theme {
+  --spacing-bloco: 48px;
+  --spacing-grupo: 24px;
+  --spacing-item: 12px;
+  --text-rotulo: 11px;
+  --text-rotulo--line-height: 1.4;
+  --text-meta: 12px;
+  --text-meta--line-height: 1.5;
+  --text-legenda: 13px;
+  --text-legenda--line-height: 1.5;
+  --text-corpo-p: 15px;
+  --text-corpo-p--line-height: 1.65;
+  --text-corpo: 17px;
+  --text-corpo--line-height: 1.7;
+  --text-titulo-p: 20px;
+  --text-titulo-p--line-height: 1.3;
+  --text-titulo: 24px;
+  --text-titulo--line-height: 1.2;
+  --text-titulo-g: 28px;
+  --text-titulo-g--line-height: 1.15;
+  --text-numero: 32px;
+  --text-numero--line-height: 1;
+  --text-secao: clamp(30px, 2.2vw + 18px, 40px);
+  --text-secao--line-height: 1.1;
+  --text-pagina: clamp(30px, 2.4vw + 21px, 54px);
+  --text-pagina--line-height: 1.06;
+
+  /* Espaçamento de letra: caixa alta em mono pede ar; caixa alta e baixa, quase nada. */
+  --tracking-rotulo: 0.14em;
+  --tracking-acento: 0.22em;
+  --tracking-frase: 0.02em;
+
+  /* Medida dos parágrafos: cerca de 70 caracteres por linha. */
+  --container-medida: 62ch;
 }
 
-html {
-  min-height: 100%;
-  background: var(--background);
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    /* Sem o realce cinza do toque: os elementos têm o próprio :active (ver "Toque"). */
+    -webkit-tap-highlight-color: transparent;
+    scroll-padding-top: 72px;
+  }
+  body {
+    @apply bg-papel font-sans text-tinta antialiased;
+    font-size: var(--text-corpo);
+  }
+  *,
+  ::before,
+  ::after {
+    border-color: var(--linha);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ocre);
+    outline-offset: 2px;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--ocre);
+    color: var(--folha);
+  }
 }
 
-body {
-  min-height: 100vh;
-  margin: 0;
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* ---------- Grade ---------- */
+
+  .wrap {
+    width: min(100% - 2 * var(--gut), 1180px);
+    margin-inline: auto;
+  }
+  .wrap--largo {
+    width: min(100% - 2 * var(--gut), 1264px);
+  }
+
+  /* ---------- Tipografia ---------- */
+
+  /*
+   * Rótulo de carta: mono, caixa alta, espaçado. Só para rótulos curtos dos
+   * mapas e do visor de imagens.
+   */
+  .rotulo {
+    font-family: var(--font-mono);
+    font-size: var(--text-rotulo);
+    line-height: var(--text-rotulo--line-height);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-rotulo);
+    color: var(--tinta-2);
+  }
+
+  .titulo-display {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  /* Título de página (catálogo, folha, 404): o mesmo tamanho nas três. */
+  .titulo-pagina {
+    font-size: var(--text-pagina);
+    line-height: var(--text-pagina--line-height);
+  }
+  /* No celular, uma palavra longa do título pode não caber: só aí hifeniza. */
+  @media (max-width: 639px) {
+    .titulo-pagina {
+      hyphens: auto;
+    }
+  }
+
+  /*
+   * Lista com "·" (componente Separados). A lista é um flex que quebra entre os
+   * itens; cada item leva o "·" antes, e a lista começa uma largura de "·" para
+   * trás, cortada pela caixa: o ponto do primeiro item de cada linha fica fora e
+   * não aparece. O texto do item fica numa caixa à parte, para um item longo
+   * quebrar por dentro sem entrar na área cortada.
+   */
+  .separados {
+    /* Largura do "·" com os espaços, igual à de " · " no texto corrido. */
+    --separador: 0.85em;
+    display: block;
+    overflow-x: clip;
+  }
+  /* Em mono, o espaço é mais largo: o mesmo " · " mede 3 caracteres. Classe
+     de componente que põe o texto em mono e usa Separados entra nesta lista. */
+  .separados:is(.font-mono, .rotulo, .figura__creditos),
+  :is(.font-mono, .rotulo) .separados {
+    --separador: 2.6ch;
+  }
+  .separados__lista {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline-start: calc(-1 * var(--separador));
+  }
+  .separados__item {
+    display: flex;
+    min-width: 0;
+  }
+  .separados__item::before {
+    content: "·";
+    flex: none;
+    width: var(--separador);
+    text-align: center;
+    letter-spacing: 0;
+  }
+  .separados__texto {
+    min-width: 0;
+  }
+  .separados__item--curto {
+    white-space: nowrap;
+  }
+
+  /* ---------- Seções ---------- */
+
+  .secao {
+    border-top: 1px solid var(--linha);
+  }
+  .secao > .wrap {
+    padding-block: var(--esp-secao);
+  }
+
+  /* Quadrícula de coordenadas (gratícula) no topo das páginas. */
+  .graticula {
+    background-image:
+      linear-gradient(var(--quadricula) 1px, transparent 1px),
+      linear-gradient(90deg, var(--quadricula) 1px, transparent 1px);
+    background-size: 88px 88px;
+    background-position: -1px -1px;
+  }
+
+  /* Curvas de nível de fundo. */
+  .relevo-fundo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  /* ---------- Cabeçalho fixo ---------- */
+
+  .topo {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    border-bottom: 1px solid var(--linha);
+    background: color-mix(in srgb, var(--papel) 93%, transparent);
+    backdrop-filter: blur(8px);
+  }
+  .topo__barra {
+    display: flex;
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .topo__marca {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-corpo);
+    white-space: nowrap;
+  }
+  .topo__nav {
+    display: flex;
+    gap: 16px;
+    white-space: nowrap;
+    font-family: var(--font-mono);
+    font-size: var(--text-legenda);
+    letter-spacing: var(--tracking-frase);
+  }
+
+  @media (min-width: 640px) {
+    .topo__nav {
+      gap: 24px;
+    }
+  }
+
+  /* ---------- Botões ---------- */
+
+  .btn {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    padding: 14px 24px;
+    font-family: var(--font-mono);
+    font-size: var(--text-legenda);
+    line-height: 1.2;
+    letter-spacing: var(--tracking-frase);
+    white-space: nowrap;
+    transition:
+      background-color 150ms var(--ease),
+      border-color 150ms var(--ease),
+      color 150ms var(--ease),
+      transform 150ms var(--ease);
+  }
+  .btn--cheio {
+    background: var(--verde);
+    color: var(--sobre-verde);
+  }
+  .btn--contorno {
+    border-color: var(--tinta);
+    color: var(--tinta);
+  }
+  /* No toque, o alvo mínimo de 44 px (tema, menu, fechar). */
+  @media (pointer: coarse) {
+    .btn--icone {
+      min-height: 44px;
+      width: 44px;
+    }
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+    .btn--cheio:hover {
+      background: var(--verde-hover);
+    }
+    .btn--contorno:hover,
+    .btn--icone:hover {
+      background: color-mix(in srgb, var(--tinta) 6%, transparent);
+      border-color: var(--tinta);
+    }
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  /* Seta que anda no hover. */
+  .seta {
+    display: inline-block;
+    transition: transform 150ms var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    a:hover .seta,
+    button:hover .seta {
+      transform: translateX(3px);
+    }
+  }
+
+  /* Link de texto com sublinhado que se desenha. */
+  .link {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 1px;
+    padding-bottom: 2px;
+    transition: background-size 180ms var(--ease);
+  }
+  .link:hover,
+  .link:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  /* Escala gráfica: quatro segmentos alternados. */
+  .escala {
+    display: flex;
+    height: 8px;
+    border: 1px solid var(--tinta);
+  }
+  .escala > span {
+    flex: 1;
+  }
+  .escala > span:nth-child(odd) {
+    background: var(--tinta);
+  }
+
+  .tabela {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: var(--text-corpo-p);
+    line-height: 1.55;
+    text-align: left;
+  }
+  .tabela th,
+  .tabela td {
+    padding: 12px 20px 12px 0;
+    border-bottom: 1px solid var(--linha);
+    vertical-align: top;
+    color: var(--tinta-2);
+  }
+  .tabela thead th {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: var(--text-rotulo);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-rotulo);
+    border-bottom-color: var(--tinta);
+  }
+  .tabela tbody th,
+  .tabela tfoot th {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: var(--text-legenda);
+    white-space: nowrap;
+    color: var(--tinta);
+  }
+  .tabela td.text-right {
+    color: var(--tinta);
+  }
+  .tabela tfoot > tr > * {
+    border-bottom: 0;
+  }
+  /* Duas colunas cabem no celular sem rolar para o lado. */
+  @media (max-width: 639px) {
+    /*
+     * Tabela larga no celular: cada linha vira um bloco. O cabeçalho da linha em
+     * cima, o número à direita dele e o resto embaixo, em largura inteira, com o
+     * nome da coluna (data-rotulo) sobre cada valor. O cabeçalho da tabela some
+     * da tela, mas continua para o leitor de tela.
+     */
+    .tabela--blocos {
+      min-width: 0;
+    }
+    .tabela--blocos thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .tabela--blocos tbody,
+    .tabela--blocos tfoot {
+      display: block;
+    }
+    .tabela--blocos tr {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px 16px;
+      border-bottom: 1px solid var(--linha);
+      padding-block: 14px;
+    }
+    .tabela--blocos tbody tr:first-child {
+      border-top: 1px solid var(--tinta);
+    }
+    .tabela--blocos th,
+    .tabela--blocos td {
+      display: block;
+      border: 0;
+      padding: 0;
+    }
+    .tabela--blocos tbody th {
+      white-space: normal;
+    }
+    .tabela--blocos td {
+      grid-column: 1 / -1;
+    }
+    .tabela--blocos td.text-right {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .tabela--blocos td:empty {
+      display: none;
+    }
+    .tabela--blocos td[data-rotulo]::before {
+      content: attr(data-rotulo);
+      /* O leitor de tela já anuncia a coluna: o rótulo visível não se repete para ele. */
+      content: attr(data-rotulo) / "";
+      display: block;
+      margin-bottom: 2px;
+      font-family: var(--font-mono);
+      font-size: var(--text-rotulo);
+      line-height: var(--text-rotulo--line-height);
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-rotulo);
+      color: var(--tinta-2);
+    }
+  }
+
+  /* ---------- Grade com fios de 1px ---------- */
+
+  /* Amostra de cor da área (quadradinho da legenda). */
+  .amostra {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    border: 1px solid var(--area-curva);
+    background: var(--area-papel);
+  }
+
+  /*
+   * Toque: sem o realce cinza do navegador, e com uma resposta discreta enquanto
+   * o dedo está na tela, no lugar do hover, que fica só para o mouse. Sem animação.
+   */
+  @media (hover: none) {
+    .link:active {
+      color: var(--tinta);
+    }
+    .link:active {
+      background-size: 100% 1px;
+    }
+  }
+
+  /* ---------- Figuras e ampliação ---------- */
+
+  .figura {
+    border: 1px solid var(--tinta);
+    background: var(--folha);
+  }
+  .figura__botao {
+    display: block;
+    width: 100%;
+    cursor: zoom-in;
+  }
+  .figura picture,
+  .figura img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .figura__legenda {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    border-top: 1px solid var(--linha);
+    padding: 10px 14px;
+    font-size: var(--text-legenda);
+    line-height: var(--text-legenda--line-height);
+    color: var(--tinta-2);
+  }
+  .figura__num {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    font-variant-numeric: tabular-nums;
+    color: var(--ocre-texto);
+  }
+
+  /* Print com dados simulados: aviso embaixo da legenda. */
+  .figura__aviso {
+    display: block;
+    margin-top: 4px;
+    color: var(--ocre-texto);
+  }
+  /* Créditos: fonte, escala, datum, data e autoria, numa linha mono embaixo. */
+  .figura__creditos {
+    display: block;
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    line-height: var(--text-meta--line-height);
+  }
+
+  .ampliacao {
+    margin: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 0;
+    background: var(--papel);
+    color: var(--tinta);
+  }
+  .ampliacao::backdrop {
+    background: transparent;
+  }
+
+  /* Escala gráfica do site, com a largura calculada para a aproximação do momento. */
+  .visor__escala {
+    flex-shrink: 0;
+  }
+  .visor__escala .escala {
+    width: 96px;
+  }
+  .visor__valores {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3px;
+    font-family: var(--font-mono);
+    font-size: var(--text-rotulo);
+    line-height: 1.3;
+    white-space: nowrap;
+    color: var(--tinta-2);
+  }
+
+  /* ---------- Visor: o mapa inteiro, com aproximação ---------- */
+
+  .visor {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    height: 100%;
+  }
+  .visor__topo,
+  .visor__pe {
+    display: flex;
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 8px;
+  }
+  .visor__topo p {
+    font-size: var(--text-legenda);
+    color: var(--tinta-2);
+  }
+  .visor__area {
+    position: relative;
+    overflow: hidden;
+    border-block: 1px solid var(--linha);
+    background: var(--papel-2);
+    touch-action: none;
+    cursor: grab;
+  }
+  .visor__area:focus-visible {
+    outline-offset: -2px;
+  }
+  .visor__area:active {
+    cursor: grabbing;
+  }
+  /* Tamanho natural da imagem (vence o `width: 100%` de .figura img): o transform aproxima. */
+  .visor__area img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: auto;
+    height: auto;
+    max-width: none;
+    transform-origin: 0 0;
+    user-select: none;
+  }
+  .visor__botoes {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+  }
+  @media (max-width: 639px) {
+    .visor__botoes .btn {
+      padding-inline: 14px;
+    }
+  }
+
+  /* ---------- Faixa verde (contato e navegação entre folhas) ---------- */
+
+  @keyframes sobe {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+  }
+  @keyframes revela-foto {
+    from {
+      clip-path: inset(0 0 100% 0);
+    }
+  }
 }
 
-:focus-visible {
-  outline: 3px solid #1d4ed8;
-  outline-offset: 3px;
+/* ---------- Relatório: capa, quadro de articulação, partes e atividades ---------- */
+
+@layer components {
+  .capa__titulo {
+    font-size: clamp(36px, 3.6vw + 22px, 68px);
+    line-height: 1.03;
+    letter-spacing: -0.03em;
+    max-width: 14ch;
+  }
+  @media (max-width: 639px) {
+    .capa__titulo {
+      hyphens: auto;
+    }
+  }
+
+  /* Margem da capa: os números do relatório numa linha, como no rodapé de uma carta. */
+  .capa__margem {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--linha);
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    line-height: var(--text-meta--line-height);
+    color: var(--tinta-2);
+  }
+  .capa__margem > li {
+    white-space: nowrap;
+  }
+  .capa__margem-num {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-titulo-p);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    color: var(--tinta);
+  }
+
+  /*
+   * Quadro de articulação: o índice de uma série de cartas. As folhas encostam
+   * umas nas outras (fio de 1px entre elas) e cada frente é uma faixa. Todas as
+   * faixas têm 7 colunas no computador, para as folhas ficarem do mesmo tamanho
+   * e alinhadas; a faixa com menos atividades deixa o resto em branco.
+   */
+  .articulacao {
+    border-top: 1px solid var(--tinta);
+    padding-top: var(--spacing-grupo);
+  }
+  .articulacao__cabeca {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 24px;
+    margin-bottom: var(--spacing-grupo);
+  }
+  .articulacao__faixa {
+    display: grid;
+    gap: 10px;
+    padding-block: 14px;
+    border-top: 1px solid var(--linha);
+  }
+  .articulacao__frente {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    min-height: 44px;
+    align-self: start;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-corpo-p);
+    line-height: 1.3;
+  }
+  .articulacao__qtd {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: var(--text-meta);
+    color: var(--tinta-2);
+  }
+  /*
+   * Abaixo de 480 px, três folhas por linha deixam o título com uns 100 px, e
+   * palavras como "Georreferenciamento" quebravam no meio: aí são duas.
+   */
+  .articulacao__folhas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--tinta);
+    border-left: 1px solid var(--tinta);
+  }
+  .articulacao__folhas > li {
+    display: flex;
+    border-right: 1px solid var(--tinta);
+    border-bottom: 1px solid var(--tinta);
+    background: var(--folha);
+  }
+  @media (min-width: 480px) {
+    .articulacao__folhas {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 640px) {
+    .articulacao__folhas {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1024px) {
+    .articulacao__faixa {
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 24px;
+    }
+    .articulacao__frente {
+      flex-direction: column;
+      align-items: flex-start;
+      padding-top: 2px;
+    }
+    .articulacao__folhas {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+  }
+
+  .folha {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    transition: background-color 150ms var(--ease);
+  }
+  .folha__mapa {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--area-papel);
+    color: var(--area-curva);
+    border-bottom: 1px solid var(--linha);
+  }
+  .folha__relevo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .folha__capa {
+    object-fit: cover;
+    object-position: 50% var(--foco-y, 50%);
+    transition: transform 300ms var(--ease);
+  }
+  .folha__num {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1;
+    padding: 2px 6px;
+    background: var(--folha);
+    border-right: 1px solid var(--tinta);
+    border-bottom: 1px solid var(--tinta);
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+  }
+  /* Autoria ou execução: o número da folha vem cheio, em verde. */
+  .folha__num--propria {
+    background: var(--verde);
+    color: var(--sobre-verde);
+    font-weight: 500;
+  }
+  /* Segue em 2027: um ponto ocre no canto da folha, com um anel de papel para não sumir sobre o print. */
+  .folha__segue {
+    position: absolute;
+    right: 6px;
+    top: 6px;
+    z-index: 1;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--ocre);
+    box-shadow: 0 0 0 2px var(--folha);
+  }
+  .articulacao__legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    flex-basis: 100%;
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    line-height: var(--text-meta--line-height);
+    color: var(--tinta-2);
+  }
+  .articulacao__legenda > li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .articulacao__legenda .folha__num {
+    position: static;
+    border: 1px solid var(--tinta);
+  }
+  .articulacao__legenda .folha__segue {
+    position: static;
+    box-shadow: none;
+  }
+  /* O que cada atuação quer dizer: logo abaixo das marcas, em colunas no computador. */
+  .articulacao__glossario {
+    flex-basis: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--linha);
+  }
+  .articulacao__glossario dl {
+    display: grid;
+    gap: 6px 32px;
+    margin-top: 6px;
+  }
+  .articulacao__glossario dl > div {
+    display: grid;
+    grid-template-columns: 7em minmax(0, 1fr);
+    gap: 12px;
+    font-size: var(--text-legenda);
+    line-height: 1.45;
+  }
+  .articulacao__glossario dt {
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    font-weight: 500;
+  }
+  .articulacao__glossario dd {
+    color: var(--tinta-2);
+  }
+  @media (min-width: 768px) {
+    .articulacao__glossario dl {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1220px) {
+    .articulacao__glossario dl {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .folha__titulo {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    /* Margem, não padding: com padding, a 4.ª linha cortada apareceria pela metade. */
+    margin: 8px 8px 10px;
+    font-size: var(--text-legenda);
+    line-height: 1.35;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  .folha:focus-visible {
+    outline-offset: -2px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .folha:hover {
+      background: var(--folha-hover);
+    }
+    .folha:hover .folha__capa {
+      transform: scale(1.05);
+    }
+    .folha:hover .folha__titulo {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+  }
+  @media (hover: none) {
+    .folha:active {
+      background: var(--folha-hover);
+    }
+  }
+
+  /* Parte do relatório: uma frente de trabalho, fechada por um fio inteiro na cor dela. */
+  .parte {
+    border-top: 1px solid var(--tinta);
+  }
+  .parte__cabeca {
+    margin-top: var(--esp-secao);
+    margin-bottom: var(--spacing-grupo);
+    padding-bottom: 20px;
+    border-bottom: 3px solid var(--area-curva);
+  }
+  /* O fio da frente já separa: a primeira atividade não leva o seu. */
+  .parte__cabeca + .atividade {
+    border-top: 0;
+  }
+  .parte__titulo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: var(--text-secao);
+    line-height: var(--text-secao--line-height);
+  }
+  .parte__titulo .amostra {
+    width: 20px;
+    height: 20px;
+  }
+  .parte__texto {
+    margin-top: 10px;
+    max-width: var(--container-medida);
+    font-size: var(--text-corpo-p);
+    line-height: var(--text-corpo-p--line-height);
+    color: var(--tinta-2);
+  }
+
+  /*
+   * Atividade: no celular, título, ficha e corpo em sequência. A partir de
+   * 1024 px, a ficha vai para uma coluna à esquerda e acompanha a leitura.
+   */
+  .atividade {
+    display: grid;
+    grid-template-areas: "cabeca" "ficha" "corpo";
+    gap: var(--spacing-grupo);
+    padding-block: var(--esp-secao);
+    border-top: 1px solid var(--linha);
+  }
+  .atividade__cabeca {
+    grid-area: cabeca;
+  }
+  .atividade__ficha {
+    grid-area: ficha;
+  }
+  .atividade__corpo {
+    grid-area: corpo;
+    min-width: 0;
+  }
+  @media (min-width: 1024px) {
+    .atividade {
+      grid-template-columns: 240px minmax(0, 1fr);
+      grid-template-areas: "ficha cabeca" "ficha corpo";
+      grid-template-rows: auto 1fr;
+      column-gap: 56px;
+    }
+    .atividade__ficha-miolo {
+      position: sticky;
+      top: 88px;
+    }
+  }
+  .atividade__titulo {
+    font-size: clamp(26px, 1.4vw + 20px, 36px);
+    line-height: 1.12;
+  }
+  /*
+   * O número da atividade abre o título, na mesma caixinha do índice: cheia em
+   * verde quando o trabalho é meu (autoria ou execução), só com o contorno nas outras.
+   */
+  .atividade__titulo > .folha__num {
+    position: relative;
+    top: -0.2em;
+    display: inline-block;
+    margin-right: 12px;
+    padding: 3px 8px;
+    border: 1px solid var(--tinta);
+    font-size: var(--text-legenda);
+    line-height: 1.3;
+    letter-spacing: 0;
+    vertical-align: middle;
+  }
+  /* Linha de dados embaixo do título: atuação, situação e período, ditos uma vez só. */
+  .atividade__dados {
+    margin-top: 8px;
+    font-size: var(--text-corpo-p);
+    line-height: var(--text-corpo-p--line-height);
+    color: var(--tinta-2);
+  }
+  .atividade__dados > span + span::before {
+    content: "·";
+    content: "·" / "";
+    margin-inline: 8px;
+    color: var(--linha);
+  }
+  .atividade__atuacao--propria {
+    font-weight: 500;
+    color: var(--verde-texto);
+  }
+
+  .atividade__ficha-miolo {
+    border-top: 3px solid var(--area-curva);
+    padding-top: 4px;
+  }
+  .ficha > div {
+    display: grid;
+    grid-template-columns: 9.5em minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 8px;
+    border-bottom: 1px solid var(--linha);
+  }
+  @media (min-width: 1024px) {
+    .ficha > div {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1px;
+    }
+  }
+  .ficha dt,
+  .ficha__rotulo {
+    font-size: var(--text-meta);
+    line-height: var(--text-meta--line-height);
+    color: var(--tinta-2);
+  }
+  .ficha dd {
+    font-size: var(--text-corpo-p);
+    line-height: 1.4;
+  }
+  .ficha__ligada {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    padding-block: 5px;
+    font-size: var(--text-legenda);
+    line-height: 1.4;
+  }
+
+  .atividade__texto {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-grupo);
+    max-width: var(--container-medida);
+  }
+  .atividade__corpo > .figura + .atividade__texto {
+    margin-top: 32px;
+  }
+  .atividade__sub {
+    margin-bottom: 6px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-titulo-p);
+    line-height: var(--text-titulo-p--line-height);
+    letter-spacing: -0.01em;
+  }
+  /* "O que segue em 2027": o título leva o ponto ocre, a mesma marca do índice. */
+  .atividade__sub > .folha__segue {
+    position: relative;
+    top: -0.1em;
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: middle;
+    box-shadow: none;
+  }
+  /* "O que eu fiz" é a parte que mostra o meu trabalho: o único bloco do texto dentro de um quadro. */
+  .atividade__minha {
+    border: 1px solid var(--linha);
+    background: var(--folha);
+    padding: 16px 20px 18px;
+  }
+  /*
+   * Pranchas: todas na mesma moldura de 4:3, com a imagem inteira dentro (print
+   * de celular, de login ou de painel), e as figuras de uma linha com a mesma
+   * altura. Com quatro pranchas, a grade fica 2 × 2; três colunas só para 3, 5 ou 6.
+   */
+  .atividade__pranchas {
+    display: grid;
+    gap: var(--spacing-grupo);
+    margin-top: 40px;
+  }
+  .atividade__pranchas .figura__botao {
+    aspect-ratio: 4 / 3;
+  }
+  .atividade__pranchas .figura img {
+    height: 100%;
+    object-fit: contain;
+  }
+  @media (min-width: 640px) {
+    .atividade__pranchas {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1220px) {
+    .atividade__pranchas:has(> :nth-child(3)):not(:has(> :nth-child(4):last-child)) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  /* Período no quadro geral: uma casa por ano, cheia nos anos da atividade. */
+  .anos {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 18px;
+    gap: 2px;
+    vertical-align: middle;
+  }
+  .anos__casa {
+    height: 8px;
+    border: 1px solid var(--linha);
+  }
+  .anos__casa--cheia {
+    border-color: var(--verde);
+    background: var(--verde);
+  }
+  .anos--eixo {
+    display: grid;
+    margin-top: 4px;
+    letter-spacing: 0;
+  }
+  .anos--eixo .anos__casa {
+    height: auto;
+    border: 0;
+    text-align: center;
+    color: var(--tinta-2);
+  }
+  .anos__linha {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Etiqueta de ferramenta, só o nome em mono. */
+  .ferramenta-chip {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--linha);
+    padding: 1px 8px;
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    line-height: 20px;
+    color: var(--tinta-2);
+  }
+}
+
+/*
+ * ---------- Impressão ----------
+ * Para imprimir ou salvar em PDF e mandar ao diretor: sem cabeçalho fixo,
+ * botões nem animação; fundos claros; cada frente começa numa página nova;
+ * figura, ficha e linha da tabela não quebram no meio.
+ */
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    --papel: #fff;
+    --papel-2: #fff;
+    --folha: #fff;
+    --folha-hover: #fff;
+    --tinta: #000;
+    --tinta-2: #333;
+    --linha: #bbb;
+    color-scheme: light;
+  }
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+  html {
+    font-size: 15px;
+  }
+  .topo,
+  .relevo-fundo,
+  .btn,
+  [role="status"] {
+    display: none !important;
+  }
+  [data-entra],
+  [data-entra-foto] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .graticula {
+    background-image: none;
+  }
+  #inicio > .wrap {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .articulacao__folhas {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .articulacao__faixa,
+  .articulacao__glossario,
+  .parte__cabeca,
+  .figura,
+  .atividade__ficha,
+  .atividade__minha,
+  .atividade__segue,
+  .tabela tr {
+    break-inside: avoid;
+  }
+  .parte,
+  #quadro-geral {
+    break-before: page;
+    border-top: 0;
+  }
+  .parte__cabeca {
+    margin-top: 0;
+  }
+  .atividade__cabeca,
+  .atividade__sub {
+    break-after: avoid;
+  }
+  .atividade {
+    padding-block: 28px;
+  }
+  .atividade__ficha-miolo {
+    position: static !important;
+  }
+  .folha__num--propria,
+  .folha__segue,
+  .anos__casa--cheia {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  /* O quadro geral cabe na largura do A4: sem largura mínima nem rolagem, colunas mais justas. */
+  #quadro-geral .overflow-x-auto {
+    overflow: visible;
+  }
+  .tabela {
+    min-width: 0;
+    font-size: 12px;
+  }
+  .tabela th,
+  .tabela td {
+    padding-right: 10px;
+  }
+  .tabela tbody th {
+    min-width: 0 !important;
+  }
+  .anos__linha {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .ficha {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+  .ficha > div {
+    grid-template-columns: 8.5em minmax(0, 1fr);
+  }
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+}
+
+/* ---------- Campo pendente (ver src/data/curriculo.ts) ---------- */
+
+mark.pendente {
+  background: var(--pendente);
+  color: var(--tinta);
+  outline: 1px dashed color-mix(in srgb, var(--tinta) 45%, transparent);
+  outline-offset: 1px;
+  padding-inline: 0.15em;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+  /* Sem transição, um deslocamento no hover vira um salto: nada se move. */
+  .btn:hover,
+  .btn:active,
+  a:hover .seta,
+  button:hover .seta {
+    transform: none !important;
+  }
 }

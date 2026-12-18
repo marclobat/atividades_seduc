@@ -1,9 +1,10 @@
-# Relatório de atividades — Márcio Victor Neves Lobato
+# Relatório de atividades — Márcio Lobato
 
-**GETAG/DETIN · SEDUC-AM · 2023 a 2026 · trabalhos acadêmicos e projeto externo · 2024 e 2025**
-Elaborado em 16/12/2026 e atualizado em 17/12/2026 com quatro trabalhos acadêmicos e externos (seção 8) e três migrações para a web em desenvolvimento (seção 9).
+**Projetos internos: GETAG/DETIN · SEDUC-AM · 2023 a 2026 · Projetos externos: trabalhos acadêmicos, órgão municipal e cliente privado · 2023 a 2026**
 
-Este relatório reúne tudo o que fiz nos projetos da Gerência de Tecnologia de Apoio à Gestão (GETAG): sistemas, geoprocessamento, painéis de Business Intelligence (BI) e cartografia. Inclui também as migrações que estou fazendo do Power BI e do Apps Script para sistemas web. Essas versões web ainda estão em desenvolvimento, e os painéis e o sistema antigos continuam sendo os oficiais, em uso. Reúne ainda quatro trabalhos de fora da gerência: três da graduação em Geografia e uma prancha técnica para um cliente privado. Cada atividade traz o contexto do projeto, a minha atuação, as entregas, as imagens e, no fim, um bloco com os dados prontos para cadastrar no site de atividades.
+Elaborado em 16/12/2026 e atualizado em 17/12/2026: artigo sobre a comunidade Centenário publicado na Revista Verde Grande (seção 9.2), ferramentas e papéis que confirmei em 17/12/2026 (seções 6.1, 7 e 9), cinco trabalhos externos (seção 9), com as fotos de campo da comunidade Centenário e do mapeamento de rotas fluviais da SEMED, três migrações para a web em desenvolvimento (seção 8), separação entre projetos internos da SEDUC (Parte I) e externos (Parte II) e tags de tipo de trabalho, aplicativos e linguagens em cada atividade.
+
+Este relatório reúne tudo o que fiz nos projetos da Gerência de Tecnologia de Apoio à Gestão (GETAG): sistemas, geoprocessamento, painéis de Business Intelligence (BI) e cartografia. Inclui também as migrações que estou fazendo do Power BI e do Apps Script para sistemas web. Essas versões web ainda estão em desenvolvimento, e os painéis e o sistema antigos continuam sendo os oficiais, em uso. Reúne ainda cinco trabalhos de fora da SEDUC: três da graduação em Geografia, um deles publicado como artigo científico em 2026, a participação no mapeamento de rotas fluviais da Secretaria Municipal de Educação (SEMED) e uma prancha técnica para um cliente privado. Por isso o relatório tem duas partes: a **Parte I** traz os projetos internos da SEDUC, e a **Parte II**, os projetos externos. Cada atividade traz as tags (tipo de trabalho, aplicativos e linguagens), o contexto do projeto, a minha atuação, as entregas, as imagens e, no fim, um bloco com os dados prontos para cadastrar no site de atividades.
 
 **Fontes consultadas**
 
@@ -11,35 +12,51 @@ Este relatório reúne tudo o que fiz nos projetos da Gerência de Tecnologia de
 - *Atuação de Márcio Lobato — projetos GETAG 2025 e geoprocessamento 2023–2026* (`documentacao/Atuação de Márcio Lobato….pdf`): qual foi o meu papel em cada item.
 - Imagens em `public/atividades/`: capturas dos painéis, mapas e plantas, incluindo as datas, os créditos e as informações técnicas impressas em cada uma.
 - Documentos de referência das quatro novas pastas (`public/atividades/02-…` a `05-…`, arquivo `relatorio.md` de cada uma), extraídos da monografia, do relatório da UFAM, do rascunho do artigo e da prancha original. Os números foram conferidos com as tabelas e as imagens.
-- Repositórios e documentação dos três projetos web, em `D:\repositorio\projetos` (`politicas_educacionais`, `padrao_minimo` e `gerenciamento_contrato`): README, planos de migração, inventário do Power BI, conferência dos números, relatórios de entrega e as telas dos protótipos no FigCraft (`docs/prototipos`).
+- Artigo publicado sobre a comunidade Centenário: "Entre rios, portos e cidade: a comunidade Centenário e as injustiças espaciais no município de Itacoatiara (AM – Brasil)", *Revista Verde Grande: Geografia e Interdisciplinaridade*, v. 8, n. 2, 2026 ([doi.org/10.46551/rvg26752395202620436](https://doi.org/10.46551/rvg26752395202620436)). Na atividade 26, o artigo prevalece quando diverge do relatório da UFAM de 2024.
+- Fotos de campo enviadas por mim: a visita à Escola Municipal Sílvio Romero, no mapeamento de rotas fluviais da SEMED, e duas fotos do campo na comunidade Centenário. As datas vêm dos metadados das fotos.
+- Repositórios e documentação dos três projetos web, em `D:\repositorio\projetos` (`politicas_educacionais`, `padrao_minimo` e `gerenciamento_contrato`): README, planos de migração, inventário do Power BI, conferência dos números, relatórios de entrega e as telas dos protótipos no FigCraft (`docs/prototipos`). As linguagens e bibliotecas das tags vêm do `package.json` e do `requirements.txt` de cada um.
+- Currículo (`D:\repositorio\projetos\curriculo_marcio_lobato`): os dados dos projetos (`src/data/`) e as respostas que dei em 17/12/2026 sobre ferramentas, papéis e autorizações (`docs/briefing.md`). É a fonte das tags das atividades de geoprocessamento e cartografia da SEDUC, do BI Dados Educacionais, da bacia do São Raimundo, do mapa de APP e do mapeamento da SEMED.
 
 ---
 
 ## 1. Resumo
 
-Atuei em **28 atividades**. Treze constam no Relatório GETAG 2025 e oito são trabalhos de geoprocessamento e cartografia da SEDUC, de 2023 a 2026, que não aparecem no relatório. Quatro são de fora da SEDUC: três trabalhos acadêmicos de 2024 e um projeto para cliente privado de 2025. As últimas três são migrações para a web, de 2026, ainda em desenvolvimento.
+Atuei em **29 atividades**: **24 internas da SEDUC** e **5 externas**.
 
-> **Power BI e Apps Script em uso, web em desenvolvimento.** Três atividades da seção 9 levam para a web o que hoje funciona no Power BI (os painéis da Recomposição, da Escola das Adolescências e do Padrão Mínimo) e no Apps Script (a Gestão de Contratos). A Avaliação Contínua também está sendo migrada. Os antigos **não foram descartados**: continuam sendo os oficiais, em uso. As versões web estão em desenvolvimento ou em homologação e só devem substituí-los depois de validadas.
+- **Projetos internos (Parte I).** Treze constam no Relatório GETAG 2025, oito são trabalhos de geoprocessamento e cartografia de 2023 a 2026 que não aparecem no relatório e três são migrações para a web, de 2026, ainda em desenvolvimento.
+- **Projetos externos (Parte II).** Três trabalhos acadêmicos da graduação em Geografia, iniciados em 2024, a participação no mapeamento de rotas fluviais da SEMED, de 2023, e um projeto para cliente privado, de 2025.
+- **Publicação científica.** O diagnóstico da comunidade Centenário (atividade 26) virou artigo na *Revista Verde Grande*, da Unimontes, em 31/08/2026. Sou o terceiro de cinco autores, e o artigo traz o mapa de localização que fiz.
 
-| Frente | Atividades | No Relatório GETAG 2025 |
-| --- | ---: | --- |
-| Sistemas | 3 | Itens 1.10, 1.12 e 1.14 |
-| Geoprocessamento | 5 | Itens 2.10 a 2.14 |
-| Business Intelligence | 5 | Itens 2.17, 2.20, 2.23, 2.24 e 2.25 |
-| Cartografia (fora do relatório) | 8 | — |
-| Trabalhos acadêmicos e projeto externo | 4 | — |
-| Migração para a web (em desenvolvimento) | 3 | — |
-| **Total** | **28** | 13 itens |
+> **Power BI e Apps Script em uso, web em desenvolvimento.** Três atividades da seção 8 levam para a web o que hoje funciona no Power BI (os painéis da Recomposição, da Escola das Adolescências e do Padrão Mínimo) e no Apps Script (a Gestão de Contratos). A Avaliação Contínua também está sendo migrada. Os antigos **não foram descartados**: continuam sendo os oficiais, em uso. As versões web estão em desenvolvimento ou em homologação e só devem substituí-los depois de validadas.
 
-| Tipo de atuação | Quantidade | Atividades |
-| --- | ---: | --- |
-| Autoria | 8 | BI Plano de Gestão Escolar + R3G, BI Pacto de Recomposição, BI Programa das Adolescências, TCC sobre a mineração de ouro em Humaitá, mapa de localização com evidência de APP (Dom Pedro I), painéis web das Políticas Educacionais, Padrão Mínimo dos Ambientes Escolares (web), Gestão de Contratos DETIN |
-| Execução | 7 | Produção Cartográfica, georreferenciamento e plantas de todas as escolas, mapeamento das escolas da capital e do interior, plantas de localização, mapa de coordenadorias de Manaus e regionais, mapa indígena, mapa administrativo |
-| Participação | 10 | Mapa Digital de Escolas, Portal GEO, CDEs e CREs, Escolas em Risco Ambiental, Atualização do GeoServer, Estudos Espaciais, criação do GeoServer, mapa de coordenadorias SEDUC, diagnóstico da comunidade Centenário, bacia do São Raimundo |
-| Manutenção | 2 | SISPAGE, BI Avaliação Contínua (que inclui a migração do painel para a web) |
-| Apoio | 1 | BI Dados Educacionais |
+| Origem | Frente | Atividades | No Relatório GETAG 2025 |
+| --- | --- | ---: | --- |
+| Interno (SEDUC) | Sistemas | 3 | Itens 1.10, 1.12 e 1.14 |
+| Interno (SEDUC) | Geoprocessamento | 5 | Itens 2.10 a 2.14 |
+| Interno (SEDUC) | Business Intelligence | 5 | Itens 2.17, 2.20, 2.23, 2.24 e 2.25 |
+| Interno (SEDUC) | Cartografia (fora do relatório) | 8 | — |
+| Interno (SEDUC) | Migração para a web (em desenvolvimento) | 3 | — |
+| **Interno (SEDUC)** | **Subtotal** | **24** | 13 itens |
+| Externo | Trabalhos acadêmicos (graduação em Geografia) | 3 | — |
+| Externo | Órgão público municipal (SEMED) | 1 | — |
+| Externo | Projeto para cliente privado | 1 | — |
+| **Externo** | **Subtotal** | **5** | — |
+| | **Total** | **29** | 13 itens |
+
+| Tipo de atuação | Internos | Externos | Total | Atividades |
+| --- | ---: | ---: | ---: | --- |
+| Autoria | 6 | 2 | 8 | **Internos:** BI Plano de Gestão Escolar + R3G, BI Pacto de Recomposição, BI Programa das Adolescências, painéis web das Políticas Educacionais, Padrão Mínimo dos Ambientes Escolares (web), Gestão de Contratos DETIN. **Externos:** monografia sobre a mineração de ouro em Humaitá, mapa de localização com evidência de APP (Dom Pedro I) |
+| Execução | 7 | 0 | 7 | **Internos:** Produção Cartográfica, georreferenciamento e plantas de todas as escolas, mapeamento das escolas da capital e do interior, plantas de localização, mapa de coordenadorias de Manaus e regionais, mapa indígena, mapa administrativo |
+| Participação | 8 | 3 | 11 | **Internos:** Mapa Digital de Escolas, Portal GEO, CDEs e CREs, Escolas em Risco Ambiental, Atualização do GeoServer, Estudos Espaciais, criação do GeoServer, mapa de coordenadorias SEDUC. **Externos:** diagnóstico da comunidade Centenário, bacia do São Raimundo, mapeamento de rotas fluviais da SEMED |
+| Manutenção | 2 | 0 | 2 | **Internos:** SISPAGE, BI Avaliação Contínua (que inclui a migração do painel para a web) |
+| Apoio | 1 | 0 | 1 | **Internos:** BI Dados Educacionais |
+| **Total** | **24** | **5** | **29** | |
 
 ### Quadro geral
+
+A numeração segue a ordem do relatório: primeiro os 24 projetos internos, depois os 5 externos. As migrações para a web passaram a ser as atividades 22 a 24, e os projetos externos, as 25 a 29.
+
+**Projetos internos da SEDUC (Parte I)**
 
 | # | Atividade | Categoria | Período | Atuação | Item | Imagens |
 | ---: | --- | --- | --- | --- | --- | ---: |
@@ -64,15 +81,136 @@ Atuei em **28 atividades**. Treze constam no Relatório GETAG 2025 e oito são t
 | 19 | Mapa de coordenadorias de Manaus e coordenadorias regionais | Cartografia | 2023–2025 | Execução | — | 8 |
 | 20 | Mapa indígena e educação SEDUC | Cartografia | 2023–2025 | Execução | — | 1 |
 | 21 | Mapa administrativo SEDUC | Cartografia | 2026 | Execução | — | 1 |
-| 22 | TCC: dinâmica espacial da mineração de ouro em Humaitá | Cartografia (acadêmico) | 2024 | Autoria | — | 3 |
-| 23 | Diagnóstico socioambiental da comunidade Centenário | Cartografia (acadêmico) | 2024 | Participação | — | 3 |
-| 24 | Diagnóstico e gestão da bacia do São Raimundo | Cartografia (acadêmico) | 2024 | Participação | — | 4 |
-| 25 | Mapa de localização com evidência de APP — Dom Pedro I | Cartografia (cliente privado) | 2025 | Autoria | — | 2 |
-| 26 | Painéis web das Políticas Educacionais (Recomposição e Escola das Adolescências) | BI (migração para a web) | 2026 · em desenvolvimento | Autoria | — | 5 |
-| 27 | Padrão Mínimo dos Ambientes Escolares (web) | BI (migração para a web) | 2026 · em desenvolvimento | Autoria | — | 5 |
-| 28 | Gestão de Contratos DETIN | Sistemas (migração para a web) | 2026 · em homologação | Autoria | — | 5 |
+| 22 | Painéis web das Políticas Educacionais (Recomposição e Escola das Adolescências) | BI (migração para a web) | 2026 · em desenvolvimento | Autoria | — | 5 |
+| 23 | Padrão Mínimo dos Ambientes Escolares (web) | BI (migração para a web) | 2026 · em desenvolvimento | Autoria | — | 5 |
+| 24 | Gestão de Contratos DETIN | Sistemas (migração para a web) | 2026 · em homologação | Autoria | — | 5 |
 
-São **48 imagens** em 18 atividades; 10 atividades ainda não têm imagem (veja a seção 10).
+**Projetos externos (Parte II)**
+
+| # | Atividade | Categoria | Período | Atuação | Item | Imagens |
+| ---: | --- | --- | --- | --- | --- | ---: |
+| 25 | Monografia: dinâmica espacial da mineração de ouro em Humaitá | Cartografia (acadêmico) | 2024 | Autoria | — | 3 |
+| 26 | Diagnóstico socioambiental da comunidade Centenário (com artigo publicado) | Cartografia (acadêmico) | 2024–2026 | Participação | — | 5 |
+| 27 | Diagnóstico e gestão da bacia do São Raimundo | Cartografia (acadêmico) | 2024 | Participação | — | 4 |
+| 28 | Mapa de localização com evidência de APP — Dom Pedro I | Cartografia (cliente privado) | 2025 | Autoria | — | 2 |
+| 29 | Mapeamento de rotas fluviais para a SEMED | Geoprocessamento (órgão municipal) | 2023 | Participação | — | 1 |
+
+São **51 imagens** em 19 atividades: 36 em 14 atividades internas e 15 nas 5 externas. Dez atividades internas ainda não têm imagem (veja a seção 10).
+
+### Como ler as tags
+
+Cada atividade traz, logo abaixo da linha de categoria, três grupos de tags:
+
+- **Tipo:** a natureza do trabalho (geoprocessamento, cartografia, Business Intelligence, ciência de dados, desenvolvimento web etc.).
+- **Aplicativos:** os programas, plataformas e serviços que usei na minha parte do trabalho.
+- **Linguagens:** as linguagens de programação e de consulta (Python, JavaScript, TypeScript, SQL, DAX, Power Query). Os trabalhos só de cartografia não têm linguagem, e aparecem com "—".
+
+As tags descrevem a **minha parte** de cada atividade, e não o projeto inteiro. Vêm das fontes listadas no início: o texto dos relatórios, os documentos de cada trabalho, os repositórios dos projetos web e, nas atividades de geoprocessamento e cartografia da SEDUC, o currículo. As tags que pedem conferência estão na seção 10.
+
+### Tags por atividade
+
+**Projetos internos da SEDUC (Parte I)**
+
+| # | Atividade | Tipo | Aplicativos | Linguagens |
+| ---: | --- | --- | --- | --- |
+| 1 | Mapa Digital de Escolas SEDUC | Geoprocessamento, Banco de dados | GeoServer, QGIS | — |
+| 2 | SISPAGE — Painéis de Gestão | Gestão de sistemas, Business Intelligence | SISPAGE, Power BI | — |
+| 3 | Portal GEO | Geoprocessamento, Cartografia, Testes de sistema | QGIS, GeoServer | — |
+| 4 | Mapeamento das CDE's e CRE's | Geoprocessamento, Cartografia, Coleta de dados | KoBo Toolbox, QGIS | — |
+| 5 | Escolas em Risco Ambiental | Geoprocessamento, Análise ambiental | QGIS | — |
+| 6 | Atualização de Dados no Servidor — GeoServer | Banco de dados, Engenharia de dados, Geoprocessamento | GeoServer, PostgreSQL, PostGIS | SQL |
+| 7 | Produção Cartográfica | Cartografia, Geoprocessamento | QGIS, GeoServer | — |
+| 8 | Estudos Espaciais | Geoprocessamento, Sensoriamento remoto, Análise ambiental | QGIS, GeoServer | — |
+| 9 | BI Dados Educacionais | Business Intelligence, Engenharia de dados | Power BI | DAX, Power Query (M), Python, SQL |
+| 10 | BI Acompanhamento de Avaliação Contínua | Business Intelligence, Desenvolvimento web | Power BI | DAX |
+| 11 | BI Plano de Gestão Escolar + R3G | Business Intelligence | Power BI | DAX, Power Query (M) |
+| 12 | BI Monitoramento Pacto de Recomposição | Business Intelligence, Ciência de dados | Power BI, Google Forms, Google Sheets | DAX, Power Query (M) |
+| 13 | BI Monitoramento do Programa das Adolescências | Business Intelligence, Ciência de dados | Power BI, Google Forms, Google Sheets | DAX, Power Query (M) |
+| 14 | Georreferenciamento e plantas de todas as escolas | Geoprocessamento, Cartografia, Sensoriamento remoto | QGIS, Google Earth Engine, GeoServer | — |
+| 15 | Mapeamento e georreferenciamento das escolas da capital e do interior | Geoprocessamento | Google Earth, ArcGIS Pro, PostgreSQL, GeoServer | — |
+| 16 | Criação e gerenciamento do GeoServer da SEDUC | Banco de dados, Engenharia de dados | GeoServer, PostgreSQL, PostGIS | SQL |
+| 17 | Plantas de localização das escolas | Cartografia, Geoprocessamento, Sensoriamento remoto | QGIS | — |
+| 18 | Mapa de coordenadorias SEDUC | Cartografia | QGIS | — |
+| 19 | Mapa de coordenadorias de Manaus e regionais | Cartografia | QGIS | — |
+| 20 | Mapa indígena e educação SEDUC | Cartografia, Geoprocessamento | QGIS | — |
+| 21 | Mapa administrativo SEDUC | Cartografia, Geoprocessamento | QGIS | — |
+| 22 | Painéis web das Políticas Educacionais | Business Intelligence, Desenvolvimento web, Engenharia de dados, Ciência de dados, Prototipação | Power BI, Google Sheets, Supabase, Vite, ECharts, Vercel, Git, FigCraft | JavaScript, Python, SQL, DAX, HTML/CSS |
+| 23 | Padrão Mínimo dos Ambientes Escolares (web) | Business Intelligence, Desenvolvimento web, Engenharia de dados, Ciência de dados, Prototipação | Power BI, Google Sheets, Vite, ECharts, Vercel, Git, FigCraft | Python, JavaScript, SQL, DAX, HTML/CSS |
+| 24 | Gestão de Contratos DETIN | Desenvolvimento web, Banco de dados, Prototipação | Next.js, PostgreSQL, Docker, Vercel, Git, FigCraft, Google Apps Script | TypeScript, SQL, JavaScript |
+
+**Projetos externos (Parte II)**
+
+| # | Atividade | Tipo | Aplicativos | Linguagens |
+| ---: | --- | --- | --- | --- |
+| 25 | Monografia: mineração de ouro em Humaitá | Pesquisa acadêmica, Geoprocessamento, Cartografia | QGIS, Excel | — |
+| 26 | Diagnóstico socioambiental da comunidade Centenário | Pesquisa acadêmica, Cartografia, Coleta de dados, Análise ambiental | QGIS, Google Maps, GPS portátil | — |
+| 27 | Diagnóstico e gestão da bacia do São Raimundo | Pesquisa acadêmica, Geoprocessamento, Sensoriamento remoto, Análise ambiental, Cartografia | QGIS, Google Earth | — |
+| 28 | Mapa de localização com evidência de APP — Dom Pedro I | Cartografia, Sensoriamento remoto, Análise ambiental | QGIS, ArcGIS Pro | — |
+| 29 | Mapeamento de rotas fluviais para a SEMED | Geoprocessamento, Coleta de dados, Cartografia | ArcGIS Pro, GPS portátil | — |
+
+### Índice de tags
+
+Os números são os das atividades no quadro geral. As tags estão em ordem de frequência.
+
+**Tipo de trabalho**
+
+| Tipo de trabalho | Internos | Externos | Total |
+| --- | --- | --- | ---: |
+| `Geoprocessamento` | 1, 3, 4, 5, 6, 7, 8, 14, 15, 17, 20, 21 | 25, 27, 29 | 15 |
+| `Cartografia` | 3, 4, 7, 14, 17, 18, 19, 20, 21 | 25, 26, 27, 28, 29 | 14 |
+| `Business Intelligence` | 2, 9, 10, 11, 12, 13, 22, 23 | — | 8 |
+| `Análise ambiental` | 5, 8 | 26, 27, 28 | 5 |
+| `Engenharia de dados` | 6, 9, 16, 22, 23 | — | 5 |
+| `Sensoriamento remoto` | 8, 14, 17 | 27, 28 | 5 |
+| `Banco de dados` | 1, 6, 16, 24 | — | 4 |
+| `Ciência de dados` | 12, 13, 22, 23 | — | 4 |
+| `Desenvolvimento web` | 10, 22, 23, 24 | — | 4 |
+| `Coleta de dados` | 4 | 26, 29 | 3 |
+| `Pesquisa acadêmica` | — | 25, 26, 27 | 3 |
+| `Prototipação` | 22, 23, 24 | — | 3 |
+| `Gestão de sistemas` | 2 | — | 1 |
+| `Testes de sistema` | 3 | — | 1 |
+
+**Aplicativos**
+
+| Aplicativo | Internos | Externos | Total |
+| --- | --- | --- | ---: |
+| `QGIS` | 1, 3, 4, 5, 7, 8, 14, 17, 18, 19, 20, 21 | 25, 26, 27, 28 | 16 |
+| `GeoServer` | 1, 3, 6, 7, 8, 14, 15, 16 | — | 8 |
+| `Power BI` | 2, 9, 10, 11, 12, 13, 22, 23 | — | 8 |
+| `Google Sheets` | 12, 13, 22, 23 | — | 4 |
+| `PostgreSQL` | 6, 15, 16, 24 | — | 4 |
+| `ArcGIS Pro` | 15 | 28, 29 | 3 |
+| `FigCraft` | 22, 23, 24 | — | 3 |
+| `Git` | 22, 23, 24 | — | 3 |
+| `Vercel` | 22, 23, 24 | — | 3 |
+| `ECharts` | 22, 23 | — | 2 |
+| `Google Earth` | 15 | 27 | 2 |
+| `Google Forms` | 12, 13 | — | 2 |
+| `GPS portátil` | — | 26, 29 | 2 |
+| `PostGIS` | 6, 16 | — | 2 |
+| `Vite` | 22, 23 | — | 2 |
+| `Docker` | 24 | — | 1 |
+| `Excel` | — | 25 | 1 |
+| `Google Apps Script` | 24 | — | 1 |
+| `Google Earth Engine` | 14 | — | 1 |
+| `Google Maps` | — | 26 | 1 |
+| `KoBo Toolbox` | 4 | — | 1 |
+| `Next.js` | 24 | — | 1 |
+| `SISPAGE` | 2 | — | 1 |
+| `Supabase` | 22 | — | 1 |
+
+**Linguagens**
+
+| Linguagem | Internos | Externos | Total |
+| --- | --- | --- | ---: |
+| `DAX` | 9, 10, 11, 12, 13, 22, 23 | — | 7 |
+| `SQL` | 6, 9, 16, 22, 23, 24 | — | 6 |
+| `Power Query (M)` | 9, 11, 12, 13 | — | 4 |
+| `JavaScript` | 22, 23, 24 | — | 3 |
+| `Python` | 9, 22, 23 | — | 3 |
+| `HTML/CSS` | 22, 23 | — | 2 |
+| `TypeScript` | 24 | — | 1 |
 
 ---
 
@@ -80,7 +218,7 @@ São **48 imagens** em 18 atividades; 10 atividades ainda não têm imagem (veja
 
 A GETAG faz parte do Departamento de Tecnologia da Informação (DETIN) da SEDUC-AM. Segundo o relatório anual, é uma unidade multidisciplinar que concebe, desenvolve, implementa, monitora e aprimora soluções tecnológicas para os processos administrativos, educacionais e de gestão da Secretaria. O escopo reúne engenharia de software, análise de dados, geoprocessamento, business intelligence e automação de processos.
 
-Faço parte da **equipe de geoprocessamento** e atuo também nos painéis de BI e em sistemas da gerência. Os mapas e plantas produzidos em 2025 e 2026 trazem a equipe nos créditos:
+Esta seção vale para os projetos internos (Parte I). Faço parte da **equipe de geoprocessamento** e atuo também nos painéis de BI e em sistemas da gerência. Os mapas e plantas produzidos em 2025 e 2026 trazem a equipe nos créditos:
 
 | Nome | Função nos créditos dos mapas |
 | --- | --- |
@@ -98,15 +236,12 @@ No **mapa administrativo de 2026**, o crédito separa as funções: "Geoprocessa
 
 ## 3. Linha do tempo pelas datas impressas nos produtos
 
-A documentação informa só o intervalo "2023–2025" para os trabalhos fora do relatório. As imagens, porém, trazem datas que ajudam a situar cada entrega. Nos trabalhos acadêmicos e no projeto externo, as datas vêm dos mapas e dos documentos de origem; nas migrações para a web (seção 9), da documentação dos projetos:
+A linha do tempo está separada em projetos internos e externos. A documentação informa só o intervalo "2023–2025" para os trabalhos de cartografia fora do relatório. As imagens, porém, trazem datas que ajudam a situar cada entrega. Nas migrações para a web (seção 8), as datas vêm da documentação dos projetos; nos projetos externos (seção 9), dos mapas e dos documentos de origem.
+
+### 3.1 Projetos internos da SEDUC
 
 | Data | Produto | Atividade |
 | --- | --- | --- |
-| 2024 | Quatro mapas da bacia do São Raimundo: hierarquia dos canais, uso do solo em 2011 e em 2021 e uso do solo nas APPs | Diagnóstico e gestão da bacia do São Raimundo |
-| out/2024 | Trabalho de campo na comunidade Centenário: coleta de coordenadas e croqui manual (as datas variam dentro do relatório; veja a seção 10) | Diagnóstico socioambiental da comunidade Centenário |
-| 2024 | Mapas de localização e de organização da comunidade Centenário, feitos no QGIS com as coordenadas do campo | Diagnóstico socioambiental da comunidade Centenário |
-| 11/12/2024 | Acesso aos dados do SIGMINE; os três mapas do TCC são datados de 2024 | TCC: mineração de ouro em Humaitá |
-| 2025 | Prancha do mapa de localização com evidência de APP (ano inferido do número da ART) | Mapa de localização com evidência de APP — Dom Pedro I |
 | 01/02/2025 | Processamento dos dados de escolas e alunos por coordenadoria regional | Mapeamento das CDE's e CRE's |
 | 02/04/2025 | Mapa "Total de escolas e alunos matriculados por coordenadorias regionais" | Mapeamento das CDE's e CRE's |
 | 29/04/2025 | Mapa administrativo das coordenadorias, com escolas e sedes | Mapa de coordenadorias SEDUC |
@@ -126,7 +261,25 @@ A documentação informa só o intervalo "2023–2025" para os trabalhos fora do
 | 11/12/2026 | Fechamento da migração de todas as telas de Contratos para o desenho do protótipo, publicado na homologação | Gestão de Contratos DETIN |
 | 16/12/2026 | Última atualização visível nos painéis do Pacto, das Adolescências e do Plano de Gestão 2026 | BIs 2.23, 2.24 e 2.25 |
 
+### 3.2 Projetos externos
+
+| Data | Produto | Atividade |
+| --- | --- | --- |
+| 01/06/2023 | Visita à Escola Municipal Sílvio Romero no trabalho de campo do mapeamento de rotas fluviais (data da foto) | Mapeamento de rotas fluviais para a SEMED |
+| 2024 | Quatro mapas da bacia do São Raimundo: hierarquia dos canais, uso do solo em 2011 e em 2021 e uso do solo nas APPs | Diagnóstico e gestão da bacia do São Raimundo |
+| 21 a 24/10/2024 | Trabalho de campo na comunidade Centenário: coleta de coordenadas e croqui manual. As fotos de campo são de 22 e 23/10/2024 | Diagnóstico socioambiental da comunidade Centenário |
+| 2024 | Mapas de localização e de organização da comunidade Centenário, feitos no QGIS com as coordenadas do campo | Diagnóstico socioambiental da comunidade Centenário |
+| 11/12/2024 | Acesso aos dados do SIGMINE; os três mapas da monografia são datados de 2024 | Monografia: mineração de ouro em Humaitá |
+| 28/12/2024 | Artigo sobre a comunidade Centenário recebido pela *Revista Verde Grande* | Diagnóstico socioambiental da comunidade Centenário |
+| 2025 | Prancha do mapa de localização com evidência de APP (ano inferido do número da ART) | Mapa de localização com evidência de APP — Dom Pedro I |
+| 16/02/2026 | Artigo sobre a comunidade Centenário aceito para publicação | Diagnóstico socioambiental da comunidade Centenário |
+| 31/08/2026 | Artigo sobre a comunidade Centenário publicado (v. 8, n. 2) | Diagnóstico socioambiental da comunidade Centenário |
+
 ---
+
+# Parte I — Projetos internos da SEDUC
+
+Vinte e quatro atividades feitas na SEDUC-AM, na GETAG/DETIN, de 2023 a 2026: os 13 itens do Relatório GETAG 2025 (seções 4 a 6), oito trabalhos de cartografia e geoprocessamento que não constam no relatório (seção 7) e três migrações para a web, de 2026, ainda em desenvolvimento (seção 8).
 
 ## 4. Sistemas
 
@@ -135,6 +288,8 @@ Três dos quinze sistemas entregues pela GETAG em 2025 tiveram a minha participa
 ### 4.1 Mapa Digital de Escolas SEDUC — item 1.10
 
 **Categoria:** Sistemas · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 1.10
+
+**Tipo:** `Geoprocessamento` `Banco de dados` · **Aplicativos:** `GeoServer` `QGIS` · **Linguagens:** —
 
 **O projeto.** Aplicação web integrada ao site oficial da SEDUC que mostra, em mapa interativo, todas as escolas estaduais sob gestão da Secretaria. É uma ferramenta de consulta pública: qualquer cidadão pode navegar pelas regiões do estado, buscar escolas por nome, município ou distrito e filtrar por nível de ensino (fundamental, médio) e modalidade (EJA, escolas indígenas). Ao clicar numa escola, a aplicação mostra o nome completo e o código SIGEAM. Funciona em celular, tablet e computador, e os dados vêm sincronizados com o banco de informações da SEDUC.
 
@@ -172,6 +327,8 @@ export default activity;
 ### 4.2 SISPAGE — Painéis de Gestão — item 1.12
 
 **Categoria:** Sistemas · **Período:** em andamento · **Atuação:** Manutenção · **Item do relatório:** 1.12
+
+**Tipo:** `Gestão de sistemas` `Business Intelligence` · **Aplicativos:** `SISPAGE` `Power BI` · **Linguagens:** —
 
 **O projeto.** O SISPAGE centraliza o cadastro dos painéis de BI da SEDUC-AM e o controle de acesso aos dashboards institucionais. Cada painel é registrado com descrição, link de acesso e responsáveis, e organizado por área ou departamento. Um módulo próprio libera ou restringe o acesso de cada usuário, com permissões de visualização, edição ou administração. O login usa o e-mail institucional e o sistema registra auditoria e rastreamento dos acessos.
 
@@ -212,6 +369,8 @@ export default activity;
 
 **Categoria:** Sistemas · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 1.14
 
+**Tipo:** `Geoprocessamento` `Cartografia` `Testes de sistema` · **Aplicativos:** `QGIS` `GeoServer` · **Linguagens:** —
+
 **O projeto.** Plataforma pensada para centralizar e disponibilizar informações geoespaciais e dados estruturais da rede estadual de educação. A demanda incluiu o mockup do portal e a organização e padronização documental das características físicas das escolas: plantas de localização, coordenadas geográficas e dados de infraestrutura.
 
 **Minha atuação.** Participação com ressalva: **não desenvolvi o sistema**. Atuei nos testes e produzi o conteúdo que o portal disponibiliza: plantas, coordenadas e dados estruturais das unidades escolares. Esse conteúdo vem do georreferenciamento e das plantas feitas escola por escola (atividades 14 e 17) e da produção cartográfica de 2025 (atividade 7).
@@ -235,7 +394,7 @@ const activity = {
   atuacao: "participacao",
   papel: "Participei dos testes do portal e produzi o conteúdo que ele disponibiliza: plantas, coordenadas e dados estruturais das unidades escolares.",
   descricao:
-    "O Portal GEO foi concebido para centralizar e disponibilizar informações geoespaciais e dados estruturais da rede estadual de educação. A demanda incluiu o mockup da plataforma e a padronização documental das características físicas das escolas, como plantas de localização, coordenadas geográficas e dados de infraestrutura. Não desenvolvi o sistema: atuei nos testes e na produção desse conteúdo, que vem do georreferenciamento e das plantas cartográficas feitas escola por escola.",
+    "O Portal GEO foi concebido para centralizar e disponibilizar informações geoespaciais e dados estruturais da rede estadual de educação. A demanda incluiu o mockup da plataforma e a padronização documental das características físicas das escolas, como plantas de localização, coordenadas geográficas e dados de infraestrutura. Produzi esse conteúdo, levantado escola por escola, e participei dos testes da plataforma.",
   itemRelatorio: "1.14",
   imagens: [],
   destaque: false,
@@ -255,6 +414,8 @@ Como integrante da equipe de geoprocessamento, participei das cinco frentes de g
 ### 5.1 Mapeamento das CDE's e CRE's — item 2.10
 
 **Categoria:** Geoprocessamento · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 2.10
+
+**Tipo:** `Geoprocessamento` `Cartografia` `Coleta de dados` · **Aplicativos:** `KoBo Toolbox` `QGIS` · **Linguagens:** —
 
 **O projeto.** Identificar e registrar com precisão a localização das Coordenadorias Distritais (CDEs) e Regionais (CREs) de Educação, para dar continuidade aos fluxos de demandas da Secretaria. Cada coordenadoria foi identificada e mapeada, separando as da capital das que ficam nos municípios. A coleta foi feita por questionário na plataforma **KoBo Toolbox**, com informações geográficas e descritivas. O resultado esperado era registrar as coordenadas exatas, identificar os representantes de cada unidade e consolidar tudo num mapa digital interativo.
 
@@ -326,6 +487,8 @@ export default activity;
 
 **Categoria:** Geoprocessamento · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 2.11
 
+**Tipo:** `Geoprocessamento` `Análise ambiental` · **Aplicativos:** `QGIS` · **Linguagens:** —
+
 **O projeto.** Identificar os loteamentos das escolas estaduais situados em áreas suscetíveis a riscos: inundações, erosões e deslizamentos de terra. Os objetivos são identificar as escolas em áreas de risco, classificar a tipologia desses riscos, sistematizar as informações geoambientais dos territórios afetados, mapear as escolas nesses locais e consolidar tudo num relatório para a Secretaria. A metodologia usa dados secundários da **CPRM** e o mapeamento de áreas de risco da **Defesa Civil do Amazonas**, além de planilhas com informações geográficas e ambientais das escolas e das áreas mapeadas. A finalidade é prevenir desastres, proteger a comunidade escolar e direcionar recursos às regiões mais vulneráveis.
 
 **Minha atuação.** Participei da identificação das escolas em áreas de risco, cruzando os dados da CPRM e da Defesa Civil com a base de escolas.
@@ -362,6 +525,8 @@ export default activity;
 ### 5.3 Atualização de Dados no Servidor — GeoServer — item 2.12
 
 **Categoria:** Geoprocessamento · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 2.12
+
+**Tipo:** `Banco de dados` `Engenharia de dados` `Geoprocessamento` · **Aplicativos:** `GeoServer` `PostgreSQL` `PostGIS` · **Linguagens:** `SQL`
 
 **O projeto.** Atualizar o banco de dados do servidor geográfico com informações estratégicas, estatísticas, geográficas, territoriais e de infraestrutura das escolas da rede estadual. O escopo abrange o quantitativo de escolas, as estruturas e dimensões políticas da rede, a identificação de comunidades do interior e de escolas indígenas, os limites municipais e administrativos e as características físicas das escolas: dimensões do loteamento, estacionamentos, áreas livres e piscinas. Também inclui a gestão da base de escolas, com a inclusão de novas coordenadas e o tratamento das localizações inativas.
 
@@ -400,6 +565,8 @@ export default activity;
 ### 5.4 Produção Cartográfica — item 2.13
 
 **Categoria:** Geoprocessamento · **Período:** 2025 · **Atuação:** Execução · **Item do relatório:** 2.13
+
+**Tipo:** `Cartografia` `Geoprocessamento` · **Aplicativos:** `QGIS` `GeoServer` · **Linguagens:** —
 
 **O projeto.** Elaborar mapas técnicos e temáticos, plantas topográficas e plantas de situação e localização das escolas. O escopo é espacializar com rigor os dados administrativos e gerenciais da SEDUC, consumidos do banco de dados geográfico institucional (GeoServer), usando técnicas de cartografia e Sistemas de Informação Geográfica (SIG). O resultado dá embasamento técnico ao planejamento territorial, aos projetos de infraestrutura e às demandas processuais da Secretaria.
 
@@ -441,6 +608,8 @@ export default activity;
 
 **Categoria:** Geoprocessamento · **Período:** 2025 · **Atuação:** Participação · **Item do relatório:** 2.14
 
+**Tipo:** `Geoprocessamento` `Sensoriamento remoto` `Análise ambiental` · **Aplicativos:** `QGIS` `GeoServer` · **Linguagens:** —
+
 **O projeto.** Analisar a cobertura vegetal e as áreas verdes de três escolas da rede estadual, no âmbito do planejamento ambiental. O levantamento detalhado da vegetação foi validado, comparado e integrado ao banco de dados geoespacial (GeoServer). O estudo caracteriza o passivo ambiental, identifica espaços com potencial de limpeza ou proteção e subsidia o uso do solo e as melhorias de infraestrutura das escolas sob a ótica da sustentabilidade.
 
 **Minha atuação.** Participei, com a equipe, da análise de cobertura vegetal e áreas verdes das três escolas, com validação e integração dos registros ao GeoServer.
@@ -480,15 +649,17 @@ export default activity;
 
 Cinco painéis do relatório tiveram a minha atuação: **três de autoria**, um em atualização contínua e um com apoio no tratamento dos dados. Os três painéis de autoria e o de Avaliação Contínua seguem o mesmo padrão visual: cabeçalho com a marca da SEDUC, filtros no topo ou na lateral, indicadores em cartões, gráficos e tabela, e rodapé com a fonte de dados, a data da última atualização e as marcas DETIN/GETAG.
 
-Os painéis desta seção estão no Power BI e **continuam em uso**. Três deles (Avaliação Contínua, Pacto de Recomposição e Programa das Adolescências) estão sendo migrados para a web. As versões web, ainda em desenvolvimento, estão na seção 9.
+Os painéis desta seção estão no Power BI e **continuam em uso**. Três deles (Avaliação Contínua, Pacto de Recomposição e Programa das Adolescências) estão sendo migrados para a web. As versões web, ainda em desenvolvimento, estão na seção 8.
 
 ### 6.1 BI Dados Educacionais — item 2.17
 
 **Categoria:** BI · **Período:** 2025 · **Atuação:** Apoio · **Item do relatório:** 2.17
 
+**Tipo:** `Business Intelligence` `Engenharia de dados` · **Aplicativos:** `Power BI` · **Linguagens:** `DAX` `Power Query (M)` `Python` `SQL`
+
 **O projeto.** Painel para acompanhar os principais indicadores da educação, com o quantitativo de alunos e as escolas da capital e do interior. Reúne o IDEB das escolas, dados de localização, identificação dos gestores e filtros para explorar as informações de forma dinâmica.
 
-**Minha atuação.** Apoio no processamento dos dados que alimentam o painel.
+**Minha atuação.** Apoio no processamento dos dados que alimentam o painel, com Power Query, DAX, Python e SQL.
 
 **Imagem**
 
@@ -541,11 +712,13 @@ export default activity;
 
 **Categoria:** BI · **Período:** em andamento · **Atuação:** Manutenção · **Item do relatório:** 2.20 · **Setor solicitante:** DEGESC/NIG
 
+**Tipo:** `Business Intelligence` `Desenvolvimento web` · **Aplicativos:** `Power BI` · **Linguagens:** `DAX`
+
 **O projeto.** Painel que mostra os níveis de participação nas avaliações por ciclo, ano e componente curricular, apoiando análises e decisões no acompanhamento das ações do Pacto pela Recomposição das Aprendizagens.
 
 **Minha atuação.** Atualização do painel, em andamento.
 
-**Migração para a web.** Como parte da manutenção, estou levando este painel do Power BI para a web, para a mesma central de painéis da Recomposição e da Escola das Adolescências (seção 9.1). Por enquanto, a central abre o painel do Power BI em nova aba, como "painel externo". **O painel do Power BI continua sendo o oficial, em uso.**
+**Migração para a web.** Como parte da manutenção, estou levando este painel do Power BI para a web, para a mesma central de painéis da Recomposição e da Escola das Adolescências (seção 8.1). Por enquanto, a central abre o painel do Power BI em nova aba, como "painel externo". **O painel do Power BI continua sendo o oficial, em uso.**
 
 **Imagem**
 
@@ -600,6 +773,8 @@ export default activity;
 ### 6.3 BI Plano de Gestão Escolar + R3G — item 2.23
 
 **Categoria:** BI · **Período:** 2025 · **Atuação:** Autoria · **Item do relatório:** 2.23
+
+**Tipo:** `Business Intelligence` · **Aplicativos:** `Power BI` · **Linguagens:** `DAX` `Power Query (M)`
 
 **O projeto.** Painel que atende ao Núcleo de Inteligência e Gestão (NIG) com uma visão integrada do andamento das ações da SEDUC, por meio de quantitativos e status atualizados. A base de dados é alimentada pelo núcleo e por seus assessores, e o painel permite acompanhar o encaminhamento operacional, os estágios de execução e os cronogramas de entrega por tipo de plano. Gráficos e indicadores ajudam os gestores a avaliar a eficácia das ações e o cumprimento dos prazos.
 
@@ -658,11 +833,13 @@ export default activity;
 
 **Categoria:** BI · **Período:** 2025 · **Atuação:** Autoria · **Item do relatório:** 2.24
 
+**Tipo:** `Business Intelligence` `Ciência de dados` · **Aplicativos:** `Power BI` `Google Forms` `Google Sheets` · **Linguagens:** `DAX` `Power Query (M)`
+
 **O projeto.** Dashboard interativo para o monitoramento estratégico das ações do **Pacto Nacional pela Recomposição das Aprendizagens** voltadas ao Ensino Fundamental nas escolas das adolescências. Permite aos gestores acompanhar em detalhe os indicadores de desempenho e o status de execução de cada iniciativa nas escolas. Os dados são coletados por formulários digitais sob governança do Núcleo de Gestão Curricular (NGC) e depois processados, tratados e estruturados pela GETAG. O painel dá transparência e base analítica à execução do programa federal.
 
 **Minha atuação.** Autoria do painel.
 
-**Versão web.** Estou migrando o painel para a web (seção 9.1). A versão web está em desenvolvimento; **este painel do Power BI continua sendo o oficial, em uso.**
+**Versão web.** Estou migrando o painel para a web (seção 8.1). A versão web está em desenvolvimento; **este painel do Power BI continua sendo o oficial, em uso.**
 
 **Imagem**
 
@@ -715,11 +892,13 @@ export default activity;
 
 **Categoria:** BI · **Período:** 2025 · **Atuação:** Autoria · **Item do relatório:** 2.25
 
+**Tipo:** `Business Intelligence` `Ciência de dados` · **Aplicativos:** `Power BI` `Google Forms` `Google Sheets` · **Linguagens:** `DAX` `Power Query (M)`
+
 **O projeto.** Dashboard interativo para consolidar e monitorar a situação dos **Clubes de Aprendizagem**, que compõem o Pacto Nacional pela Recomposição das Aprendizagens nas Escolas das Adolescências. Mostra os estágios e fatores de situação de cada escola por indicador e uma visão consolidada da rede estadual participante. Os dados vêm de um formulário digital estruturado e exigido pelo NGC, em que as escolas informaram as suas características; a GETAG recebeu, processou e estruturou os dados e criou as representações gráficas para leitura gerencial.
 
 **Minha atuação.** Autoria do painel.
 
-**Versão web.** Estou migrando o painel para a web (seção 9.1). A versão web está em desenvolvimento; **este painel do Power BI continua sendo o oficial, em uso.**
+**Versão web.** Estou migrando o painel para a web (seção 8.1). A versão web está em desenvolvimento; **este painel do Power BI continua sendo o oficial, em uso.**
 
 **Imagem**
 
@@ -780,6 +959,8 @@ Oito entregas feitas entre 2023 e 2026 não constam no Relatório GETAG 2025. El
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Execução · **Destaque**
 
+**Tipo:** `Geoprocessamento` `Cartografia` `Sensoriamento remoto` · **Aplicativos:** `QGIS` `Google Earth Engine` `GeoServer` · **Linguagens:** —
+
 **O trabalho.** Georreferenciamento e produção das plantas cartográficas de **todas as escolas da SEDUC**, escola por escola. É o projeto mais extenso do período, e as plantas resultantes alimentaram o Portal GEO.
 
 **Minha atuação.** Execução, escola por escola.
@@ -817,9 +998,11 @@ export default activity;
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Execução
 
+**Tipo:** `Geoprocessamento` · **Aplicativos:** `Google Earth` `ArcGIS Pro` `PostgreSQL` `GeoServer` · **Linguagens:** —
+
 **O trabalho.** Mapeamento e georreferenciamento das escolas estaduais em Manaus e nos municípios do interior.
 
-**Minha atuação.** Execução do mapeamento e do georreferenciamento das escolas.
+**Minha atuação.** Execução do mapeamento e do georreferenciamento das escolas: localização conferida no Google Earth, coordenadas tratadas no ArcGIS Pro e base guardada no PostgreSQL e publicada no GeoServer.
 
 **Entregas e evidências**
 
@@ -852,6 +1035,8 @@ export default activity;
 ### 7.3 Criação e gerenciamento do GeoServer da SEDUC
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Participação
+
+**Tipo:** `Banco de dados` `Engenharia de dados` · **Aplicativos:** `GeoServer` `PostgreSQL` `PostGIS` · **Linguagens:** `SQL`
 
 **O trabalho.** Criação e gerenciamento do servidor geográfico institucional da SEDUC, que reúne as camadas usadas nas análises e nos produtos cartográficos.
 
@@ -889,6 +1074,8 @@ export default activity;
 ### 7.4 Plantas de localização das escolas
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Execução
+
+**Tipo:** `Cartografia` `Geoprocessamento` `Sensoriamento remoto` · **Aplicativos:** `QGIS` · **Linguagens:** —
 
 **O trabalho.** Plantas de localização das escolas estaduais, no padrão usado pelo Portal GEO.
 
@@ -987,6 +1174,8 @@ export default activity;
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Participação
 
+**Tipo:** `Cartografia` · **Aplicativos:** `QGIS` · **Linguagens:** —
+
 **O trabalho.** Mapa administrativo das coordenadorias da SEDUC na área urbana de Manaus.
 
 **Minha atuação.** Participação na criação do mapa.
@@ -1038,6 +1227,8 @@ export default activity;
 ### 7.6 Mapa de coordenadorias de Manaus e coordenadorias regionais
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Execução
+
+**Tipo:** `Cartografia` · **Aplicativos:** `QGIS` · **Linguagens:** —
 
 **O trabalho.** Série de mapas da divisão administrativa das coordenadorias da SEDUC: um mapa geral das sete Coordenadorias Distritais de Educação (CDEs) de Manaus, um mapa para cada CDE e o mapa das coordenadorias regionais do interior.
 
@@ -1179,6 +1370,8 @@ export default activity;
 
 **Categoria:** Cartografia · **Período:** 2023–2025 · **Atuação:** Execução
 
+**Tipo:** `Cartografia` `Geoprocessamento` · **Aplicativos:** `QGIS` · **Linguagens:** —
+
 **O trabalho.** Mapa das escolas indígenas da rede estadual de educação do Amazonas.
 
 **Minha atuação.** Execução do mapa.
@@ -1231,6 +1424,8 @@ export default activity;
 ### 7.8 Mapa administrativo SEDUC
 
 **Categoria:** Cartografia · **Período:** 2026 · **Atuação:** Execução
+
+**Tipo:** `Cartografia` `Geoprocessamento` · **Aplicativos:** `QGIS` · **Linguagens:** —
 
 **O trabalho.** Mapa administrativo da Secretaria de Estado de Educação e Desporto Escolar do Amazonas, edição 2026.
 
@@ -1285,468 +1480,7 @@ export default activity;
 
 ---
 
-## 8. Trabalhos acadêmicos e projeto externo (2024 e 2025)
-
-Os quatro trabalhos desta seção não são da SEDUC. Três são da graduação em Geografia e um é uma prancha técnica feita para um cliente privado. Entram no relatório porque usam a mesma base técnica do trabalho na GETAG: o tratamento de bases oficiais ou de dados de campo e a produção cartográfica em SIG, as mesmas competências do georreferenciamento das escolas, do GeoServer e do Portal GEO. Juntos, cobrem todas as escalas: o estado e o município no TCC, uma comunidade ribeirinha levantada casa a casa, uma bacia urbana analisada com sensoriamento remoto e, por fim, um único lote.
-
-Cada pasta traz um `relatorio.md` com o que foi extraído do documento original. As informações abaixo vêm desses arquivos e foram conferidas com as imagens; as divergências estão na seção 10.
-
-**Categoria no site.** O site tem só quatro categorias: sistemas, geoprocessamento, BI e cartografia. Nos blocos, os quatro trabalhos ficaram em `cartografia`, porque em todos a minha parte é a produção cartográfica. Para separá-los seria preciso criar uma categoria nova no código (veja a seção 10).
-
-### 8.1 TCC — Dinâmica espacial e o circuito espacial da mineração de ouro em Humaitá
-
-**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024 · **Atuação:** Autoria · **Destaque**
-
-**O trabalho.** Monografia de conclusão do curso de Geografia sobre a dinâmica espacial da mineração de ouro em Humaitá, no sul do Amazonas, entre 2010 e 2024. Parte dos conceitos de circuito espacial da produção e de círculos de cooperação no espaço, de Milton Santos, para tratar a extração de ouro não como atividade isolada, mas como um circuito que liga extração, transporte, beneficiamento e venda nas escalas local, regional e global. O texto mostra como as políticas de integração da Amazônia, as rodovias BR-319 e BR-230 e o rio Madeira fizeram de Humaitá um entreposto logístico do ouro. A parte empírica trata 15 anos de processos minerários do SIGMINE, agrupados em cinco triênios, e os leva para mapas próprios.
-
-**Minha atuação.** Autoria da monografia, do tratamento dos dados do SIGMINE e dos três mapas.
-
-| Campo | Valor |
-| --- | --- |
-| Tipo | Monografia de conclusão de curso (Geografia), com 48 páginas e 3 capítulos |
-| Recorte | Município de Humaitá (AM), de 2010 a 2024 |
-| Base teórica | Milton Santos: circuito espacial da produção e círculos de cooperação no espaço |
-| Dados | SIGMINE, o Sistema de Informações Geográficas da Mineração (ANM/MME), acessado em 11/12/2024 |
-| Ferramentas | SIG para os mapas e a análise espacial; Excel para tabular e plotar |
-| Mapas | 3 de minha autoria, em coordenadas geográficas SIRGAS 2000, Manaus, 2024 |
-
-**Objetivos.** O objetivo geral é analisar a dinâmica espacial da mineração de ouro em Humaitá. Os específicos são identificar os sujeitos sociais, econômicos e políticos envolvidos, entender Humaitá como parte dos processos gerais da mineração de ouro na Amazônia e mapear a distribuição e a extensão da atividade no município.
-
-**Estrutura**
-
-- **Capítulo I — Circuito espacial da exploração do ouro na Amazônia:** a formação histórica da mineração na região, as políticas territoriais a partir dos anos 1960 (PIN, SUDAM, "integrar para não entregar"), a corrida do ouro dos anos 1970 a 1990 e o arcabouço conceitual de Milton Santos.
-- **Capítulo II — A mineração de ouro em Humaitá, sujeitos e escalas:** o ouro como commodity, do padrão-ouro a Bretton Woods e ao câmbio flutuante, e a posição de Humaitá entre o rio Madeira e as rodovias federais.
-- **Capítulo III — Distribuição espacial dos processos de mineração:** o método e a análise dos processos do SIGMINE em cinco triênios, com os mapas.
-
-**Método.** Os processos minerários do SIGMINE foram importados e tratados em SIG, tabulados no Excel e analisados triênio a triênio. Depois vieram a identificação dos agentes e dos círculos de cooperação (empresas, poder público, órgãos reguladores, cooperativas e garimpeiros) e a produção dos mapas. Por decisão de método, os agentes não são citados pelo nome, para manter a imparcialidade do estudo e não expor pessoas.
-
-**Resultado central: processos minerários por triênio (fonte: SIGMINE)**
-
-| Triênio | Processos | Fases | Leitura do trabalho |
-| --- | ---: | --- | --- |
-| 2010–2012 | 36 | 22 em disponibilidade, 9 de lavra garimpeira, 5 requerimentos de pesquisa | Preparação e catalogação de áreas com potencial mineral; extração ainda pequena diante das áreas disponíveis |
-| 2013–2015 | 3 | 1 apto para disponibilidade, 1 requerimento de pesquisa, 1 requerimento de lavra garimpeira | Forte desaceleração, atribuída aos desafios logísticos e ambientais e à queda do preço do ouro a partir de 2013 |
-| 2016–2018 | 136 | 134 requerimentos de lavra garimpeira, 2 em disponibilidade | Pico, com cooperativas e agentes privados mais fortes; ao mesmo tempo, mais exigências ambientais e atuação mais firme do IBAMA e da Polícia Federal |
-| 2019–2021 | 5 | 2 aptos para disponibilidade, 2 requerimentos de pesquisa, 1 autorização de pesquisa | Reorganização cautelosa, em áreas já conhecidas |
-| 2022–2024 | 17 | 13 requerimentos de lavra garimpeira, 3 autorizações de pesquisa, 1 requerimento de pesquisa | Retomada, com predomínio da lavra garimpeira |
-| **Total (calculado)** | **197** | | |
-
-O salto de 2016–2018 e a queda seguinte são o achado central: o número de processos acompanha o preço internacional do ouro e as mudanças na regulação.
-
-**Principais conclusões**
-
-- O circuito do ouro em Humaitá liga agentes de escalas muito diferentes: garimpeiros individuais, cooperativas familiares, corporações transnacionais, o Estado e organizações socioambientais.
-- Às margens do rio Madeira e no cruzamento da BR-319 com a BR-230, Humaitá se consolidou como entreposto da atividade, com pontos de venda de ouro, lojas de equipamentos, estaleiros, sindicatos e cooperativas.
-- O volume de registros sobe e desce com o preço internacional do ouro e com a regulação, o que mostra um sistema dependente de fatores externos.
-- O resultado é ambíguo: a economia local se movimenta, mas convive com desmatamento, contaminação por mercúrio e conflitos em áreas protegidas e terras indígenas, e a informalidade e a concentração dos lucros limitam o benefício para a população.
-
-**Imagens**
-
-![Mapa do estado do Amazonas com pontos de garimpo, mina e ocorrência não determinada, concentrados no sul e no sudeste do estado](../public/atividades/02-tcc-mineracao-ouro-humaita/imagens/01-ocorrencia-atividade-aurifera-amazonas.webp)
-
-*Ocorrência de atividade aurífera no Amazonas, por tipo de atividade. SIRGAS 2000, Manaus, 2024.*
-
-![Mapa de localização de Humaitá sobre imagem de satélite, com o rio Madeira cortando o município e as rodovias BR-319 e BR-230](../public/atividades/02-tcc-mineracao-ouro-humaita/imagens/02-localizacao-humaita.webp)
-
-*Localização do município de Humaitá (AM), com o rio Madeira e as rodovias BR-319 e BR-230. SIRGAS 2000, Manaus, 2024.*
-
-![Mapa de Humaitá com os polígonos dos processos minerários de ouro entre 2010 e 2024, hachurados por triênio e concentrados ao longo do rio Madeira](../public/atividades/02-tcc-mineracao-ouro-humaita/imagens/03-processos-auriferos-2010-2024.webp)
-
-*Processos auríferos em Humaitá de 2010 a 2024, por triênio. Fonte impressa no mapa: Ministério de Minas e Energia. SIRGAS 2000, Manaus, 2024.*
-
-O que os mapas mostram:
-
-- **Ocorrência de atividade aurífera no Amazonas:** pontos de garimpo (vermelho), mina (amarelo) e ocorrência não determinada (azul) sobre os limites municipais e a hidrografia, com mapa de situação no Brasil e escala gráfica de 0 a 300 km. As ocorrências se concentram no sul e no sudeste do estado; há outras dispersas no norte e no noroeste, perto das fronteiras.
-- **Localização de Humaitá:** o limite municipal sobre imagem de satélite, o rio Madeira, as rodovias BR-319 e BR-230 e a sede urbana, com os municípios vizinhos (Canutama, Tapauá, Manicoré, Novo Aripuanã, Apuí e Porto Velho) e o mapa de situação no Amazonas.
-- **Processos auríferos 2010–2024:** os polígonos dos processos hachurados por triênio (vermelho, amarelo, verde, laranja e roxo) sobre imagem de satélite. Eles se alinham ao longo do rio Madeira, com os maiores blocos no norte do município; os de 2013–2015 e 2016–2018 aparecem também a sudoeste, perto da BR-319. É o mapa-síntese do trabalho e a capa sugerida.
-
-**Ligação com o trabalho na SEDUC.** O TCC reúne num só projeto o que depois apliquei na GETAG: produção cartográfica em SIG, tratamento de uma base oficial georreferenciada e análise espacial.
-
-<details>
-<summary>Dados prontos para o sistema — <code>src/content/activities/02-tcc-mineracao-ouro-humaita.ts</code> (arquivo novo)</summary>
-
-```ts
-import type { RascunhoAtividade } from "../types";
-
-const activity = {
-  titulo: "Dinâmica espacial e o circuito espacial da mineração de ouro em Humaitá",
-  categoria: "cartografia",
-  periodo: "2024",
-  atuacao: "autoria",
-  papel: "Escrevi a monografia de conclusão do curso de Geografia, tratei os dados do SIGMINE e produzi os três mapas do trabalho.",
-  descricao:
-    "Monografia de conclusão do curso de Geografia sobre a dinâmica espacial da mineração de ouro em Humaitá, no sul do Amazonas, entre 2010 e 2024. A partir do conceito de circuito espacial da produção, de Milton Santos, o trabalho mostra como o rio Madeira e as rodovias BR-319 e BR-230 fizeram do município um entreposto do ouro. Os processos minerários do SIGMINE foram tratados em SIG e agrupados em cinco triênios, com um pico de requerimentos de lavra garimpeira entre 2016 e 2018. Os três mapas são de minha autoria e mostram a atividade no estado, a localização do município e os processos ao longo do rio Madeira.",
-  imagens: [
-    {
-      src: "/atividades/02-tcc-mineracao-ouro-humaita/imagens/03-processos-auriferos-2010-2024.webp",
-      alt: "Mapa de Humaitá com os polígonos dos processos minerários de ouro entre 2010 e 2024, coloridos por triênio e concentrados ao longo do rio Madeira.",
-      legenda: "Processos auríferos em Humaitá (AM), de 2010 a 2024, por triênio, a partir do SIGMINE.",
-      width: 2048,
-      height: 1448,
-    },
-    {
-      src: "/atividades/02-tcc-mineracao-ouro-humaita/imagens/01-ocorrencia-atividade-aurifera-amazonas.webp",
-      alt: "Mapa do estado do Amazonas com pontos de garimpo, mina e ocorrência não determinada, concentrados no sul e no sudeste do estado.",
-      legenda: "Ocorrência de atividade aurífera no Amazonas, por tipo de atividade.",
-      width: 2048,
-      height: 1448,
-    },
-    {
-      src: "/atividades/02-tcc-mineracao-ouro-humaita/imagens/02-localizacao-humaita.webp",
-      alt: "Mapa de localização de Humaitá, no sul do Amazonas, sobre imagem de satélite, com o rio Madeira cortando o município e as rodovias BR-319 e BR-230.",
-      legenda: "Localização de Humaitá (AM), com o rio Madeira e as rodovias BR-319 e BR-230.",
-      width: 2048,
-      height: 1448,
-    },
-  ],
-  destaque: true,
-} satisfies RascunhoAtividade;
-
-export default activity;
-```
-
-</details>
-
-### 8.2 Diagnóstico socioambiental da comunidade Centenário, Itacoatiara (AM)
-
-**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024 · **Atuação:** Participação · **Destaque**
-
-**O trabalho.** Relatório de diagnóstico socioambiental participativo, com o título "Entre rios, portos e cidade: a comunidade Centenário e as injustiças espaciais no município de Itacoatiara (AM – Brasil)". Foi feito no bacharelado em Geografia da UFAM, nas disciplinas Diagnóstico Sócio-Ambiental e Ação Participativa e Geografia Agrária, e tem 44 páginas. A comunidade ribeirinha Centenário ocupa há mais de um século a margem do rio Amazonas. Em 2024, a vazante histórica impediu os navios porta-contêineres de chegar aos portos de Manaus, e parte da estrutura portuária foi levada para Itacoatiara. Um dos portos provisórios foi instalado a cerca de 500 metros da comunidade, em 12/09/2024, e com ele vieram a especulação imobiliária, medições de terreno por empresas e restrições à pesca. O objetivo foi um diagnóstico participativo que apoie ações para fortalecer a posse da terra pela comunidade.
-
-**Minha atuação.** Coautoria do relatório (sou o 2º de 10 autores) e autoria da cartografia: os dois mapas e o croqui manual. Coletei coordenadas em campo com GPS portátil e celular e integrei os dados no QGIS para gerar os mapas de localização e de organização interna da comunidade, com áreas produtivas, acessos e infraestrutura básica. O croqui, desenhado à mão em campo, é atribuído a mim pelo nome na legenda da figura do relatório.
-
-| Campo | Valor |
-| --- | --- |
-| Instituição | UFAM — Instituto de Filosofia, Ciências Humanas e Sociais (IFCHS), Departamento de Geografia (DEGEO) |
-| Disciplinas | Diagnóstico Sócio-Ambiental e Ação Participativa; Geografia Agrária (bacharelado em Geografia) |
-| Ano e local | 2024, Manaus |
-| Autores | 10; sou o 2º da lista |
-| Campo | Outubro de 2024, com três pernoites na comunidade |
-| Amostra | 26 questionários estruturados, com 61 perguntas em 11 eixos, aplicados por cerca de 30 estudantes de graduação e pós-graduação |
-| Geoprocessamento | Coordenadas por GPS portátil e celular, integradas no QGIS; mapas em coordenadas geográficas SIRGAS 2000, Manaus, 2024 |
-
-**Método.** O trabalho teve dois momentos. O primeiro foi o levantamento bibliográfico sobre pesquisa participante, ocupação da Amazônia, conflitos socioterritoriais e as mudanças recentes em Itacoatiara. O segundo foi o campo: entrevistas estruturadas e não estruturadas com a maioria dos moradores, percursos a pé pela comunidade e visitas por estrada e por rio para observar as ocupações recentes por atores privados. O questionário cobre 11 eixos, de dados gerais e composição familiar a estrutura fundiária, renda, produção agropecuária, serviços e conflitos fundiários, o eixo mais longo, com 11 perguntas.
-
-**A comunidade**
-
-- Mais de 100 anos de ocupação, com pelo menos três gerações na mesma terra; a moradora mais antiga tem 87 anos. Os terrenos das famílias não têm muros nem cercas.
-- É vizinha do território do Quilombo Sagrado Coração de Jesus do Lago de Serpa, com cerca de 124 famílias, em fase final de demarcação pelo INCRA.
-- Vive da pesca no rio Amazonas (10 famílias) e do cultivo na várzea. A banana é o principal produto: 13 propriedades cultivam e 7 vendem, sobretudo em feiras e sem beneficiamento. Também há macaxeira, melancia, jerimum e mamão.
-- Os 14 moradores que estudam frequentam escolas da sede do município, nenhuma na zona rural; 42,9% vão a pé e 33% de moto particular.
-- A energia chega por uma ligação improvisada, sem transformador, para cerca de 30 casas, com lâmpadas piscando e queima de eletrodomésticos. O abastecimento de água oscila, e o acesso à cidade é um caminho precário, com uma ponte em más condições e sem iluminação pública.
-
-**As tensões territoriais, o achado central.** O porto provisório trouxe três tipos de pressão:
-
-1. **Especulação imobiliária e fundiária:** empresas do mercado imobiliário e de serviços, como estaleiros, anunciaram empreendimentos nas proximidades.
-2. **Medições e versões de venda das terras:** equipamentos de topografia foram vistos na comunidade, e circulam versões de que a área teria sido comprada por uma empresa do setor portuário, o que deixou os moradores inseguros.
-3. **Estruturas portuárias:** as ondas dos empurradores alagam canoas e prejudicam a pesca, e a Área de Segurança Portuária (Lei nº 12.815/2013 e normas da ANTAQ) permite que cada porto restrinja a navegação no entorno.
-
-Antes disso, na primeira década dos anos 2000, a prefeitura transformou o território rural no bairro Centenário. A comunidade manteve a organização ribeirinha, mas passou a pagar IPTU no lugar do ITR, sem receber os serviços urbanos correspondentes. O relatório lê esse conjunto como injustiça espacial: o padrão tradicional rio–várzea–floresta dá lugar a um modelo rio–porto–rodovia.
-
-**A proposta.** Como a comunidade não tem título definitivo nem usucapião, o relatório compara três caminhos de regularização e recomenda a Concessão de Direito Real de Uso (CDRU) coletiva, a única que protege também as áreas de uso comum e evita dividir o território em lotes privados.
-
-| Critério | CDRU coletiva | CDRU individual | Usucapião |
-| --- | --- | --- | --- |
-| Propriedade final | Continua pública | Continua pública | Passa ao possuidor |
-| Tempo de regularização | Mais rápido | Mais rápido | Pode ser longo |
-| Custo | Em geral mais baixo | Em geral mais baixo | Pode ser alto (processo judicial) |
-| Áreas de uso comum (margem do rio, ponte, acessos) | Entram na gestão coletiva | Ficam fora da gestão comunitária | Não se aplica |
-| Viabilidade | Sim, pela ocupação de mais de um século | Sim, mas divide a comunidade | Não: terra pública inalienável, por estar na margem do rio |
-
-O relatório traz ainda um diagnóstico físico do solo da várzea (Gleissolo Háplico de textura franco-siltosa, frágil diante de erosões como as terras caídas), que não é de minha autoria.
-
-**Imagens**
-
-![Mapa de satélite de Itacoatiara com o perímetro urbano em vermelho, o igarapé de Serpa em azul e a comunidade Centenário marcada a oeste da cidade, junto ao rio Amazonas](../public/atividades/03-diagnostico-comunidade-centenario/imagens/01-localizacao-comunidade-centenario.webp)
-
-*Localização da comunidade Centenário em relação à zona urbana de Itacoatiara (AM) e ao rio Amazonas. QGIS, SIRGAS 2000, Manaus, 2024.*
-
-![Mapa em ortofoto da comunidade Centenário, com as casas marcadas uma a uma dos dois lados do igarapé de Serpa e a ponte de acesso em vermelho](../public/atividades/03-diagnostico-comunidade-centenario/imagens/02-organizacao-comunidade-centenario.webp)
-
-*Organização da comunidade Centenário: casas, igarapé de Serpa e ponte de acesso, a partir de coordenadas coletadas em campo. QGIS, SIRGAS 2000, Manaus, 2024.*
-
-![Croqui a lápis da comunidade Centenário em duas páginas de caderno, com o rio Amazonas na base, as casas, o campo de futebol, o bananal e o igarapé de Serpa](../public/atividades/03-diagnostico-comunidade-centenario/imagens/03-croqui-manual-comunidade-centenario.webp)
-
-*Croqui manual da comunidade Centenário, desenhado em campo, 2024.*
-
-O que as peças mostram:
-
-- **Localização:** imagem de satélite com o perímetro da zona urbana de Itacoatiara em vermelho, o igarapé de Serpa em azul, o rio Amazonas ao sul e a comunidade a oeste da cidade, fora do perímetro urbano traçado. Escala gráfica de 0 a 1.500 m e mapa de situação no Amazonas.
-- **Organização da comunidade:** ortofoto de alta resolução com cada casa marcada, o igarapé de Serpa, a ponte de acesso em vermelho e a margem do rio Amazonas, com escala gráfica de 0 a 100 m e mapa de situação no município (Itapiranga, Silves, Autazes e Maués ao redor). É a peça técnica mais forte do conjunto: o mapeamento casa a casa a partir de coleta própria.
-- **Croqui:** desenho a lápis feito em campo, em duas páginas de caderno: o rio Amazonas na base, as casas enfileiradas à esquerda, o campo de futebol no centro, o bananal ao norte e o igarapé de Serpa cortando o terreno à direita, com casas do outro lado e a ponte. Ao lado do mapa final, mostra o percurso do trabalho cartográfico, do caderno ao SIG.
-- Os dois mapas trazem a nota "dados virtuais pressumidos por ortofoto digital", com erro de grafia (veja a seção 10).
-
-> O mapa de organização marca cada casa de uma comunidade em disputa fundiária. No bloco abaixo ele ficou comentado: só o inclua no site depois de confirmar com os coautores (veja a seção 10).
-
-<details>
-<summary>Dados prontos para o sistema — <code>src/content/activities/03-diagnostico-comunidade-centenario.ts</code> (arquivo novo)</summary>
-
-```ts
-import type { RascunhoAtividade } from "../types";
-
-const activity = {
-  titulo: "Diagnóstico socioambiental da comunidade Centenário, Itacoatiara (AM)",
-  categoria: "cartografia",
-  periodo: "2024",
-  atuacao: "participacao",
-  papel: "Fui coautor do relatório da UFAM (2º de 10 autores) e produzi os dois mapas e o croqui manual da comunidade, a partir de coordenadas coletadas em campo.",
-  descricao:
-    "Diagnóstico socioambiental participativo, feito no bacharelado em Geografia da UFAM, sobre a comunidade ribeirinha Centenário, em Itacoatiara (AM), ocupada há mais de um século às margens do rio Amazonas. Em 2024, a vazante histórica levou um porto provisório para cerca de 500 metros da comunidade, trazendo especulação imobiliária, medições de terreno e restrições à pesca. O trabalho reuniu 26 questionários aplicados em campo, análise do solo de várzea e cartografia própria, e propõe a concessão de direito real de uso coletiva para regularizar a terra. Coletei as coordenadas com GPS e celular e produzi no QGIS os mapas da comunidade, além de um croqui desenhado em campo.",
-  imagens: [
-    // Capa sugerida no relatorio.md. Descomente só depois de confirmar com os coautores (seção 10).
-    // {
-    //   src: "/atividades/03-diagnostico-comunidade-centenario/imagens/02-organizacao-comunidade-centenario.webp",
-    //   alt: "Mapa em ortofoto da comunidade Centenário, com as casas marcadas uma a uma dos dois lados do igarapé de Serpa e a ponte de acesso em vermelho.",
-    //   legenda: "Organização da comunidade Centenário: casas, igarapé de Serpa e ponte de acesso, a partir de coordenadas coletadas em campo.",
-    //   width: 2048,
-    //   height: 1448,
-    // },
-    {
-      src: "/atividades/03-diagnostico-comunidade-centenario/imagens/01-localizacao-comunidade-centenario.webp",
-      alt: "Mapa de satélite de Itacoatiara com o perímetro urbano em vermelho e a comunidade Centenário marcada a oeste da cidade, junto ao rio Amazonas.",
-      legenda: "Localização da comunidade Centenário em relação à zona urbana de Itacoatiara (AM) e ao rio Amazonas.",
-      width: 2048,
-      height: 1448,
-    },
-    {
-      src: "/atividades/03-diagnostico-comunidade-centenario/imagens/03-croqui-manual-comunidade-centenario.webp",
-      alt: "Croqui a lápis da comunidade Centenário, com o rio Amazonas na base, casas, campo de futebol, bananal e o igarapé de Serpa.",
-      legenda: "Croqui manual da comunidade Centenário, desenhado em campo (2024).",
-      width: 1678,
-      height: 1175,
-    },
-  ],
-  destaque: true,
-} satisfies RascunhoAtividade;
-
-export default activity;
-```
-
-</details>
-
-### 8.3 Diagnóstico e plano de gestão da bacia do São Raimundo, Manaus (AM)
-
-**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024 · **Atuação:** Participação
-
-> O PDF recebido é um **rascunho não finalizado**: não tem lista de autores, tem trechos marcados com "xxxxx" e números que não batem entre si (veja a seção 10). Os números abaixo são os do rascunho, conferidos onde foi possível. Não publique esta atividade antes de o artigo ser corrigido.
-
-**O trabalho.** Artigo técnico-científico em coautoria, "Diagnóstico socioambiental e gestão da bacia hidrográfica do São Raimundo, Manaus/AM", com 23 páginas. A bacia do igarapé do São Raimundo drena uma área inteiramente urbana: cobre cerca de 28,76% da zona urbana de Manaus e 34 bairros (23 inteiros e 11 em parte), e mais de 80% da sua área é ocupada por infraestrutura urbana. O estudo tem cinco frentes:
-
-- caracterização fisiográfica: hierarquia dos canais, elevação, declividade e curvatura do terreno;
-- análise do uso e da cobertura do solo de 2011 a 2021, com o MapBiomas;
-- uso do solo nas áreas de preservação permanente (APP) dos canais;
-- diagnóstico socioeconômico com o Censo 2010: esgoto, coleta de lixo e abastecimento de água por setor censitário;
-- enquadramento da qualidade dos 63 canais da bacia na Resolução CONAMA nº 357/2005.
-
-O artigo termina com um prognóstico de degradação, caso não haja intervenção, e três propostas: ampliar a coleta de resíduos sólidos nas vias estreitas, fazer educação ambiental e expandir a coleta e o tratamento de esgoto.
-
-**Minha atuação.** Coautoria do artigo e autoria de quatro mapas em SIG, com bases do IBGE, da SEMMAS e do MapBiomas: a hierarquia dos canais, o uso e a cobertura do solo em 2011 e em 2021 e o uso do solo nas APPs. Os mapas sustentam a caracterização fisiográfica, a análise de dez anos de uso do solo e o diagnóstico das APPs, que é o achado mais forte do artigo.
-
-| Campo | Valor |
-| --- | --- |
-| Tipo | Artigo técnico-científico em coautoria: diagnóstico e plano de gestão de bacia hidrográfica (rascunho, 23 páginas) |
-| Área de estudo | Bacia do igarapé do São Raimundo, área urbana de Manaus (AM) |
-| Recorte | Uso e cobertura do solo de 2011 a 2021; dados sociais do Censo 2010 |
-| Fontes | IBGE (Censo 2010 e BDIA), SEMMAS, MapBiomas coleção 6.0 e SRTM/INPE |
-| Ferramentas | SIG, PAR virtual no Google Earth, registro fotográfico em campo e revisão bibliográfica |
-| Mapas | 4 de minha autoria, em coordenadas geográficas SIRGAS 2000, 2024 |
-
-**Principais resultados**
-
-- **Fisiografia:** elevação de 7 m a 126 m e relevo muito dissecado. A declividade vai de 0% a 26,52%, com predomínio das vertentes onduladas (48,08 km²) e fortemente onduladas (59,82 km²) sobre as suaves (3,13 km²) e suavemente onduladas (10,69 km²). Geologia da formação Alter do Chão, Latossolos Amarelos e geomorfologia dos Baixos Platôs da Amazônia Centro-Oriental.
-- **Uso e cobertura do solo:** a área urbana passa de 79,87% para 82,25% da bacia entre 2011 e 2021 (tabela abaixo). O artigo atribui a queda do solo exposto à conclusão das obras do PROSAMIM, o pequeno ganho de floresta à vegetação plantada em praças e áreas de intervenção, e a redução dos campos alagados ao aterramento de corpos d'água.
-- **APP:** dos 1.182,57 ha de APP mapeados, 741,05 ha estão edificados (62,7%), 390,98 ha são formação florestal (33,1%) e 50,54 ha são área antropizada (4,3%). A faixa de proteção não é respeitada em quase nenhum canal.
-- **Saneamento (Censo 2010):** esgoto pela rede geral em 42,71% dos domicílios e lançado direto no igarapé em 5,06%; coleta pública de lixo em 95,81%, com descarte no igarapé em 0,19%; água da rede geral em 76,30% e de poço em 20,31%.
-- **Qualidade dos canais:** dos 63 canais, 76% ficaram na classe 4 da Resolução CONAMA nº 357/2005 (uso restrito a navegação e harmonia paisagística) e 24% na classe 3. O enquadramento foi feito por interpretação com geotecnologias, sem coleta de água em campo.
-
-**Uso e cobertura do solo em 2011 e em 2021** (MapBiomas coleção 6.0; área total de 12.171,08 ha)
-
-| Classe | 2011 (ha) | 2011 (%) | 2021 (ha) | 2021 (%) | Variação (ha) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Área urbana | 9.720,73 | 79,87 | 10.010,69 | 82,25 | +289,96 |
-| Floresta | 1.247,14 | 10,25 | 1.497,82 | 12,31 | +250,68 |
-| Solo exposto | 833,73 | 6,85 | 233,54 | 1,92 | −600,19 |
-| Corpo d'água | 286,11 | 2,35 | 289,86 | 2,38 | +3,75 |
-| Formação campestre | 28,48 | 0,23 | 118,64 | 0,97 | +90,16 |
-| Campo alagado | 54,90 | 0,45 | 19,46 | 0,16 | −35,44 |
-| Savana | 0,00 | 0,00 | 0,89 | 0,01 | +0,89 |
-| Outras áreas não vegetadas | 0,00 | 0,00 | 0,18 | 0,00 | +0,18 |
-
-Calculei os percentuais a partir dos hectares. No rascunho, as colunas de percentual de 2011 e de 2021 estão trocadas (veja a seção 10).
-
-**Imagens**
-
-![Mapa da rede de drenagem da bacia do São Raimundo com os canais classificados de 1ª a 4ª ordem sobre o traçado urbano de Manaus](../public/atividades/04-bacia-sao-raimundo/imagens/01-ordem-de-canais-bacia-sao-raimundo.webp)
-
-*Hierarquia dos canais da bacia do São Raimundo, Manaus (AM), por ordem de drenagem. SIRGAS 2000, 2024.*
-
-![Mapa temático da bacia do São Raimundo em 2011, quase todo em vermelho de área urbanizada, com manchas amarelas de solo exposto no centro e fragmentos verdes de floresta](../public/atividades/04-bacia-sao-raimundo/imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp)
-
-*Uso e cobertura do solo da bacia do São Raimundo em 2011, a partir do MapBiomas coleção 6.0. SIRGAS 2000, 2024.*
-
-![Mapa temático da bacia do São Raimundo em 2021, quase todo em vermelho de área urbana, com fragmentos verdes de floresta dispersos e a faixa azul da foz no rio Negro](../public/atividades/04-bacia-sao-raimundo/imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp)
-
-*Uso e cobertura do solo da bacia do São Raimundo em 2021, a partir do MapBiomas coleção 6.0. SIRGAS 2000, 2024.*
-
-![Mapa da rede de drenagem da bacia do São Raimundo com as faixas de APP em vermelho para área edificada, verde para formação florestal e amarelo para área antropizada](../public/atividades/04-bacia-sao-raimundo/imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp)
-
-*Uso do solo nas áreas de preservação permanente dos canais da bacia do São Raimundo. SIRGAS 2000, 2024.*
-
-O que os mapas mostram:
-
-- **Ordem de canais:** a rede de drenagem classificada de 1ª a 4ª ordem, com a espessura da linha crescendo com a ordem e cada trecho numerado. O canal principal, de 4ª ordem, corre de nordeste para sudoeste até a foz no rio Negro. Os canais de 1ª ordem são a maioria: cursos pequenos, os mais expostos a aterramento e canalização.
-- **Uso do solo em 2011 e em 2021:** a bacia em seis classes em 2011 e em oito em 2021 (formação savânica e outras áreas não florestadas só aparecem em 2021). Vistos em sequência, mostram a principal mudança da década: as manchas amarelas de solo exposto do centro da bacia quase desaparecem, enquanto a área urbana continua dominante. A vegetação que resta está fragmentada, e não contínua ao longo dos canais.
-- **Uso do solo das APPs:** a faixa de APP de cada canal em três classes, área edificada (vermelho), formação florestal (verde) e área antropizada (amarelo). O vermelho predomina, sobretudo nos ramos do leste e do nordeste; o verde aparece em trechos do canal principal e dos ramos do oeste e do centro. É o mapa tecnicamente mais elaborado, porque exige gerar a faixa legal sobre a drenagem e cruzá-la com o uso do solo; é a capa sugerida.
-- Os quatro mapas trazem "Fonte: IBGE" no bloco de créditos, mas o texto credita a SEMMAS (canais e APP) e o MapBiomas (uso do solo). As legendas de 2011 e de 2021 também usam nomes diferentes para as mesmas classes (veja a seção 10).
-
-<details>
-<summary>Dados prontos para o sistema — <code>src/content/activities/04-bacia-sao-raimundo.ts</code> (arquivo novo)</summary>
-
-```ts
-import type { RascunhoAtividade } from "../types";
-
-const activity = {
-  titulo: "Diagnóstico e plano de gestão da bacia do São Raimundo, Manaus (AM)",
-  categoria: "cartografia",
-  periodo: "2024",
-  atuacao: "participacao",
-  papel: "Fui coautor do artigo e produzi quatro mapas em SIG: a hierarquia dos canais, o uso e a cobertura do solo em 2011 e em 2021 e o uso do solo nas áreas de preservação permanente.",
-  descricao:
-    "Artigo técnico em coautoria com o diagnóstico socioambiental e o plano de gestão da bacia do igarapé do São Raimundo, que drena uma área inteiramente urbana de Manaus. O estudo combina a fisiografia da bacia, o uso e a cobertura do solo de 2011 a 2021 pelo MapBiomas, dados de saneamento do Censo 2010 e o enquadramento dos 63 canais na resolução do CONAMA. O achado mais forte é que 62,7% das áreas de preservação permanente ao longo dos canais estão edificadas. Os quatro mapas que produzi em SIG mostram a hierarquia dos canais, a mudança do uso do solo em dez anos e onde se concentra a ocupação das margens.",
-  imagens: [
-    {
-      src: "/atividades/04-bacia-sao-raimundo/imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp",
-      alt: "Mapa da rede de drenagem da bacia do São Raimundo com as faixas de APP coloridas em vermelho para área edificada, verde para formação florestal e amarelo para área antropizada.",
-      legenda: "Uso do solo nas áreas de preservação permanente dos canais da bacia do São Raimundo.",
-      width: 1298,
-      height: 921,
-    },
-    {
-      src: "/atividades/04-bacia-sao-raimundo/imagens/01-ordem-de-canais-bacia-sao-raimundo.webp",
-      alt: "Mapa da rede de drenagem da bacia do São Raimundo com os canais classificados de 1ª a 4ª ordem, sobre o traçado urbano de Manaus.",
-      legenda: "Hierarquia dos canais da bacia do São Raimundo, por ordem de drenagem.",
-      width: 1298,
-      height: 921,
-    },
-    {
-      src: "/atividades/04-bacia-sao-raimundo/imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp",
-      alt: "Mapa temático da bacia do São Raimundo em 2011, predominantemente vermelho de área urbanizada, com manchas amarelas de solo exposto no centro e fragmentos verdes de floresta.",
-      legenda: "Uso e cobertura do solo em 2011, a partir do MapBiomas.",
-      width: 1600,
-      height: 1131,
-    },
-    {
-      src: "/atividades/04-bacia-sao-raimundo/imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp",
-      alt: "Mapa temático da bacia do São Raimundo em 2021, quase toda em vermelho de área urbana, com fragmentos verdes de floresta dispersos e a faixa azul da foz.",
-      legenda: "Uso e cobertura do solo em 2021, a partir do MapBiomas.",
-      width: 2048,
-      height: 1448,
-    },
-  ],
-  destaque: false,
-} satisfies RascunhoAtividade;
-
-export default activity;
-```
-
-</details>
-
-### 8.4 Mapa de localização com evidência de APP — Dom Pedro I, Manaus
-
-**Categoria:** Cartografia (cliente privado) · **Período:** 2025 · **Atuação:** Autoria · **Destaque**
-
-**O trabalho.** Prancha técnica feita para a Correa's Comércio e Serviços, cliente privado do setor de engenharia, no bairro Dom Pedro I, em Manaus. A finalidade é instruir um processo técnico: mostrar a localização exata do imóvel e a relação dele com a Área de Preservação Permanente (APP) do corpo d'água vizinho. A prancha sobrepõe três perímetros (área de empreendimento, loteamento e APP) à hidrografia, aos logradouros e aos oito vértices do imóvel, com um quadro de coordenadas no formato de memorial descritivo. A base é uma ortofoto de drone de alta resolução, composta sobre a imagem de satélite do entorno. Os vértices foram definidos por processamento remoto sobre essa ortofoto, sem levantamento topográfico em campo, o que reduziu prazo e custo sem perder a legibilidade necessária para uso técnico. A entrega foi uma prancha única em PDF, assinada pelo responsável técnico.
-
-**Minha atuação.** Autoria da elaboração cartográfica: processamento da ortofoto de drone, definição remota dos vértices e montagem do quadro de coordenadas, azimutes e distâncias. A responsabilidade técnica é do engenheiro Luiz Correa Neto (CREA 0412955784, ART AM20250512411).
-
-| Campo | Valor |
-| --- | --- |
-| Produto | Mapa de localização com evidência de Área de Preservação Permanente, em prancha única |
-| Local | Bairro Dom Pedro I, Manaus (AM) |
-| Ano | 2025, inferido do número da ART |
-| Escala | 1:1.300 |
-| Datum | SIRGAS 2000, coordenadas geográficas |
-| Base de imagem | Ortofoto de drone sobre o imóvel, composta sobre imagem de satélite do entorno |
-| Vértices | 8 (V-1 a V-8), com coordenadas, azimute e distância |
-| Entrega | Prancha em PDF, assinada pelo responsável técnico |
-
-**O que a prancha apresenta**
-
-- **Perímetros:** a área de empreendimento em amarelo (o polígono de oito vértices com o galpão e o pátio), o loteamento em vermelho (o lote maior, que se estende para o sul) e a APP em verde hachurado (a faixa de proteção do corpo d'água, que vem do sudeste e alcança a borda sul do imóvel).
-- **Demais elementos:** hidrografia em linha tracejada azul, logradouros em laranja (Pedro Teixeira, Dom Pedro I, Doutor Theomário Pinto da Costa, Paxiúbas e Washington Luiz), rosa dos ventos, escala gráfica de 0 a 80 m, grade de coordenadas nas quatro bordas, legenda, logotipo do cliente e bloco de responsabilidade técnica com assinatura.
-- **Dois mapas de situação:** a zona urbana de Manaus com os limites dos bairros e o entorno imediato do imóvel, entre os bairros Dom Pedro I, Nova Esperança, Chapada, São Jorge e Alvorada.
-- **A leitura da sobreposição** (a confirmar com o responsável técnico): o perímetro amarelo do empreendimento fica ao norte do limite da APP, e os vértices V-3 a V-7 acompanham esse limite; já o perímetro vermelho do loteamento avança para dentro da faixa hachurada.
-
-**Quadro de vértices** (reproduzido da prancha; coordenadas em graus decimais, SIRGAS 2000)
-
-| Segmento | Latitude (Y) | Longitude (X) | Azimute | Distância (m) |
-| --- | ---: | ---: | --- | ---: |
-| V-1 para V-2 | −3,08845202 | −60,03833130 | 148° 37' 3" | 48,19 |
-| V-2 para V-3 | −3,08882312 | −60,03810477 | 244° 14' 4" | 29,37 |
-| V-3 para V-4 | −3,08893910 | −60,03834222 | 298° 45' 2" | 28,16 |
-| V-4 para V-5 | −3,08881732 | −60,03856444 | 242° 7' 58" | 15,00 |
-| V-5 para V-6 | −3,08888102 | −60,03868348 | 331° 3' 18" | 5,97 |
-| V-6 para V-7 | −3,08883391 | −60,03870958 | 243° 30' 3" | 6,25 |
-| V-7 para V-8 | −3,08885924 | −60,03875980 | 333° 31' 1" | 18,84 |
-| V-8 para V-1 | −3,08870707 | −60,03883573 | 63° 27' 28" | 62,82 |
-
-**Conferência do quadro** (cálculo feito para este relatório; não consta da prancha):
-
-- **Perímetro:** a soma das distâncias da tabela dá 214,60 m. Recalculadas a partir das coordenadas, sobre o elipsoide, as distâncias somam 214,41 m. A diferença, de 0,09%, se repete nos lados mais longos e corresponde ao fator de escala da projeção UTM nessa longitude (cerca de 1,0009): as distâncias foram medidas no plano UTM, e a diferença não é erro de fechamento.
-- **Azimutes:** os da tabela são, em média, 9'20" maiores que os azimutes verdadeiros calculados das coordenadas. É a convergência meridiana do fuso UTM 20S nessa longitude, de cerca de 9'34". Ou seja, são azimutes de quadrícula, como se espera num memorial descritivo.
-- **Área do empreendimento:** cerca de 2.373 m² (0,24 ha). O valor não aparece na prancha; se for útil ao cliente, vale incluí-lo numa próxima versão.
-- Conclusão: o quadro é coerente. Distâncias e azimutes foram calculados no mesmo plano UTM, e o polígono fecha.
-
-**Imagens**
-
-![Prancha de mapa de localização sobre ortofoto, com os perímetros do empreendimento, do loteamento e da APP, oito vértices numerados e quadro de coordenadas](../public/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/01-prancha-mapa-de-localizacao.webp)
-
-*Prancha completa, como entregue ao cliente (escala 1:1.300, SIRGAS 2000). Traz o logotipo do cliente e a assinatura do responsável técnico, por isso fica fora do site.*
-
-![Detalhe em ortofoto de alta resolução do imóvel, com o galpão, o pátio, os oito vértices marcados e a faixa de APP hachurada ao sul](../public/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/02-detalhe-vertices-e-app.webp)
-
-*Detalhe do imóvel sobre a ortofoto de drone: empreendimento em amarelo, loteamento em vermelho e APP em verde hachurado.*
-
-O recorte de detalhe é a capa sugerida. Ele mostra o que a prancha reduzida esconde: o salto de resolução da ortofoto de drone sobre a imagem de satélite do entorno, que é o argumento técnico do trabalho. Também não tem o logotipo nem a assinatura.
-
-> A prancha não traz o meu nome: o campo "Elaboração cartográfica:" é seguido pelo bloco do responsável técnico. A autoria fica registrada só neste relatório e no portfólio (veja a seção 10).
-
-**O que esta atividade acrescenta.** É a única com cliente privado e entrega assinada por responsável técnico, e a única em escala de lote (1:1.300). Mostra que a mesma base técnica atende da escala estadual à do lote, e acrescenta o processamento de ortofoto de drone, a definição remota de vértices com memorial descritivo e a representação de uma restrição ambiental sobre perímetros fundiários.
-
-<details>
-<summary>Dados prontos para o sistema — <code>src/content/activities/05-mapa-localizacao-app-dom-pedro-i.ts</code> (arquivo novo)</summary>
-
-```ts
-import type { RascunhoAtividade } from "../types";
-
-const activity = {
-  titulo: "Mapa de localização com evidência de APP — Dom Pedro I, Manaus",
-  categoria: "cartografia",
-  periodo: "2025",
-  atuacao: "autoria",
-  papel: "Fiz a elaboração cartográfica da prancha, do processamento da ortofoto de drone à definição remota dos vértices e ao quadro de coordenadas, azimutes e distâncias.",
-  descricao:
-    "Prancha técnica feita para um cliente privado do setor de engenharia, no bairro Dom Pedro I, em Manaus, para mostrar a localização do imóvel e a relação dele com a Área de Preservação Permanente de um corpo d'água vizinho. A prancha sobrepõe os perímetros do empreendimento, do loteamento e da APP a uma ortofoto de drone de alta resolução, composta sobre a imagem de satélite do entorno. Os oito vértices do imóvel foram definidos por processamento remoto sobre a ortofoto, sem levantamento em campo, e aparecem num quadro com coordenadas, azimutes e distâncias. É um mapa de localização e de evidência, e não um georreferenciamento certificado do imóvel.",
-  imagens: [
-    {
-      src: "/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/02-detalhe-vertices-e-app.webp",
-      alt: "Detalhe em ortofoto de alta resolução do imóvel, com o galpão, o pátio, os oito vértices marcados e a faixa de APP hachurada ao sul.",
-      legenda: "Detalhe sobre ortofoto de drone: empreendimento em amarelo, loteamento em vermelho e APP em verde hachurado (escala 1:1.300, SIRGAS 2000).",
-      width: 1895,
-      height: 1438,
-    },
-  ],
-  destaque: true,
-} satisfies RascunhoAtividade;
-
-export default activity;
-```
-
-</details>
-
----
-
-## 9. Migração para a web: painéis e sistema em desenvolvimento (2026)
+## 8. Migração para a web: painéis e sistema em desenvolvimento (2026)
 
 Em 2026 comecei a levar para a web painéis e sistemas que hoje funcionam no Power BI e no Google Apps Script. São três atividades de autoria minha: os painéis das Políticas Educacionais, o Padrão Mínimo dos Ambientes Escolares e a Gestão de Contratos DETIN. A elas se soma a migração do painel de Avaliação Contínua, que faz parte da manutenção desse painel (seção 6.2).
 
@@ -1763,14 +1497,16 @@ Em 2026 comecei a levar para a web painéis e sistemas que hoje funcionam no Pow
 **O que as migrações têm em comum**
 
 - **Inventário antes do desenho.** Cada medida, filtro e interação do sistema antigo é levantada e documentada antes de qualquer tela nova. Os problemas do antigo também, para que não sejam copiados sem querer.
-- **Mesmos números, conferidos por teste.** Os testes automáticos comparam os números do site com os do Power BI ou do Apps Script. Quando a área aprova uma regra nova, a diferença fica documentada, com o motivo e o tamanho.
+- **Mesmos números, conferidos por mim.** Comparei os números do site com os do Power BI ou do Apps Script. Quando a área aprova uma regra nova, a diferença fica documentada, com o motivo e o tamanho.
 - **Protótipo antes do código.** As telas são desenhadas no FigCraft, para computador e celular, e validadas antes da construção.
 - **Padrão de painéis da SEDUC.** Topo com a marca, menu, filtros, indicadores, gráficos e tabelas no mesmo modelo, com tema claro e escuro, layout para celular, navegação por teclado e rodapé com a fonte dos dados.
-- **Ferramenta própria para ler o Power BI.** A bi-consulta, em Python, abre o arquivo `.pbix` e extrai tabelas, medidas DAX, Power Query, relacionamentos e tema, e roda consultas SQL sobre os dados. É o que torna a migração repetível, e não artesanal.
+- **Ferramenta própria para ler o Power BI.** A bi-consulta, em Python, abre o arquivo `.pbix` e extrai tabelas, medidas DAX, Power Query, relacionamentos e tema, e roda consultas SQL sobre os dados.
 
-### 9.1 Painéis web das Políticas Educacionais — Recomposição e Escola das Adolescências
+### 8.1 Painéis web das Políticas Educacionais — Recomposição e Escola das Adolescências
 
 **Categoria:** BI · **Período:** 2026, em desenvolvimento · **Atuação:** Autoria · **Antigo, em uso:** Power BI BI_NGC (seções 6.4 e 6.5)
+
+**Tipo:** `Business Intelligence` `Desenvolvimento web` `Engenharia de dados` `Ciência de dados` `Prototipação` · **Aplicativos:** `Power BI` `Google Sheets` `Supabase` `Vite` `ECharts` `Vercel` `Git` `FigCraft` · **Linguagens:** `JavaScript` `Python` `SQL` `DAX` `HTML/CSS`
 
 **O projeto.** Site que leva para a web o relatório BI_NGC do Power BI, com os painéis do Pacto Nacional pela Recomposição das Aprendizagens e da Escola das Adolescências. Os dois ficam numa central de acesso, "Painéis de Monitoramento — Políticas Educacionais", que também aponta para os painéis que continuam no Power BI. Os dados são os dos formulários do Núcleo de Gestão Curricular (NGC). A versão web está publicada para validação em monitoramentopoliticaseducacionais.vercel.app, e os painéis do Power BI continuam sendo os oficiais.
 
@@ -1788,7 +1524,7 @@ Em 2026 comecei a levar para a web painéis e sistemas que hoje funcionam no Pow
 
 - **Tecnologia:** Vite, JavaScript e ECharts, com publicação na Vercel e versionamento no Git.
 - **Caminho dos dados:** planilhas Google dos formulários, regras de tratamento (repositório bi-dados-ngc), banco no Supabase e, por fim, dois arquivos JSON publicados junto com o site. O site não consulta o banco ao abrir, então uma pausa do Supabase não derruba os painéis.
-- **Medidas:** cada medida DAX do Power BI ganhou uma função equivalente em JavaScript. Os testes recalculam os números com o mesmo código do navegador e exigem diferença menor que 0,000000001 em relação aos valores de referência. Com os dados do arquivo do Power BI, outro teste confere cada medida com SQL direto no `.pbix`.
+- **Medidas:** levei para o site as medidas DAX do Power BI e testei cada uma, comparando o resultado com o do painel e com consultas SQL feitas direto no `.pbix`.
 - **Interação:** filtro cruzado (clicar numa barra, num ponto ou num eixo do radar filtra o painel), filtros guardados no link, gráficos navegáveis pelo teclado, tema claro e escuro e layout próprio para celular.
 - **Novidades em relação ao Power BI:** gráfico por coordenadoria na Recomposição e tabela de escolas com busca, ordenação e paginação. Escolas diferentes com o mesmo nome passaram a aparecer separadas.
 
@@ -1847,9 +1583,9 @@ const activity = {
   categoria: "bi",
   periodo: "2026 (em desenvolvimento)",
   atuacao: "autoria",
-  papel: "Desenvolvi a central de painéis e as versões web dos painéis da Recomposição das Aprendizagens e da Escola das Adolescências, migradas do Power BI.",
+  papel: "Desenvolvi a central de painéis e as versões web da Recomposição das Aprendizagens e da Escola das Adolescências. Conferi os números de cada tela com os do painel no Power BI.",
   descricao:
-    "Site que leva para a web os painéis da Recomposição das Aprendizagens e da Escola das Adolescências, que continuam em uso no Power BI enquanto a nova versão está em desenvolvimento. Reúne os painéis numa central de acesso e mantém os mesmos indicadores, com filtro cruzado, tabela de escolas com busca, tema escuro e layout para celular. Cada medida do Power BI ganhou uma função equivalente em JavaScript, conferida por testes automáticos. Os dados vêm dos formulários do NGC, tratados para usar o envio mais recente de cada escola e separar escolas com o mesmo nome.",
+    "Site que leva para a web os painéis da Recomposição das Aprendizagens e da Escola das Adolescências, que continuam em uso no Power BI enquanto a nova versão está em desenvolvimento. Reúne os painéis numa central de acesso e mantém os mesmos indicadores, com filtro cruzado, tabela de escolas com busca, tema escuro e layout para celular. Os dados vêm dos formulários do NGC, tratados para usar o envio mais recente de cada escola e separar escolas com o mesmo nome.",
   imagens: [
     {
       src: "/atividades/06-paineis-politicas-educacionais/imagens/02-recomposicao-visao-geral.webp",
@@ -1895,9 +1631,11 @@ export default activity;
 
 </details>
 
-### 9.2 Padrão Mínimo dos Ambientes Escolares
+### 8.2 Padrão Mínimo dos Ambientes Escolares
 
 **Categoria:** BI · **Período:** 2026, em desenvolvimento · **Atuação:** Autoria · **Antigo, em uso:** Power BI "Padrão Mínimo de Qualidade do Ambiente Escolar"
+
+**Tipo:** `Business Intelligence` `Desenvolvimento web` `Engenharia de dados` `Ciência de dados` `Prototipação` · **Aplicativos:** `Power BI` `Google Sheets` `Vite` `ECharts` `Vercel` `Git` `FigCraft` · **Linguagens:** `Python` `JavaScript` `SQL` `DAX` `HTML/CSS`
 
 **O projeto.** O Padrão Mínimo acompanha a conformidade 5S (utilização, ordenação, limpeza e saúde) dos ambientes das escolas estaduais, a partir dos formulários de avaliação preenchidos nas escolas. O indicador principal é a conformidade geral (PMG). Hoje o painel oficial é um relatório do Power BI, com fonte de dados no Núcleo de Gestão e Inteligência (NIG), que também valida os números da nova versão. Estou construindo o site que vai substituí-lo. **Até a validação, o Power BI continua sendo o painel em uso.**
 
@@ -1920,8 +1658,8 @@ O inventário do Power BI encontrou três problemas, que a versão web corrige:
 
 **Do Power BI para a web**
 
-- **Tecnologia:** Vite, JavaScript e ECharts, publicação na Vercel e Git, com a mesma arquitetura dos painéis das Políticas Educacionais (9.1).
-- **Medidas:** cada medida DAX foi reproduzida em JavaScript. Com as regras do Power BI, o cálculo é conferido por teste contra SQL direto no `.pbix` e contra um cálculo independente em Python.
+- **Tecnologia:** Vite, JavaScript e ECharts, publicação na Vercel e Git, com a mesma arquitetura dos painéis das Políticas Educacionais (8.1).
+- **Medidas:** levei para o site as medidas DAX do painel e testei cada uma. Com as regras do Power BI, comparei o cálculo com consultas SQL feitas direto no `.pbix` e com um cálculo à parte em Python.
 - **Regras novas, aprovadas:** faixas (80% ou mais satisfatório, 60% a 79,99% atenção, abaixo de 60% crítico); diagnóstico em cinco categorias (Excelência Plena, Conformidade em Escopo Reduzido, Atenção, Gargalo Crítico Amplo e Vulnerabilidade Localizada); cobertura (escolas avaliadas ÷ escolas do cadastro); média anual; alerta de queda de 5 pontos percentuais ou mais; e mapa que acompanha os filtros.
 - **Protótipo:** 36 telas no FigCraft (18/11/2026), com dados reais nas telas principais. Em 30/11/2026, o painel foi refeito sobre o modelo aprovado de painéis da SEDUC, com menu lateral, e passou a se chamar "Padrão Mínimo dos Ambientes Escolares".
 
@@ -1958,7 +1696,7 @@ A diferença é de propósito. Três regras aprovadas mudam o resultado: o envio
 
 ![Painel do Padrão Mínimo no modelo de painéis da SEDUC, com menu lateral, oito cartões, situação das escolas, mapa, coordenadorias e principais pontos da coleta](../public/atividades/07-padrao-minimo-ambientes-escolares/imagens/06-modelo-seduc-resumo.webp)
 
-*O desenho atual, no modelo de painéis da SEDUC (30/11/2026). Dados simulados.*
+*O desenho atual, no modelo de painéis da SEDUC (30/11/2026). Dados fictícios.*
 
 O que as capturas mostram:
 
@@ -1966,7 +1704,7 @@ O que as capturas mostram:
 - **Resumo da coleta (web):** PMG de 93,9% (+0,6 ponto sobre 2025), 431 de 627 escolas (68,7%) e aplicabilidade de 85,2%. Situação: 417 escolas satisfatórias, 14 em atenção e nenhuma crítica. Diagnóstico: 330 em Excelência Plena, 87 em Escopo Reduzido e 14 em Atenção. "Principais pontos": a quadra esportiva é o ambiente com menor conformidade (62,3%); o item 26.2 (PPP atualizado) tem 145 escolas não conformes; 11 escolas caíram de faixa.
 - **Escolas (web):** escolas por nível de conformidade (39 com 100% e 200 entre 95% e 99,9%), escolas avaliadas por três avaliadores ou mais (415) e tabela com PMG, média de 2026, variação, aplicabilidade, não conformidades e avaliadores.
 - **Celular:** cartões em carrossel e conformidade por ambiente, com trajetória, coordenadorias e perguntas.
-- **Modelo SEDUC:** menu lateral com Visão geral (Resumo da coleta, Ambientes e Histórico) e Visão detalhada (Escolas, Questionário e Matriz), oito cartões e tema escuro no pé do menu. Os números são simulados (coleta 2029/2).
+- **Modelo SEDUC:** menu lateral com Visão geral (Resumo da coleta, Ambientes e Histórico) e Visão detalhada (Escolas, Questionário e Matriz), oito cartões e tema escuro no pé do menu. Os números são fictícios (coleta 2029/2).
 
 <details>
 <summary>Dados prontos para o sistema — <code>src/content/activities/07-padrao-minimo-ambientes-escolares.ts</code> (arquivo novo)</summary>
@@ -1979,9 +1717,9 @@ const activity = {
   categoria: "bi",
   periodo: "2026 (em desenvolvimento)",
   atuacao: "autoria",
-  papel: "Conduzo a migração do painel do Padrão Mínimo do Power BI para a web: inventário do painel atual, protótipos no FigCraft, site, testes e ferramenta de leitura do arquivo do Power BI.",
+  papel: "Conduzo a migração do painel do Power BI para a web: inventário, protótipos no FigCraft e desenvolvimento do site. Testei cada medida e comparei o resultado com o do painel original.",
   descricao:
-    "Site que vai substituir o painel do Power BI que acompanha a conformidade 5S dos ambientes das escolas estaduais, que continua em uso enquanto a versão web está em desenvolvimento. Mostra a conformidade geral, os quatro sensos, a situação e o diagnóstico de cada escola, os ambientes, o histórico das coletas e a cobertura da rede. Cada medida do Power BI foi reproduzida em JavaScript e conferida por teste automático contra o arquivo original. Regras novas, aprovadas com o NIG, corrigem distorções do painel antigo, como escolas com o mesmo nome reunidas numa só.",
+    "Site que vai substituir o painel do Power BI que acompanha a conformidade 5S dos ambientes das escolas estaduais, que continua em uso enquanto a versão web está em desenvolvimento. Mostra a conformidade geral, os quatro sensos, a situação e o diagnóstico de cada escola, os ambientes, o histórico das coletas e a cobertura da rede. Regras novas, aprovadas com o NIG, corrigem distorções do painel antigo, como escolas com o mesmo nome reunidas numa só.",
   imagens: [
     {
       src: "/atividades/07-padrao-minimo-ambientes-escolares/imagens/03-prototipo-resumo-da-coleta.webp",
@@ -1993,7 +1731,7 @@ const activity = {
     {
       src: "/atividades/07-padrao-minimo-ambientes-escolares/imagens/06-modelo-seduc-resumo.webp",
       alt: "Painel do Padrão Mínimo no modelo de painéis da SEDUC, com menu lateral, oito cartões, situação das escolas, mapa, coordenadorias e principais pontos da coleta.",
-      legenda: "O desenho atual, no modelo de painéis da SEDUC (dados simulados).",
+      legenda: "O desenho atual, no modelo de painéis da SEDUC (dados fictícios).",
       width: 1440,
       height: 1550,
     },
@@ -2027,9 +1765,11 @@ export default activity;
 
 </details>
 
-### 9.3 Gestão de Contratos DETIN
+### 8.3 Gestão de Contratos DETIN
 
 **Categoria:** Sistemas · **Período:** 2026, em homologação · **Atuação:** Autoria · **Antigo, em uso:** sistema em Google Apps Script com uma planilha como banco
+
+**Tipo:** `Desenvolvimento web` `Banco de dados` `Prototipação` · **Aplicativos:** `Next.js` `PostgreSQL` `Docker` `Vercel` `Git` `FigCraft` `Google Apps Script` · **Linguagens:** `TypeScript` `SQL` `JavaScript`
 
 **O projeto.** Sistema de gestão de contratos, termos aditivos e execução financeira: parcelas, empenhos, liquidações, pagamentos e reconhecimento de dívida. Substitui o sistema anterior, feito em Google Apps Script com uma planilha como banco de dados, **sem mudar o que a equipe usa**. As telas, as regras e os cálculos são os do Apps Script (versão 130, validada pela equipe). O que muda é a gravação, que sai da planilha para um banco PostgreSQL, e o acesso, que ganha login próprio. Os requisitos estão no documento "Gestão de Contratos e Execução Financeira", versão 0.7. **Até a produção, o sistema em Apps Script continua sendo o que está em uso.**
 
@@ -2047,16 +1787,16 @@ export default activity;
 
 **Conferência no fechamento da migração (11/12/2026)**
 
-- **Paridade:** um teste lê os totais de cada contrato (vigente, empenhado, liquidado e pago) como cada tela os lê, e os números são iguais em todas. A única diferença vem do código antigo: o empenhado dos Relatórios não soma os reforços de empenho, como já acontecia na tela do Apps Script. Ela ficou registrada para correção numa entrega à parte.
-- **Navegador:** 22 páginas conferidas com quatro funções, de 360 a 1440 px de largura, sem rolagem lateral nem erro no console. Fiscal e Consulta não alcançam as páginas que a função não permite.
-- **Acessibilidade:** o axe-core rodou nas regras WCAG 2.0, 2.1 e 2.2 (níveis A e AA), nos temas claro e escuro. Os três achados foram corrigidos.
-- **Testes automáticos:** 24 arquivos de teste, que rodam num banco próprio no Docker.
+- **Paridade:** comparei os totais de cada contrato (vigente, empenhado, liquidado e pago) em todas as telas, e os números são iguais. A única diferença vem do código antigo: o empenhado dos Relatórios não soma os reforços de empenho, como já acontecia na tela do Apps Script. Ela ficou registrada para correção numa entrega à parte.
+- **Navegador:** conferi 22 páginas com quatro funções, de 360 a 1440 px de largura, sem rolagem lateral nem erro no console. Fiscal e Consulta não alcançam as páginas que a função não permite.
+- **Acessibilidade:** conferi as telas pelas regras WCAG 2.0, 2.1 e 2.2 (níveis A e AA), nos temas claro e escuro, e corrigi os três problemas que encontrei.
+- **Testes:** testei as regras e os cálculos num banco separado, no Docker.
 
 **Situação.** Em homologação desde 24/11/2026. A produção ainda está a definir: antes dos dados reais, ela precisa de ambiente e banco próprios e de conexão protegida. No ProjectFlow, "BI - Contratos e Pagamentos DETIN" está em andamento, com 98%, entre 11/08/2026 e 31/12/2026, e prioridade crítica.
 
 **Imagens**
 
-As telas são do protótipo no FigCraft. Empresas, pessoas, contratos e valores são **simulados**.
+As telas são do protótipo no FigCraft. Empresas, pessoas, contratos e valores são **fictícios**, para preservar a integridade e a particularidade dos dados dos projetos em que trabalhei.
 
 ![Tela Entrar do sistema Gestão de Contratos, com a faixa azul da marca à esquerda e o campo da chave de acesso à direita](../public/atividades/08-gestao-de-contratos-detin/imagens/01-entrar.webp)
 
@@ -2064,19 +1804,19 @@ As telas são do protótipo no FigCraft. Empresas, pessoas, contratos e valores 
 
 ![Dashboard do sistema Gestão de Contratos, com cinco indicadores, barra de onde está o valor vigente, gráfico previsto por realizado por mês e lista do que precisa de atenção](../public/atividades/08-gestao-de-contratos-detin/imagens/02-dashboard-visao-geral.webp)
 
-*Dashboard — Visão geral (dados simulados).*
+*Dashboard — Visão geral (dados fictícios).*
 
 ![Página Contratos com um contrato aberto mostrando os termos aditivos, valores e vigências, e a lista dos demais contratos com execução e situação](../public/atividades/08-gestao-de-contratos-detin/imagens/03-contrato-com-termos-aditivos.webp)
 
-*Contratos, com os termos aditivos de um contrato abertos na linha (dados simulados).*
+*Contratos, com os termos aditivos de um contrato abertos na linha (dados fictícios).*
 
 ![Página Liquidações e pagamentos, com filtros, aviso do valor a pagar e tabela de liquidações com contrato, empenho, parcela, valor e situação](../public/atividades/08-gestao-de-contratos-detin/imagens/04-liquidacoes-e-pagamentos.webp)
 
-*Execução financeira — Liquidações e pagamentos (dados simulados).*
+*Execução financeira — Liquidações e pagamentos (dados fictícios).*
 
 ![Dashboard do sistema Gestão de Contratos no celular, com os indicadores em coluna](../public/atividades/08-gestao-de-contratos-detin/imagens/05-celular-dashboard.webp)
 
-*Dashboard no celular, primeira tela (dados simulados).*
+*Dashboard no celular, primeira tela (dados fictícios).*
 
 O que as telas mostram:
 
@@ -2097,28 +1837,28 @@ const activity = {
   categoria: "sistemas",
   periodo: "2026 (em homologação)",
   atuacao: "autoria",
-  papel: "Desenvolvi sozinho o sistema web que substitui o controle de contratos feito em Google Apps Script, do banco de dados às telas, aos protótipos e aos testes.",
+  papel: "Desenvolvi sozinho o sistema web que substitui o controle de contratos feito em Google Apps Script: banco de dados, protótipos e telas. Fiz também os testes.",
   descricao:
     "Sistema de gestão de contratos, termos aditivos e execução financeira, com empenhos, parcelas, liquidações, pagamentos e reconhecimento de dívida. Substitui o sistema anterior, feito em Google Apps Script com uma planilha como banco, sem mudar as telas, as regras e os cálculos que a equipe já usa, e grava tudo num banco PostgreSQL. Tem login por chave de acesso, cinco funções com acesso por contrato, dashboard, relatórios com exportação e versão para celular. Está em homologação, e o sistema antigo continua em uso até a validação.",
   imagens: [
     {
       src: "/atividades/08-gestao-de-contratos-detin/imagens/02-dashboard-visao-geral.webp",
       alt: "Dashboard do sistema Gestão de Contratos, com cinco indicadores, barra de onde está o valor vigente, gráfico previsto por realizado por mês e lista do que precisa de atenção.",
-      legenda: "Dashboard da Gestão de Contratos (dados simulados).",
+      legenda: "Dashboard da Gestão de Contratos (dados fictícios).",
       width: 1440,
       height: 1180,
     },
     {
       src: "/atividades/08-gestao-de-contratos-detin/imagens/03-contrato-com-termos-aditivos.webp",
       alt: "Página Contratos com um contrato aberto mostrando os termos aditivos, valores e vigências, e a lista dos demais contratos com execução e situação.",
-      legenda: "Contratos, com os termos aditivos abertos na linha (dados simulados).",
+      legenda: "Contratos, com os termos aditivos abertos na linha (dados fictícios).",
       width: 1440,
       height: 1816,
     },
     {
       src: "/atividades/08-gestao-de-contratos-detin/imagens/04-liquidacoes-e-pagamentos.webp",
       alt: "Página Liquidações e pagamentos, com filtros, aviso do valor a pagar e tabela de liquidações com contrato, empenho, parcela, valor e situação.",
-      legenda: "Execução financeira: liquidações e pagamentos (dados simulados).",
+      legenda: "Execução financeira: liquidações e pagamentos (dados fictícios).",
       width: 1440,
       height: 1480,
     },
@@ -2132,7 +1872,7 @@ const activity = {
     {
       src: "/atividades/08-gestao-de-contratos-detin/imagens/05-celular-dashboard.webp",
       alt: "Dashboard do sistema Gestão de Contratos no celular, com os indicadores em coluna.",
-      legenda: "Dashboard no celular (dados simulados).",
+      legenda: "Dashboard no celular (dados fictícios).",
       width: 390,
       height: 844,
     },
@@ -2147,9 +1887,601 @@ export default activity;
 
 ---
 
+# Parte II — Projetos externos
+
+Cinco trabalhos feitos fora da SEDUC: três da graduação em Geografia, de 2024, um deles publicado como artigo em 2026, a participação no mapeamento de rotas fluviais da SEMED, de 2023, e uma prancha técnica para um cliente privado, de 2025.
+
+## 9. Trabalhos acadêmicos, órgão municipal e cliente privado (2023 a 2026)
+
+Os cinco trabalhos desta seção não são da SEDUC. Três são da graduação em Geografia, um é a participação voluntária no mapeamento de rotas fluviais da Secretaria Municipal de Educação (SEMED) e um é uma prancha técnica feita para um cliente privado. Entram no relatório porque usam a mesma base técnica do trabalho na GETAG: o tratamento de bases oficiais ou de dados de campo e a produção cartográfica em SIG, as mesmas competências do georreferenciamento das escolas, do GeoServer e do Portal GEO. Juntos, cobrem todas as escalas: o estado e o município na monografia, uma comunidade ribeirinha levantada casa a casa, uma bacia urbana analisada com sensoriamento remoto e, por fim, um único lote. O mapeamento da SEMED acrescenta o trabalho de campo em rotas fluviais.
+
+As pastas 02 a 05 trazem um `relatorio.md` com o que foi extraído do documento original. As informações abaixo vêm desses arquivos e foram conferidas com as imagens; as divergências estão na seção 10. Na Centenário, a fonte principal passou a ser o artigo publicado. A pasta da SEMED (09) tem só a foto de campo; os demais dados vêm das minhas respostas para o currículo.
+
+**Categoria no site.** O site tem só quatro categorias: sistemas, geoprocessamento, BI e cartografia. Nos blocos, os três trabalhos acadêmicos e a prancha do cliente privado ficaram em `cartografia`, porque em todos a minha parte é a produção cartográfica. O mapeamento da SEMED ficou em `geoprocessamento`, porque a entrega principal é a base das rotas. Para separá-los seria preciso criar uma categoria nova no código (veja a seção 10).
+
+### 9.1 Monografia — Dinâmica espacial e o circuito espacial da mineração de ouro em Humaitá
+
+**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024 · **Atuação:** Autoria · **Destaque**
+
+**Tipo:** `Pesquisa acadêmica` `Geoprocessamento` `Cartografia` · **Aplicativos:** `QGIS` `Excel` · **Linguagens:** —
+
+**O trabalho.** Monografia de conclusão do bacharelado em Geografia da UFAM sobre a dinâmica espacial da mineração de ouro em Humaitá, no sul do Amazonas, entre 2010 e 2024. Parte dos conceitos de circuito espacial da produção e de círculos de cooperação no espaço, de Milton Santos, para tratar a extração de ouro não como atividade isolada, mas como um circuito que liga extração, transporte, beneficiamento e venda nas escalas local, regional e global. O texto mostra como as políticas de integração da Amazônia, as rodovias BR-319 e BR-230 e o rio Madeira fizeram de Humaitá um entreposto logístico do ouro. A parte empírica trata 15 anos de processos minerários do SIGMINE, agrupados em cinco triênios, e os leva para mapas próprios.
+
+**Minha atuação.** Autoria da monografia, do tratamento dos dados do SIGMINE e dos três mapas.
+
+| Campo | Valor |
+| --- | --- |
+| Tipo | Monografia de conclusão de curso, com 48 páginas e 3 capítulos |
+| Instituição | Universidade Federal do Amazonas (UFAM), bacharelado em Geografia, concluído em 2024 |
+| Recorte | Município de Humaitá (AM), de 2010 a 2024 |
+| Base teórica | Milton Santos: circuito espacial da produção e círculos de cooperação no espaço |
+| Dados | SIGMINE, o Sistema de Informações Geográficas da Mineração (ANM/MME), acessado em 11/12/2024 |
+| Ferramentas | QGIS para os mapas e a análise espacial; Excel para tabular e plotar |
+| Mapas | 3 de minha autoria, em coordenadas geográficas SIRGAS 2000, Manaus, 2024 |
+
+**Objetivos.** O objetivo geral é analisar a dinâmica espacial da mineração de ouro em Humaitá. Os específicos são identificar os sujeitos sociais, econômicos e políticos envolvidos, entender Humaitá como parte dos processos gerais da mineração de ouro na Amazônia e mapear a distribuição e a extensão da atividade no município.
+
+**Estrutura**
+
+- **Capítulo I — Circuito espacial da exploração do ouro na Amazônia:** a formação histórica da mineração na região, as políticas territoriais a partir dos anos 1960 (PIN, SUDAM, "integrar para não entregar"), a corrida do ouro dos anos 1970 a 1990 e o arcabouço conceitual de Milton Santos.
+- **Capítulo II — A mineração de ouro em Humaitá, sujeitos e escalas:** o ouro como commodity, do padrão-ouro a Bretton Woods e ao câmbio flutuante, e a posição de Humaitá entre o rio Madeira e as rodovias federais.
+- **Capítulo III — Distribuição espacial dos processos de mineração:** o método e a análise dos processos do SIGMINE em cinco triênios, com os mapas.
+
+**Método.** Os processos minerários do SIGMINE foram importados e tratados em SIG, tabulados no Excel e analisados triênio a triênio. Depois vieram a identificação dos agentes e dos círculos de cooperação (empresas, poder público, órgãos reguladores, cooperativas e garimpeiros) e a produção dos mapas. Por decisão de método, os agentes não são citados pelo nome, para manter a imparcialidade do estudo e não expor pessoas.
+
+**Resultado central: processos minerários por triênio (fonte: SIGMINE)**
+
+| Triênio | Processos | Fases | Leitura do trabalho |
+| --- | ---: | --- | --- |
+| 2010–2012 | 36 | 22 em disponibilidade, 9 de lavra garimpeira, 5 requerimentos de pesquisa | Preparação e catalogação de áreas com potencial mineral; extração ainda pequena diante das áreas disponíveis |
+| 2013–2015 | 3 | 1 apto para disponibilidade, 1 requerimento de pesquisa, 1 requerimento de lavra garimpeira | Forte desaceleração, atribuída aos desafios logísticos e ambientais e à queda do preço do ouro a partir de 2013 |
+| 2016–2018 | 136 | 134 requerimentos de lavra garimpeira, 2 em disponibilidade | Pico, com cooperativas e agentes privados mais fortes; ao mesmo tempo, mais exigências ambientais e atuação mais firme do IBAMA e da Polícia Federal |
+| 2019–2021 | 5 | 2 aptos para disponibilidade, 2 requerimentos de pesquisa, 1 autorização de pesquisa | Reorganização cautelosa, em áreas já conhecidas |
+| 2022–2024 | 17 | 13 requerimentos de lavra garimpeira, 3 autorizações de pesquisa, 1 requerimento de pesquisa | Retomada, com predomínio da lavra garimpeira |
+| **Total (calculado)** | **197** | | |
+
+O salto de 2016–2018 e a queda seguinte são o achado central: o número de processos acompanha o preço internacional do ouro e as mudanças na regulação.
+
+**Principais conclusões**
+
+- O circuito do ouro em Humaitá liga agentes de escalas muito diferentes: garimpeiros individuais, cooperativas familiares, corporações transnacionais, o Estado e organizações socioambientais.
+- Às margens do rio Madeira e no cruzamento da BR-319 com a BR-230, Humaitá se consolidou como entreposto da atividade, com pontos de venda de ouro, lojas de equipamentos, estaleiros, sindicatos e cooperativas.
+- O volume de registros sobe e desce com o preço internacional do ouro e com a regulação, o que mostra um sistema dependente de fatores externos.
+- O resultado é ambíguo: a economia local se movimenta, mas convive com desmatamento, contaminação por mercúrio e conflitos em áreas protegidas e terras indígenas, e a informalidade e a concentração dos lucros limitam o benefício para a população.
+
+**Imagens**
+
+![Mapa do estado do Amazonas com pontos de garimpo, mina e ocorrência não determinada, concentrados no sul e no sudeste do estado](../public/atividades/02-monografia-mineracao-ouro-humaita/imagens/01-ocorrencia-atividade-aurifera-amazonas.webp)
+
+*Ocorrência de atividade aurífera no Amazonas, por tipo de atividade. SIRGAS 2000, Manaus, 2024.*
+
+![Mapa de localização de Humaitá sobre imagem de satélite, com o rio Madeira cortando o município e as rodovias BR-319 e BR-230](../public/atividades/02-monografia-mineracao-ouro-humaita/imagens/02-localizacao-humaita.webp)
+
+*Localização do município de Humaitá (AM), com o rio Madeira e as rodovias BR-319 e BR-230. SIRGAS 2000, Manaus, 2024.*
+
+![Mapa de Humaitá com os polígonos dos processos minerários de ouro entre 2010 e 2024, hachurados por triênio e concentrados ao longo do rio Madeira](../public/atividades/02-monografia-mineracao-ouro-humaita/imagens/03-processos-auriferos-2010-2024.webp)
+
+*Processos auríferos em Humaitá de 2010 a 2024, por triênio. Fonte impressa no mapa: Ministério de Minas e Energia. SIRGAS 2000, Manaus, 2024.*
+
+O que os mapas mostram:
+
+- **Ocorrência de atividade aurífera no Amazonas:** pontos de garimpo (vermelho), mina (amarelo) e ocorrência não determinada (azul) sobre os limites municipais e a hidrografia, com mapa de situação no Brasil e escala gráfica de 0 a 300 km. As ocorrências se concentram no sul e no sudeste do estado; há outras dispersas no norte e no noroeste, perto das fronteiras.
+- **Localização de Humaitá:** o limite municipal sobre imagem de satélite, o rio Madeira, as rodovias BR-319 e BR-230 e a sede urbana, com os municípios vizinhos (Canutama, Tapauá, Manicoré, Novo Aripuanã, Apuí e Porto Velho) e o mapa de situação no Amazonas.
+- **Processos auríferos 2010–2024:** os polígonos dos processos hachurados por triênio (vermelho, amarelo, verde, laranja e roxo) sobre imagem de satélite. Eles se alinham ao longo do rio Madeira, com os maiores blocos no norte do município; os de 2013–2015 e 2016–2018 aparecem também a sudoeste, perto da BR-319. É o mapa-síntese do trabalho e a capa sugerida.
+
+**Ligação com o trabalho na SEDUC.** A monografia reúne num só projeto o que depois apliquei na GETAG: produção cartográfica em SIG, tratamento de uma base oficial georreferenciada e análise espacial.
+
+<details>
+<summary>Dados prontos para o sistema — <code>src/content/activities/02-monografia-mineracao-ouro-humaita.ts</code> (arquivo novo)</summary>
+
+```ts
+import type { RascunhoAtividade } from "../types";
+
+const activity = {
+  titulo: "Dinâmica espacial e o circuito espacial da mineração de ouro em Humaitá",
+  categoria: "cartografia",
+  periodo: "2024",
+  atuacao: "autoria",
+  papel: "Escrevi a monografia de conclusão do bacharelado em Geografia da UFAM, tratei os dados do SIGMINE e produzi os três mapas do trabalho.",
+  descricao:
+    "Monografia de conclusão do bacharelado em Geografia da UFAM sobre a dinâmica espacial da mineração de ouro em Humaitá, no sul do Amazonas, entre 2010 e 2024. A partir do conceito de circuito espacial da produção, de Milton Santos, o trabalho mostra como o rio Madeira e as rodovias BR-319 e BR-230 fizeram do município um entreposto do ouro. Os processos minerários do SIGMINE foram tratados em SIG e agrupados em cinco triênios, com um pico de requerimentos de lavra garimpeira entre 2016 e 2018. Os três mapas são de minha autoria e mostram a atividade no estado, a localização do município e os processos ao longo do rio Madeira.",
+  imagens: [
+    {
+      src: "/atividades/02-monografia-mineracao-ouro-humaita/imagens/03-processos-auriferos-2010-2024.webp",
+      alt: "Mapa de Humaitá com os polígonos dos processos minerários de ouro entre 2010 e 2024, coloridos por triênio e concentrados ao longo do rio Madeira.",
+      legenda: "Processos auríferos em Humaitá (AM), de 2010 a 2024, por triênio, a partir do SIGMINE.",
+      width: 2048,
+      height: 1448,
+    },
+    {
+      src: "/atividades/02-monografia-mineracao-ouro-humaita/imagens/01-ocorrencia-atividade-aurifera-amazonas.webp",
+      alt: "Mapa do estado do Amazonas com pontos de garimpo, mina e ocorrência não determinada, concentrados no sul e no sudeste do estado.",
+      legenda: "Ocorrência de atividade aurífera no Amazonas, por tipo de atividade.",
+      width: 2048,
+      height: 1448,
+    },
+    {
+      src: "/atividades/02-monografia-mineracao-ouro-humaita/imagens/02-localizacao-humaita.webp",
+      alt: "Mapa de localização de Humaitá, no sul do Amazonas, sobre imagem de satélite, com o rio Madeira cortando o município e as rodovias BR-319 e BR-230.",
+      legenda: "Localização de Humaitá (AM), com o rio Madeira e as rodovias BR-319 e BR-230.",
+      width: 2048,
+      height: 1448,
+    },
+  ],
+  destaque: true,
+} satisfies RascunhoAtividade;
+
+export default activity;
+```
+
+</details>
+
+### 9.2 Diagnóstico socioambiental da comunidade Centenário, Itacoatiara (AM)
+
+**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024–2026 (campo e mapas em 2024, artigo publicado em 2026) · **Atuação:** Participação · **Destaque**
+
+**Tipo:** `Pesquisa acadêmica` `Cartografia` `Coleta de dados` `Análise ambiental` · **Aplicativos:** `QGIS` `Google Maps` `GPS portátil` · **Linguagens:** —
+
+**O trabalho.** Pesquisa participativa com a comunidade ribeirinha Centenário, que ocupa há mais de um século a margem do rio Amazonas, em Itacoatiara. Foi feita na UFAM, nas disciplinas Geografia Agrária e Diagnóstico Socioambiental e Ação Participativa, e teve dois resultados: um **relatório de diagnóstico**, de 2024, com 44 páginas, e um **artigo científico**, publicado em 31/08/2026 na *Revista Verde Grande*, da Universidade Estadual de Montes Claros (Unimontes). Em 2024, a vazante histórica impediu os navios porta-contêineres de chegar aos portos de Manaus, e parte da estrutura portuária foi levada para Itacoatiara. Um dos portos provisórios, em operação desde 12/09/2024, ficou a cerca de 500 metros da comunidade, num quadro de especulação imobiliária, medições de terreno e prejuízo à pesca. O artigo analisa essas tensões e as injustiças espaciais que a comunidade vive e propõe um caminho para garantir a posse da terra.
+
+**Minha atuação.** Coautoria do artigo (sou o 3º de 5 autores) e do relatório que deu origem a ele (2º de 10 autores), e autoria da cartografia: os dois mapas e o croqui manual. Coletei coordenadas em campo com GPS portátil e celular e integrei os dados no QGIS para gerar os mapas de localização e de organização interna da comunidade. O **mapa de localização foi publicado no artigo**, como Figura 03, com o crédito coletivo "Os Autores". O mapa de organização e o croqui ficaram só no relatório, em que o croqui é atribuído a mim pelo nome na legenda da figura.
+
+**O artigo publicado**
+
+| Campo | Valor |
+| --- | --- |
+| Título | Entre rios, portos e cidade: a comunidade Centenário e as injustiças espaciais no município de Itacoatiara (AM – Brasil) |
+| Autores | Acácio Justino Frota, Ivo Samuel Gomes de Moraes, **Márcio Victor Neves Lobato**, Thiago Oliveira Neto e Tiago Maiká Müller Schwade |
+| Periódico | *Revista Verde Grande: Geografia e Interdisciplinaridade* (Unimontes), ISSN 2675-2395 |
+| Edição | v. 8, n. 2, 2026, p. 4-36 |
+| DOI | [10.46551/rvg26752395202620436](https://doi.org/10.46551/rvg26752395202620436) |
+| Datas | Recebido em 28/12/2024, aceito em 16/02/2026 e publicado em 31/08/2026 |
+| Palavras-chave | Tensões; Injustiças espaciais; Centenário |
+| Licença | Creative Commons BY-NC-ND: pode ser compartilhado com crédito, sem uso comercial e sem modificações |
+| Promoção e apoio | Departamento de Geografia da UFAM, pelo laboratório DABUKURI; FAPEAM, CAPES, UFAM e Comissão Pastoral da Terra (CPT) |
+
+> **Como citar:** FROTA, A. J.; MORAES, I. S. G. de; LOBATO, M. V. N.; OLIVEIRA NETO, T.; SCHWADE, T. M. M. Entre rios, portos e cidade: a comunidade Centenário e as injustiças espaciais no município de Itacoatiara (AM – Brasil). **Revista Verde Grande: Geografia e Interdisciplinaridade**, Montes Claros, v. 8, n. 2, p. 4-36, 2026. DOI: 10.46551/rvg26752395202620436.
+
+**A pesquisa**
+
+| Campo | Valor |
+| --- | --- |
+| Instituição | UFAM — Instituto de Filosofia, Ciências Humanas e Sociais (IFCHS), Departamento de Geografia |
+| Disciplinas | Geografia Agrária; Diagnóstico Socioambiental e Ação Participativa |
+| Campo | 21 a 24/10/2024, com três pernoites na comunidade; as fotos de campo são de 22 e 23/10/2024 |
+| Amostra | 26 formulários, um por residência, com 61 perguntas em 11 seções, aplicados por um grupo de 30 estudantes de graduação e pós-graduação |
+| Geoprocessamento | Coordenadas por GPS portátil e celular (Google Maps), integradas no QGIS; mapas em coordenadas geográficas SIRGAS 2000, Manaus, 2024 |
+
+**Método.** O trabalho teve dois momentos. O primeiro foi o levantamento bibliográfico sobre pesquisa participante, ocupação da Amazônia, conflitos socioterritoriais e as mudanças recentes em Itacoatiara. O segundo foi o campo: entrevistas estruturadas e não estruturadas com a maioria dos moradores, uma reunião com a comunidade, percursos a pé e visitas por estrada e por rio para observar as ocupações recentes por atores privados. O formulário vai de dados gerais e composição familiar a estrutura fundiária, renda, produção agropecuária, serviços e conflitos fundiários, a seção mais longa, com 11 perguntas.
+
+**A comunidade em números** (dos formulários de outubro de 2024, publicados no artigo)
+
+| Tema | Resultado |
+| --- | --- |
+| Ocupação | Mais de 100 anos, com pelo menos três gerações na mesma terra, e mais de 40 residências |
+| Moradores | 51% homens e 49% mulheres, com população predominantemente jovem |
+| Entrevistados | 68% mulheres e 32% homens |
+| Moradores por casa | Quatro é o mais comum (29%), seguido de três (21%); nenhuma casa tem um só morador |
+| Tamanho do lote | 10 × 30 m em 42% dos casos; 17% não souberam informar |
+| Como tiveram acesso ao imóvel | Compra 38%, herança 23%, ocupação 23% e doação 15% |
+| Ida à escola, na seca | 43% a pé e 33% de moto particular; todos estudam na sede do município, e na cheia a saída é de rabeta |
+| Conflito pela terra | 80% dizem que existe, e muitos não sabem apontar com quem |
+
+- **Vizinhança:** a comunidade faz divisa com o Quilombo Sagrado Coração de Jesus do Lago de Serpa, com cerca de 124 famílias, em fase final de reconhecimento pelo INCRA.
+- **Sustento:** pesca no rio Amazonas e cultivo na várzea, para consumo e para a venda em feiras e mercados da cidade. O relatório de 2024 registra 10 famílias na pesca e a banana como principal produto, com 13 propriedades que cultivam e 7 que vendem.
+- **Energia:** a rede da concessionária nunca chegou. Os moradores improvisaram a ligação, com fios baixos, oscilações, perda de eletrodomésticos e risco de acidentes.
+- **Água e acesso:** a água encanada vem da cidade, mas falta com frequência. Na seca, o acesso é um caminho sem pavimento pela várzea, com uma ponte de madeira; na cheia, só de barco.
+
+**As tensões territoriais, o achado central.** O artigo identifica três tipos de pressão:
+
+1. **Especulação imobiliária e fundiária:** empresas do mercado imobiliário e de serviços, como estaleiros, anunciaram empreendimentos nas proximidades.
+2. **Medições e versões de venda das terras:** pessoas de fora estiveram na comunidade com equipamentos de topografia, e circulam versões de que a área teria sido comprada por uma empresa do setor portuário, o que deixou os moradores inseguros.
+3. **Estruturas portuárias:** as ondas dos empurradores e rebocadores alagam canoas e prejudicam a pesca, e a Área de Segurança Portuária (Lei nº 12.815/2013 e normas da ANTAQ) permite restringir a navegação no entorno.
+
+Antes disso, na primeira década dos anos 2000, a prefeitura transformou o território rural no bairro Centenário, sem levar os serviços urbanos correspondentes. Segundo o relatório de 2024, os moradores passaram a pagar IPTU no lugar do ITR. O artigo lê esse conjunto como **injustiça espacial**, trata as normas impostas pelos portos como **regulação híbrida do território** (conceito de Antas Junior) e descreve a passagem do padrão rio–várzea–floresta para um modelo rio–porto–rodovia.
+
+**A proposta.** A posse não está regularizada, e a várzea é terra pública da União. O artigo compara três caminhos e recomenda a Concessão de Direito Real de Uso (CDRU) coletiva, que protege também as áreas de uso comum, evita dividir o território e pode reduzir a pressão sobre a comunidade e sobre o quilombo vizinho. Qualquer alternativa deve ser construída em diálogo com os moradores.
+
+| Critério | CDRU coletiva | CDRU individual | Usucapião |
+| --- | --- | --- | --- |
+| Propriedade final | Continua pública | Continua pública | Passa ao possuidor |
+| Tempo de regularização | Mais rápido | Pode levar mais tempo: são vários processos individuais | Pode ser longo, se for à Justiça |
+| Custo para a comunidade | Em geral mais baixo | Em geral mais baixo | Pode ser alto (processo judicial ou extrajudicial) |
+| Áreas de uso comum (margem do rio, ponte, acessos) | Entram na gestão coletiva | Ficam fora da gestão comunitária | Só entram os terrenos delimitados |
+| Viabilidade | Sim, e mantém o território inteiro | Sim, mas pode dividir o território | Não se aplica: terra pública inalienável e imprescritível |
+
+**Do relatório para o artigo.** O artigo acrescentou a base teórica e a análise quantitativa do perfil dos moradores. Ficaram só no relatório o mapa de organização, o croqui manual e o diagnóstico físico do solo da várzea (Gleissolo Háplico de textura franco-siltosa, frágil diante de erosões como as terras caídas), que não é de minha autoria.
+
+**Imagens**
+
+![Mapa de satélite de Itacoatiara com o perímetro urbano em vermelho, o igarapé de Serpa em azul e a comunidade Centenário marcada a oeste da cidade, junto ao rio Amazonas](../public/atividades/03-diagnostico-comunidade-centenario/imagens/01-localizacao-comunidade-centenario.webp)
+
+*Localização da comunidade Centenário em relação à zona urbana de Itacoatiara (AM) e ao rio Amazonas. QGIS, SIRGAS 2000, Manaus, 2024. Publicado no artigo como Figura 03.*
+
+![Mapa em ortofoto da comunidade Centenário, com as casas marcadas uma a uma dos dois lados do igarapé de Serpa e a ponte de acesso em vermelho](../public/atividades/03-diagnostico-comunidade-centenario/imagens/02-organizacao-comunidade-centenario.webp)
+
+*Organização da comunidade Centenário: casas, igarapé de Serpa e ponte de acesso, a partir de coordenadas coletadas em campo. QGIS, SIRGAS 2000, Manaus, 2024.*
+
+![Croqui a lápis da comunidade Centenário em duas páginas de caderno, com o rio Amazonas na base, as casas, o campo de futebol, o bananal e o igarapé de Serpa](../public/atividades/03-diagnostico-comunidade-centenario/imagens/03-croqui-manual-comunidade-centenario.webp)
+
+*Croqui manual da comunidade Centenário, desenhado em campo, 2024.*
+
+![Turma de estudantes e professores, de mochila, caminhando por uma estrada atrás do ônibus branco da UFAM, entre árvores, numa manhã nublada](../public/atividades/03-diagnostico-comunidade-centenario/imagens/04-saida-de-campo-ufam.webp)
+
+*Saída de campo da turma da UFAM, junto ao ônibus da universidade, na manhã de 22/10/2024.*
+
+![Foto de grupo com a equipe da UFAM e moradores da comunidade Centenário, adultos e crianças, em frente a uma casa de madeira sobre palafitas, com redes e plantas na varanda](../public/atividades/03-diagnostico-comunidade-centenario/imagens/05-equipe-e-moradores-comunidade-centenario.webp)
+
+*Equipe da UFAM e moradores da comunidade Centenário em frente a uma casa da comunidade, 23/10/2024.*
+
+O que as peças mostram:
+
+- **Localização:** imagem de satélite com o perímetro da zona urbana de Itacoatiara em vermelho, o igarapé de Serpa em azul, o rio Amazonas ao sul e a comunidade a oeste da cidade, fora do perímetro urbano traçado. Escala gráfica de 0 a 1.500 m e mapa de situação no Amazonas. É o mapa publicado no artigo.
+- **Organização da comunidade:** ortofoto de alta resolução com cada casa marcada, o igarapé de Serpa, a ponte de acesso em vermelho e a margem do rio Amazonas, com escala gráfica de 0 a 100 m e mapa de situação no município (Itapiranga, Silves, Autazes e Maués ao redor). É a peça técnica mais forte do conjunto: o mapeamento casa a casa a partir de coleta própria.
+- **Croqui:** desenho a lápis feito em campo, em duas páginas de caderno: o rio Amazonas na base, as casas enfileiradas à esquerda, o campo de futebol no centro, o bananal ao norte e o igarapé de Serpa cortando o terreno à direita, com casas do outro lado e a ponte. Ao lado do mapa final, mostra o percurso do trabalho cartográfico, do caderno ao SIG.
+- **Fotos de campo:** a saída da turma no ônibus da UFAM (22/10/2024) e a foto do grupo, com a equipe e os moradores diante de uma casa sobre palafitas (23/10/2024). Registram o campo em que coletei as coordenadas e desenhei o croqui.
+- Os dois mapas trazem a nota "dados virtuais pressumidos por ortofoto digital", com erro de grafia (veja a seção 10).
+
+> O mapa de organização marca cada casa de uma comunidade em disputa fundiária, e a foto do grupo mostra moradores, entre eles crianças. No bloco abaixo os dois ficaram comentados: só os inclua no site depois de confirmar com os coautores e com a comunidade (veja a seção 10).
+
+<details>
+<summary>Dados prontos para o sistema — <code>src/content/activities/03-diagnostico-comunidade-centenario.ts</code> (arquivo novo)</summary>
+
+```ts
+import type { RascunhoAtividade } from "../types";
+
+const activity = {
+  titulo: "Diagnóstico socioambiental da comunidade Centenário, Itacoatiara (AM)",
+  categoria: "cartografia",
+  periodo: "2024–2026",
+  atuacao: "participacao",
+  papel: "Sou coautor do artigo publicado (3º de 5 autores, DOI 10.46551/rvg26752395202620436) e do relatório da UFAM que deu origem a ele (2º de 10). Coletei coordenadas em campo e produzi os dois mapas e o croqui manual da comunidade.",
+  descricao:
+    "Pesquisa participativa, feita no curso de Geografia da UFAM, com a comunidade ribeirinha Centenário, em Itacoatiara (AM), que ocupa há mais de um século a margem do rio Amazonas. Virou artigo na Revista Verde Grande, da Unimontes, em 2026. Em 2024, a vazante histórica levou um porto provisório para cerca de 500 metros da comunidade, num quadro de especulação imobiliária, medições de terreno e prejuízo à pesca. Com 26 formulários aplicados em campo, o estudo descreve as condições de vida no lugar e propõe a concessão de direito real de uso coletiva para garantir a posse da terra. Produzi no QGIS o mapa de localização publicado no artigo e o mapa de organização da comunidade, além de um croqui desenhado em campo.",
+  imagens: [
+    // Capa sugerida no relatorio.md. Descomente só depois de confirmar com os coautores (seção 10).
+    // {
+    //   src: "/atividades/03-diagnostico-comunidade-centenario/imagens/02-organizacao-comunidade-centenario.webp",
+    //   alt: "Mapa em ortofoto da comunidade Centenário, com as casas marcadas uma a uma dos dois lados do igarapé de Serpa e a ponte de acesso em vermelho.",
+    //   legenda: "Organização da comunidade Centenário: casas, igarapé de Serpa e ponte de acesso, a partir de coordenadas coletadas em campo.",
+    //   width: 2048,
+    //   height: 1448,
+    // },
+    {
+      src: "/atividades/03-diagnostico-comunidade-centenario/imagens/01-localizacao-comunidade-centenario.webp",
+      alt: "Mapa de satélite de Itacoatiara com o perímetro urbano em vermelho e a comunidade Centenário marcada a oeste da cidade, junto ao rio Amazonas.",
+      legenda: "Localização da comunidade Centenário em relação à zona urbana de Itacoatiara (AM) e ao rio Amazonas, publicada no artigo (Figura 03).",
+      width: 2048,
+      height: 1448,
+    },
+    {
+      src: "/atividades/03-diagnostico-comunidade-centenario/imagens/03-croqui-manual-comunidade-centenario.webp",
+      alt: "Croqui a lápis da comunidade Centenário, com o rio Amazonas na base, casas, campo de futebol, bananal e o igarapé de Serpa.",
+      legenda: "Croqui manual da comunidade Centenário, desenhado em campo (2024).",
+      width: 1678,
+      height: 1175,
+    },
+    {
+      src: "/atividades/03-diagnostico-comunidade-centenario/imagens/04-saida-de-campo-ufam.webp",
+      alt: "Turma de estudantes e professores, de mochila, caminhando por uma estrada atrás do ônibus da UFAM.",
+      legenda: "Saída de campo da turma da UFAM, em 22/10/2024.",
+      width: 1600,
+      height: 1200,
+    },
+    // Mostra moradores, entre eles crianças. Descomente só com a autorização da comunidade e dos coautores (seção 10).
+    // {
+    //   src: "/atividades/03-diagnostico-comunidade-centenario/imagens/05-equipe-e-moradores-comunidade-centenario.webp",
+    //   alt: "Foto de grupo com a equipe da UFAM e moradores da comunidade Centenário em frente a uma casa de madeira sobre palafitas.",
+    //   legenda: "Equipe da UFAM e moradores da comunidade Centenário, em 23/10/2024.",
+    //   width: 1600,
+    //   height: 1200,
+    // },
+  ],
+  destaque: true,
+} satisfies RascunhoAtividade;
+
+export default activity;
+```
+
+</details>
+
+### 9.3 Diagnóstico e plano de gestão da bacia do São Raimundo, Manaus (AM)
+
+**Categoria:** Cartografia (trabalho acadêmico) · **Período:** 2024 · **Atuação:** Participação
+
+**Tipo:** `Pesquisa acadêmica` `Geoprocessamento` `Sensoriamento remoto` `Análise ambiental` `Cartografia` · **Aplicativos:** `QGIS` `Google Earth` · **Linguagens:** —
+
+> O trabalho não tem versão final publicada. A fonte é um **rascunho** de 23 páginas, sem lista de autores, com trechos por preencher e números que não batem entre si (veja a seção 10). Os números abaixo foram conferidos onde foi possível, e confirmei o principal deles, os 62,7% de APP edificada. Os coautores autorizaram a publicação no portfólio.
+
+**O trabalho.** Trabalho da graduação em Geografia da UFAM, feito em coautoria, "Diagnóstico socioambiental e gestão da bacia hidrográfica do São Raimundo, Manaus/AM", com 23 páginas. A bacia do igarapé do São Raimundo drena uma área inteiramente urbana: cobre cerca de 28,76% da zona urbana de Manaus e 34 bairros (23 inteiros e 11 em parte), e mais de 80% da sua área é ocupada por infraestrutura urbana. O estudo tem cinco frentes:
+
+- caracterização fisiográfica: hierarquia dos canais, elevação, declividade e curvatura do terreno;
+- análise do uso e da cobertura do solo de 2011 a 2021, com o MapBiomas;
+- uso do solo nas áreas de preservação permanente (APP) dos canais;
+- diagnóstico socioeconômico com o Censo 2010: esgoto, coleta de lixo e abastecimento de água por setor censitário;
+- enquadramento da qualidade dos 63 canais da bacia na Resolução CONAMA nº 357/2005.
+
+O texto termina com um prognóstico de degradação, caso não haja intervenção, e três propostas: ampliar a coleta de resíduos sólidos nas vias estreitas, fazer educação ambiental e expandir a coleta e o tratamento de esgoto.
+
+**Minha atuação.** Coautoria do trabalho e autoria de quatro mapas no QGIS, com bases do IBGE, da SEMMAS e do MapBiomas: a hierarquia dos canais, o uso e a cobertura do solo em 2011 e em 2021 e o uso do solo nas APPs. Os mapas sustentam a caracterização fisiográfica, a análise de dez anos de uso do solo e o diagnóstico das APPs, que é o achado mais forte do trabalho.
+
+| Campo | Valor |
+| --- | --- |
+| Tipo | Trabalho da graduação em coautoria: diagnóstico e plano de gestão de bacia hidrográfica (23 páginas, sem versão final publicada) |
+| Área de estudo | Bacia do igarapé do São Raimundo, área urbana de Manaus (AM) |
+| Recorte | Uso e cobertura do solo de 2011 a 2021; dados sociais do Censo 2010 |
+| Fontes | IBGE (Censo 2010 e BDIA), SEMMAS, MapBiomas coleção 6.0 e SRTM/INPE |
+| Ferramentas | QGIS, PAR virtual no Google Earth, registro fotográfico em campo e revisão bibliográfica |
+| Mapas | 4 de minha autoria, em coordenadas geográficas SIRGAS 2000, 2024 |
+
+**Principais resultados**
+
+- **Fisiografia:** elevação de 7 m a 126 m e relevo muito dissecado. A declividade vai de 0% a 26,52%, com predomínio das vertentes onduladas (48,08 km²) e fortemente onduladas (59,82 km²) sobre as suaves (3,13 km²) e suavemente onduladas (10,69 km²). Geologia da formação Alter do Chão, Latossolos Amarelos e geomorfologia dos Baixos Platôs da Amazônia Centro-Oriental.
+- **Uso e cobertura do solo:** a área urbana passa de 79,87% para 82,25% da bacia entre 2011 e 2021 (tabela abaixo). O texto atribui a queda do solo exposto à conclusão das obras do PROSAMIM, o pequeno ganho de floresta à vegetação plantada em praças e áreas de intervenção, e a redução dos campos alagados ao aterramento de corpos d'água.
+- **APP:** dos 1.182,57 ha de APP mapeados, 741,05 ha estão edificados (62,7%), 390,98 ha são formação florestal (33,1%) e 50,54 ha são área antropizada (4,3%). A faixa de proteção não é respeitada em quase nenhum canal.
+- **Saneamento (Censo 2010):** esgoto pela rede geral em 42,71% dos domicílios e lançado direto no igarapé em 5,06%; coleta pública de lixo em 95,81%, com descarte no igarapé em 0,19%; água da rede geral em 76,30% e de poço em 20,31%.
+- **Qualidade dos canais:** dos 63 canais, 76% ficaram na classe 4 da Resolução CONAMA nº 357/2005 (uso restrito a navegação e harmonia paisagística) e 24% na classe 3. O enquadramento foi feito por interpretação com geotecnologias, sem coleta de água em campo.
+
+**Uso e cobertura do solo em 2011 e em 2021** (MapBiomas coleção 6.0; área total de 12.171,08 ha)
+
+| Classe | 2011 (ha) | 2011 (%) | 2021 (ha) | 2021 (%) | Variação (ha) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Área urbana | 9.720,73 | 79,87 | 10.010,69 | 82,25 | +289,96 |
+| Floresta | 1.247,14 | 10,25 | 1.497,82 | 12,31 | +250,68 |
+| Solo exposto | 833,73 | 6,85 | 233,54 | 1,92 | −600,19 |
+| Corpo d'água | 286,11 | 2,35 | 289,86 | 2,38 | +3,75 |
+| Formação campestre | 28,48 | 0,23 | 118,64 | 0,97 | +90,16 |
+| Campo alagado | 54,90 | 0,45 | 19,46 | 0,16 | −35,44 |
+| Savana | 0,00 | 0,00 | 0,89 | 0,01 | +0,89 |
+| Outras áreas não vegetadas | 0,00 | 0,00 | 0,18 | 0,00 | +0,18 |
+
+Calculei os percentuais a partir dos hectares. No rascunho, as colunas de percentual de 2011 e de 2021 estão trocadas (veja a seção 10).
+
+**Imagens**
+
+![Mapa da rede de drenagem da bacia do São Raimundo com os canais classificados de 1ª a 4ª ordem sobre o traçado urbano de Manaus](../public/atividades/04-bacia-sao-raimundo/imagens/01-ordem-de-canais-bacia-sao-raimundo.webp)
+
+*Hierarquia dos canais da bacia do São Raimundo, Manaus (AM), por ordem de drenagem. SIRGAS 2000, 2024.*
+
+![Mapa temático da bacia do São Raimundo em 2011, quase todo em vermelho de área urbanizada, com manchas amarelas de solo exposto no centro e fragmentos verdes de floresta](../public/atividades/04-bacia-sao-raimundo/imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp)
+
+*Uso e cobertura do solo da bacia do São Raimundo em 2011, a partir do MapBiomas coleção 6.0. SIRGAS 2000, 2024.*
+
+![Mapa temático da bacia do São Raimundo em 2021, quase todo em vermelho de área urbana, com fragmentos verdes de floresta dispersos e a faixa azul da foz no rio Negro](../public/atividades/04-bacia-sao-raimundo/imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp)
+
+*Uso e cobertura do solo da bacia do São Raimundo em 2021, a partir do MapBiomas coleção 6.0. SIRGAS 2000, 2024.*
+
+![Mapa da rede de drenagem da bacia do São Raimundo com as faixas de APP em vermelho para área edificada, verde para formação florestal e amarelo para área antropizada](../public/atividades/04-bacia-sao-raimundo/imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp)
+
+*Uso do solo nas áreas de preservação permanente dos canais da bacia do São Raimundo. SIRGAS 2000, 2024.*
+
+O que os mapas mostram:
+
+- **Ordem de canais:** a rede de drenagem classificada de 1ª a 4ª ordem, com a espessura da linha crescendo com a ordem e cada trecho numerado. O canal principal, de 4ª ordem, corre de nordeste para sudoeste até a foz no rio Negro. Os canais de 1ª ordem são a maioria: cursos pequenos, os mais expostos a aterramento e canalização.
+- **Uso do solo em 2011 e em 2021:** a bacia em seis classes em 2011 e em oito em 2021 (formação savânica e outras áreas não florestadas só aparecem em 2021). Vistos em sequência, mostram a principal mudança da década: as manchas amarelas de solo exposto do centro da bacia quase desaparecem, enquanto a área urbana continua dominante. A vegetação que resta está fragmentada, e não contínua ao longo dos canais.
+- **Uso do solo das APPs:** a faixa de APP de cada canal em três classes, área edificada (vermelho), formação florestal (verde) e área antropizada (amarelo). O vermelho predomina, sobretudo nos ramos do leste e do nordeste; o verde aparece em trechos do canal principal e dos ramos do oeste e do centro. É o mapa tecnicamente mais elaborado, porque exige gerar a faixa legal sobre a drenagem e cruzá-la com o uso do solo; é a capa sugerida.
+- Os quatro mapas trazem "Fonte: IBGE" no bloco de créditos, mas o texto credita a SEMMAS (canais e APP) e o MapBiomas (uso do solo). As legendas de 2011 e de 2021 também usam nomes diferentes para as mesmas classes (veja a seção 10).
+
+<details>
+<summary>Dados prontos para o sistema — <code>src/content/activities/04-bacia-sao-raimundo.ts</code> (arquivo novo)</summary>
+
+```ts
+import type { RascunhoAtividade } from "../types";
+
+const activity = {
+  titulo: "Diagnóstico e plano de gestão da bacia do São Raimundo, Manaus (AM)",
+  categoria: "cartografia",
+  periodo: "2024",
+  atuacao: "participacao",
+  papel: "Fui coautor do trabalho e produzi quatro mapas no QGIS: a hierarquia dos canais, o uso e a cobertura do solo em 2011 e em 2021 e o uso do solo nas áreas de preservação permanente.",
+  descricao:
+    "Trabalho da graduação em Geografia da UFAM, feito em coautoria, com o diagnóstico socioambiental e o plano de gestão da bacia do igarapé do São Raimundo, que drena uma área inteiramente urbana de Manaus. O estudo combina a fisiografia da bacia, o uso e a cobertura do solo de 2011 a 2021 pelo MapBiomas, dados de saneamento do Censo 2010 e o enquadramento dos 63 canais na resolução do CONAMA. O achado mais forte é que 62,7% das áreas de preservação permanente ao longo dos canais estão edificadas. Os quatro mapas que produzi no QGIS mostram a hierarquia dos canais, a mudança do uso do solo em dez anos e onde se concentra a ocupação das margens.",
+  imagens: [
+    {
+      src: "/atividades/04-bacia-sao-raimundo/imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp",
+      alt: "Mapa da rede de drenagem da bacia do São Raimundo com as faixas de APP coloridas em vermelho para área edificada, verde para formação florestal e amarelo para área antropizada.",
+      legenda: "Uso do solo nas áreas de preservação permanente dos canais da bacia do São Raimundo.",
+      width: 1298,
+      height: 921,
+    },
+    {
+      src: "/atividades/04-bacia-sao-raimundo/imagens/01-ordem-de-canais-bacia-sao-raimundo.webp",
+      alt: "Mapa da rede de drenagem da bacia do São Raimundo com os canais classificados de 1ª a 4ª ordem, sobre o traçado urbano de Manaus.",
+      legenda: "Hierarquia dos canais da bacia do São Raimundo, por ordem de drenagem.",
+      width: 1298,
+      height: 921,
+    },
+    {
+      src: "/atividades/04-bacia-sao-raimundo/imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp",
+      alt: "Mapa temático da bacia do São Raimundo em 2011, predominantemente vermelho de área urbanizada, com manchas amarelas de solo exposto no centro e fragmentos verdes de floresta.",
+      legenda: "Uso e cobertura do solo em 2011, a partir do MapBiomas.",
+      width: 1600,
+      height: 1131,
+    },
+    {
+      src: "/atividades/04-bacia-sao-raimundo/imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp",
+      alt: "Mapa temático da bacia do São Raimundo em 2021, quase toda em vermelho de área urbana, com fragmentos verdes de floresta dispersos e a faixa azul da foz.",
+      legenda: "Uso e cobertura do solo em 2021, a partir do MapBiomas.",
+      width: 2048,
+      height: 1448,
+    },
+  ],
+  destaque: false,
+} satisfies RascunhoAtividade;
+
+export default activity;
+```
+
+</details>
+
+### 9.4 Mapa de localização com evidência de APP — Dom Pedro I, Manaus
+
+**Categoria:** Cartografia (cliente privado) · **Período:** 2025 · **Atuação:** Autoria · **Destaque**
+
+**Tipo:** `Cartografia` `Sensoriamento remoto` `Análise ambiental` · **Aplicativos:** `QGIS` `ArcGIS Pro` · **Linguagens:** —
+
+**O trabalho.** Prancha técnica feita para a Correa's Comércio e Serviços, cliente privado do setor de engenharia, no bairro Dom Pedro I, em Manaus. A finalidade é instruir um processo técnico: mostrar a localização exata do imóvel e a relação dele com a Área de Preservação Permanente (APP) do corpo d'água vizinho. A prancha sobrepõe três perímetros (área de empreendimento, loteamento e APP) à hidrografia, aos logradouros e aos oito vértices do imóvel, com um quadro de coordenadas no formato de memorial descritivo. A base é uma ortofoto de drone de alta resolução, composta sobre a imagem de satélite do entorno. Os vértices foram definidos por processamento remoto sobre essa ortofoto, sem levantamento topográfico em campo, o que reduziu prazo e custo sem perder a legibilidade necessária para uso técnico. A entrega foi uma prancha única em PDF, assinada pelo responsável técnico.
+
+**Minha atuação.** Autoria da elaboração cartográfica, no QGIS e no ArcGIS Pro: definição remota dos vértices sobre a ortofoto, sobreposição dos perímetros e montagem do quadro de coordenadas, azimutes e distâncias. A ortofoto de drone chegou pronta; não fui eu que a processei. A responsabilidade técnica é do engenheiro Luiz Correa Neto (CREA 0412955784, ART AM20250512411).
+
+| Campo | Valor |
+| --- | --- |
+| Produto | Mapa de localização com evidência de Área de Preservação Permanente, em prancha única |
+| Local | Bairro Dom Pedro I, Manaus (AM) |
+| Ano | 2025, inferido do número da ART |
+| Escala | 1:1.300 |
+| Datum | SIRGAS 2000, coordenadas geográficas |
+| Base de imagem | Ortofoto de drone sobre o imóvel, composta sobre imagem de satélite do entorno |
+| Vértices | 8 (V-1 a V-8), com coordenadas, azimute e distância |
+| Entrega | Prancha em PDF, assinada pelo responsável técnico |
+
+**O que a prancha apresenta**
+
+- **Perímetros:** a área de empreendimento em amarelo (o polígono de oito vértices com o galpão e o pátio), o loteamento em vermelho (o lote maior, que se estende para o sul) e a APP em verde hachurado (a faixa de proteção do corpo d'água, que vem do sudeste e alcança a borda sul do imóvel).
+- **Demais elementos:** hidrografia em linha tracejada azul, logradouros em laranja (Pedro Teixeira, Dom Pedro I, Doutor Theomário Pinto da Costa, Paxiúbas e Washington Luiz), rosa dos ventos, escala gráfica de 0 a 80 m, grade de coordenadas nas quatro bordas, legenda, logotipo do cliente e bloco de responsabilidade técnica com assinatura.
+- **Dois mapas de situação:** a zona urbana de Manaus com os limites dos bairros e o entorno imediato do imóvel, entre os bairros Dom Pedro I, Nova Esperança, Chapada, São Jorge e Alvorada.
+- **A leitura da sobreposição** (a confirmar com o responsável técnico): o perímetro amarelo do empreendimento fica ao norte do limite da APP, e os vértices V-3 a V-7 acompanham esse limite; já o perímetro vermelho do loteamento avança para dentro da faixa hachurada.
+
+**Quadro de vértices** (reproduzido da prancha; coordenadas em graus decimais, SIRGAS 2000)
+
+| Segmento | Latitude (Y) | Longitude (X) | Azimute | Distância (m) |
+| --- | ---: | ---: | --- | ---: |
+| V-1 para V-2 | −3,08845202 | −60,03833130 | 148° 37' 3" | 48,19 |
+| V-2 para V-3 | −3,08882312 | −60,03810477 | 244° 14' 4" | 29,37 |
+| V-3 para V-4 | −3,08893910 | −60,03834222 | 298° 45' 2" | 28,16 |
+| V-4 para V-5 | −3,08881732 | −60,03856444 | 242° 7' 58" | 15,00 |
+| V-5 para V-6 | −3,08888102 | −60,03868348 | 331° 3' 18" | 5,97 |
+| V-6 para V-7 | −3,08883391 | −60,03870958 | 243° 30' 3" | 6,25 |
+| V-7 para V-8 | −3,08885924 | −60,03875980 | 333° 31' 1" | 18,84 |
+| V-8 para V-1 | −3,08870707 | −60,03883573 | 63° 27' 28" | 62,82 |
+
+**Conferência do quadro** (cálculo feito para este relatório; não consta da prancha):
+
+- **Perímetro:** a soma das distâncias da tabela dá 214,60 m. Recalculadas a partir das coordenadas, sobre o elipsoide, as distâncias somam 214,41 m. A diferença, de 0,09%, se repete nos lados mais longos e corresponde ao fator de escala da projeção UTM nessa longitude (cerca de 1,0009): as distâncias foram medidas no plano UTM, e a diferença não é erro de fechamento.
+- **Azimutes:** os da tabela são, em média, 9'20" maiores que os azimutes verdadeiros calculados das coordenadas. É a convergência meridiana do fuso UTM 20S nessa longitude, de cerca de 9'34". Ou seja, são azimutes de quadrícula, como se espera num memorial descritivo.
+- **Área do empreendimento:** cerca de 2.373 m² (0,24 ha). O valor não aparece na prancha; se for útil ao cliente, vale incluí-lo numa próxima versão.
+- Conclusão: o quadro é coerente. Distâncias e azimutes foram calculados no mesmo plano UTM, e o polígono fecha.
+
+**Imagens**
+
+![Prancha de mapa de localização sobre ortofoto, com os perímetros do empreendimento, do loteamento e da APP, oito vértices numerados e quadro de coordenadas](../public/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/01-prancha-mapa-de-localizacao.webp)
+
+*Prancha completa, como entregue ao cliente (escala 1:1.300, SIRGAS 2000). Traz o logotipo do cliente e a assinatura do responsável técnico, por isso fica fora do site.*
+
+![Detalhe em ortofoto de alta resolução do imóvel, com o galpão, o pátio, os oito vértices marcados e a faixa de APP hachurada ao sul](../public/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/02-detalhe-vertices-e-app.webp)
+
+*Detalhe do imóvel sobre a ortofoto de drone: empreendimento em amarelo, loteamento em vermelho e APP em verde hachurado.*
+
+O recorte de detalhe é a capa sugerida. Ele mostra o que a prancha reduzida esconde: o salto de resolução da ortofoto de drone sobre a imagem de satélite do entorno, que é o argumento técnico do trabalho. Também não tem o logotipo nem a assinatura.
+
+> A prancha não traz o meu nome: o campo "Elaboração cartográfica:" é seguido pelo bloco do responsável técnico. A autoria fica registrada só neste relatório e no portfólio (veja a seção 10).
+
+**O que esta atividade acrescenta.** É a única com cliente privado e entrega assinada por responsável técnico, e a única em escala de lote (1:1.300). Mostra que a mesma base técnica atende da escala estadual à do lote, e acrescenta o uso de uma ortofoto de drone como base, a definição remota de vértices com memorial descritivo e a representação de uma restrição ambiental sobre perímetros fundiários.
+
+<details>
+<summary>Dados prontos para o sistema — <code>src/content/activities/05-mapa-localizacao-app-dom-pedro-i.ts</code> (arquivo novo)</summary>
+
+```ts
+import type { RascunhoAtividade } from "../types";
+
+const activity = {
+  titulo: "Mapa de localização com evidência de APP — Dom Pedro I, Manaus",
+  categoria: "cartografia",
+  periodo: "2025",
+  atuacao: "autoria",
+  papel: "Fiz a elaboração cartográfica da prancha sobre uma ortofoto de drone recebida pronta: a definição remota dos vértices, a sobreposição dos perímetros e o quadro de coordenadas, azimutes e distâncias.",
+  descricao:
+    "Prancha técnica feita para um cliente privado do setor de engenharia, no bairro Dom Pedro I, em Manaus, para mostrar a localização do imóvel e a relação dele com a Área de Preservação Permanente de um corpo d'água vizinho. A prancha sobrepõe os perímetros do empreendimento, do loteamento e da APP a uma ortofoto de drone de alta resolução, composta sobre a imagem de satélite do entorno. Os oito vértices do imóvel foram definidos por processamento remoto sobre a ortofoto, sem levantamento em campo, e aparecem num quadro com coordenadas, azimutes e distâncias. É um mapa de localização e de evidência, e não um georreferenciamento certificado do imóvel.",
+  imagens: [
+    {
+      src: "/atividades/05-mapa-localizacao-app-dom-pedro-i/imagens/02-detalhe-vertices-e-app.webp",
+      alt: "Detalhe em ortofoto de alta resolução do imóvel, com o galpão, o pátio, os oito vértices marcados e a faixa de APP hachurada ao sul.",
+      legenda: "Detalhe sobre ortofoto de drone: empreendimento em amarelo, loteamento em vermelho e APP em verde hachurado (escala 1:1.300, SIRGAS 2000).",
+      width: 1895,
+      height: 1438,
+    },
+  ],
+  destaque: true,
+} satisfies RascunhoAtividade;
+
+export default activity;
+```
+
+</details>
+
+---
+
+### 9.5 Mapeamento de rotas fluviais para a SEMED
+
+**Categoria:** Geoprocessamento (órgão público municipal) · **Período:** 2023 · **Atuação:** Participação (trabalho voluntário)
+
+**Tipo:** `Geoprocessamento` `Coleta de dados` `Cartografia` · **Aplicativos:** `ArcGIS Pro` `GPS portátil` · **Linguagens:** —
+
+**O trabalho.** Mapeamento das rotas dos barcos que levam os alunos, pela rede fluvial, às escolas da Secretaria Municipal de Educação (SEMED) de Manaus. O objetivo era medir as distâncias e o fluxo das rotas e dar base a cálculos como o efeito da cheia e da estiagem, o consumo de gasolina e a demanda de alunos transportados.
+
+**Minha atuação.** Participei como voluntário: rastreei com GPS portátil os trajetos dos barcos do transporte escolar, coletei dados em visitas às escolas municipais e mapeei as rotas no ArcGIS Pro.
+
+| Campo | Valor |
+| --- | --- |
+| Órgão | Secretaria Municipal de Educação (SEMED), Manaus (AM) |
+| Vínculo | Trabalho voluntário |
+| Período | 2023; a foto de campo é de 01/06/2023, pelos metadados |
+| Local registrado na foto | Escola Municipal Sílvio Romero |
+| Ferramentas | GPS portátil no campo e ArcGIS Pro no mapeamento |
+
+**Entregas**
+
+- Mapa das rotas.
+- Base das rotas e dos trajetos, com as distâncias.
+- Dados coletados em campo.
+- Relatório com a descrição das rotas, para os cálculos de cheia e estiagem, gasolina e demanda de alunos.
+
+**Imagens**
+
+![Selfie em frente à Escola Municipal Sílvio Romero, uma casa de madeira branca com cerca de madeira pintada de verde, amarelo e branco, placa da escola e gramado](../public/atividades/09-mapeamento-rotas-fluviais-semed/imagens/01-visita-escola-municipal-silvio-romero.webp)
+
+*Visita à Escola Municipal Sílvio Romero no trabalho de campo do mapeamento de rotas fluviais da SEMED, 01/06/2023.*
+
+A foto foi tirada com a câmera frontal, que inverte a imagem. Na versão web ela foi espelhada, para a placa da escola ficar legível.
+
+**O que esta atividade acrescenta.** Com a foto de 01/06/2023, é o registro datado mais antigo do relatório e a única atividade feita para um órgão municipal. Leva o trabalho de campo para as rotas fluviais, um tema que também atravessa o georreferenciamento das escolas do interior feito na SEDUC.
+
+<details>
+<summary>Dados prontos para o sistema — <code>src/content/activities/09-mapeamento-rotas-fluviais-semed.ts</code> (arquivo novo)</summary>
+
+```ts
+import type { RascunhoAtividade } from "../types";
+
+const activity = {
+  titulo: "Mapeamento de rotas fluviais para a SEMED",
+  categoria: "geoprocessamento",
+  periodo: "2023",
+  atuacao: "participacao",
+  papel: "Como voluntário, rastreei com GPS e mapeei no ArcGIS Pro as rotas dos barcos do transporte escolar, com coleta de dados em campo e visita às escolas municipais.",
+  descricao:
+    "Mapeamento das rotas dos barcos que levam os alunos, pela rede fluvial, às escolas da Secretaria Municipal de Educação (SEMED) de Manaus. O objetivo era medir as distâncias e o fluxo das rotas e dar base a cálculos como o efeito da cheia e da estiagem, o consumo de gasolina e a demanda de alunos transportados. O trabalho entregou o mapa e a base das rotas, os dados de campo e um relatório. A foto registra a visita à Escola Municipal Sílvio Romero, em junho de 2023.",
+  imagens: [
+    {
+      src: "/atividades/09-mapeamento-rotas-fluviais-semed/imagens/01-visita-escola-municipal-silvio-romero.webp",
+      alt: "Selfie em frente à Escola Municipal Sílvio Romero, uma casa de madeira com cerca colorida e a placa da escola.",
+      legenda: "Visita à Escola Municipal Sílvio Romero no mapeamento de rotas fluviais da SEMED, em 01/06/2023.",
+      width: 1600,
+      height: 1200,
+    },
+  ],
+  destaque: false,
+} satisfies RascunhoAtividade;
+
+export default activity;
+```
+
+</details>
+
+---
+
 ## 10. Pontos a confirmar antes de alimentar o sistema
 
-Nos blocos acima mantive os valores da documentação (período, atuação, destaque). Nas atividades 22 a 25 segui as sugestões dos `relatorio.md`, com três escolhas por cautela: o mapa de organização da Centenário ficou comentado (item 19), a prancha assinada do Dom Pedro I ficou fora do bloco (item 24) e a bacia do São Raimundo, que não tinha sugestão de destaque, ficou sem destaque por ser um rascunho (item 21). Nas atividades 26 a 28, as telas de Contratos usam dados simulados e o endereço da homologação ficou de fora (item 28). Os pontos abaixo pedem uma decisão sua antes de publicar.
+Nos blocos acima mantive os valores da documentação (período, atuação, destaque). Nas atividades 25 a 28 segui as sugestões dos `relatorio.md`, com três escolhas por cautela: o mapa de organização da Centenário ficou comentado (item 19), a prancha assinada do Dom Pedro I ficou fora do bloco (item 24) e a bacia do São Raimundo, que não tinha sugestão de destaque, ficou sem destaque por não ter versão final (item 21). Nas atividades 22 a 24, as telas de Contratos usam dados fictícios e o endereço da homologação ficou de fora (item 28). A foto do grupo da Centenário ficou comentada (item 43). Os pontos abaixo pedem uma decisão sua antes de publicar; os que você já respondeu em 17/12/2026 estão marcados como resolvidos.
 
 ### Herdados da documentação
 
@@ -2192,40 +2524,70 @@ O site só aceita imagens da pasta da própria atividade. Para reaproveitar uma 
 
 13. Os originais continuam nas pastas e somam cerca de **150 MB**; só o mapa administrativo tem quase 78 MB. Tudo o que está em `public/` é publicado com o site, e o GitHub recusa arquivos acima de 100 MB e alerta acima de 50 MB. As versões web (cerca de 4 MB no total) bastam para o site. Vale guardar os originais fora de `public/`, por exemplo numa pasta fora do repositório.
 
-### Novas atividades (22 a 25)
+### Projetos externos (25 a 28)
 
-14. **Arquivos novos e slugs.** As quatro atividades ainda não existem no site: é preciso criar `src/content/activities/<slug>.ts` com o bloco de cada uma. O site exige que as imagens fiquem em `/atividades/<slug>/`, com o slug igual ao nome do arquivo `.ts`. Nos blocos usei o nome das pastas como slug (`02-tcc-mineracao-ouro-humaita`, `03-diagnostico-comunidade-centenario`, `04-bacia-sao-raimundo` e `05-mapa-localizacao-app-dom-pedro-i`), o que passa na validação. Os `relatorio.md` sugerem slugs sem o número (`tcc-mineracao-ouro-humaita`, `diagnostico-socioambiental-centenario` e `mapa-localizacao-app-dom-pedro-i`); para usá-los, renomeie a pasta e troque o começo de cada `src`.
+14. **Arquivos novos e slugs.** As quatro atividades ainda não existem no site: é preciso criar `src/content/activities/<slug>.ts` com o bloco de cada uma. O site exige que as imagens fiquem em `/atividades/<slug>/`, com o slug igual ao nome do arquivo `.ts`. Nos blocos usei o nome das pastas como slug (`02-monografia-mineracao-ouro-humaita`, `03-diagnostico-comunidade-centenario`, `04-bacia-sao-raimundo` e `05-mapa-localizacao-app-dom-pedro-i`), o que passa na validação. Os `relatorio.md` sugerem slugs sem o número (`monografia-mineracao-ouro-humaita`, `diagnostico-socioambiental-centenario` e `mapa-localizacao-app-dom-pedro-i`); para usá-los, renomeie a pasta e troque o começo de cada `src`.
 15. **Documentos de referência dentro da pasta pública.** Tudo o que está em `public/` é publicado com o site. Os quatro `relatorio.md` ficariam abertos em `/atividades/0X-…/relatorio.md`, com pendências internas, o nome do cliente e o CREA do responsável técnico. Por decisão sua (17/12/2026), eles ficam nas pastas por enquanto, como parte do mapeamento das atividades internas e externas; tire-os de `public/` antes de publicar o site, por exemplo para `documentacao/referencias/`.
 16. **Categoria.** Os quatro trabalhos ficaram em `cartografia`. Para separar os acadêmicos, crie uma categoria nova (por exemplo, `academico`) em `CATEGORIAS`, no arquivo `src/content/types.ts`, e o rótulo correspondente em `categoryLabels`, no arquivo `src/app/page.tsx`. A prancha do Dom Pedro I não é acadêmica e continuaria em `cartografia`.
 17. **Largura das imagens.** O guia das pastas recomenda até 1600 px de largura, e 9 das 12 imagens novas passam disso: 7 têm 2048 px, uma tem 1895 px e uma tem 1678 px. Funcionam no site, mas pesam mais; se quiser seguir o guia, gere versões de 1600 px e atualize `width` e `height` nos blocos.
-18. **TCC (atividade 22).** Faltam a instituição, o curso, o orientador e o ano de defesa, que não constam no PDF. Confirme se a monografia já foi defendida e aprovada e se pode ser disponibilizada na íntegra (link do repositório ou PDF). A sigla da cooperativa de Humaitá aparece ora como COOPEMFAH, ora como COOPMEDH: confirme antes de citar. O texto tem erros de digitação e trechos repetidos, então qualquer citação literal precisa ser revista, e os mapas não têm numeração final no texto.
-19. **Centenário (atividade 23): autorização e sensibilidade.** O relatório tem 10 autores: confirme com eles, ou com o professor responsável, se o material pode ir para um portfólio pessoal e como creditar (o padrão é citar o relatório completo e marcar o que é seu). O mapa de organização marca cada casa de uma comunidade em disputa fundiária aberta; por isso ficou comentado no bloco, e o site usaria só o mapa de localização e o croqui até haver confirmação.
-20. **Centenário (atividade 23): datas e correções.** As datas do campo divergem dentro do relatório: 22 e 23/10/2024 na introdução, 21 a 25/10 nos procedimentos e 26 a 28/10 no diagnóstico do solo; por isso este relatório diz só "outubro de 2024". A numeração das figuras está quebrada na fonte, com duas Figuras 1 e duas Figuras 2. A nota dos dois mapas diz "pressumidos" (o certo é "presumidos"): corrija se puder gerar os mapas de novo. Se o relatório estiver num repositório da UFAM, vale pôr o link.
-21. **Bacia do São Raimundo (atividade 24): o rascunho.** O PDF não tem lista de autores; confirme a versão final com a autoria registrada antes de se declarar coautor. Na página 8 há três trechos com "xxxxx" no lugar do conteúdo, e há três chamadas a "Figura X". A Figura 7 repete a legenda da Figura 5 ("Uso do solo da bacia do São Raimundo em 2011"), quando deveria descrever o gráfico comparativo. Confirme também se o artigo foi publicado em periódico ou anais, para citar a referência completa. Até lá, a atividade fica sem destaque e não deve ir para o site.
-22. **Bacia do São Raimundo (atividade 24): números e citações.** A área da bacia aparece como 66,02 km² no texto, mas as classes de declividade somam 121,72 km² e a Tabela 1 soma 12.171,08 ha (121,71 km²); só os dois últimos batem entre si. As colunas de percentual da Tabela 1 estão trocadas entre 2011 e 2021: o texto e o gráfico da Figura 7 confirmam a ordem certa, usada na tabela da seção 8.3. No prognóstico, as classes 3 e 4 são atribuídas à Resolução CONAMA nº 430/2011, que trata de lançamento de efluentes; o enquadramento é da nº 357/2005. Uma norma estadual aparece como "(MANAUS, 2005)" no texto e como AMAZONAS, Decreto nº 28.678/2009, nas referências.
-23. **Bacia do São Raimundo (atividade 24): mapas e base legal das APPs.** Os quatro mapas trazem "Fonte: IBGE", mas o texto credita a SEMMAS (canais e APP) e o MapBiomas (uso do solo); o `relatorio.md` fala em três mapas, mas o erro está nos quatro. As legendas de 2011 e de 2021 usam nomes diferentes para as mesmas classes ("Área Urbanizada" e "Área Urbana", "Corpo D'água" e "Corpos D'água"), e a de 2021 escreve "Outras Áreas nao Florestadas", sem til. Segundo o `relatorio.md`, o artigo usa a Lei nº 9.433/1997 para dizer que as APPs não são respeitadas; essa é a lei da Política Nacional de Recursos Hídricos, e as faixas de APP ao longo de cursos d'água são definidas pelo Código Florestal (Lei nº 12.651/2012). Vale conferir a citação. Por fim, decida se os demais mapas do artigo (localização, elevação, declividade, setores censitários e enquadramento dos canais) também são seus: se forem, a sua parte passa a ser a cartografia do trabalho inteiro.
-24. **Dom Pedro I (atividade 25): assinatura e cliente.** A prancha completa traz a assinatura manuscrita do responsável técnico e o logotipo do cliente. O bloco usa só o recorte de detalhe, que não tem nenhum dos dois; para usar a prancha inteira no site, peça uma versão sem assinatura e mantenha a assinada no arquivo, fora do site. Confirme com o cliente ou com o responsável técnico se o trabalho pode aparecer em portfólio público. Por isso a descrição do bloco não cita o nome do cliente; o modelo de dados do site também não tem campo para cliente.
-25. **Dom Pedro I (atividade 25): autoria, precisão e finalidade.** A prancha não traz o seu nome: o campo "Elaboração cartográfica:" é seguido pelo bloco do responsável técnico. Para o portfólio, considere pedir uma linha de crédito numa próxima versão ou uma declaração do cliente. Os vértices foram definidos remotamente, sem levantamento em campo: descreva o produto como mapa de localização e evidência, sem termos que sugiram georreferenciamento certificado. Confirme também o ano (2025, inferido da ART AM20250512411), a leitura de que o loteamento avança sobre a APP e o empreendimento não, e a finalidade formal do mapa (licenciamento, regularização, defesa em processo ou instrução de projeto).
+18. **Monografia (atividade 25).** A instituição e o curso estão resolvidos: bacharelado em Geografia da UFAM, concluído em 2024. Faltam o nome de quem orientou e a data da defesa. Confirme também se a monografia pode ser disponibilizada na íntegra (link do repositório ou PDF). A sigla da cooperativa de Humaitá aparece ora como COOPEMFAH, ora como COOPMEDH: confirme antes de citar. O texto tem erros de digitação e trechos repetidos, então qualquer citação literal precisa ser revista, e os mapas não têm numeração final no texto.
+19. **Centenário (atividade 26): autorização e sensibilidade.** O artigo é público, com DOI e licença Creative Commons BY-NC-ND: a referência, os resultados e o mapa de localização podem ser citados com crédito aos cinco autores. O croqui, atribuído a você no relatório de 2024, já está no site do currículo. O que segue pendente é o mapa de organização: ele marca cada casa de uma comunidade em disputa fundiária aberta e não saiu no artigo; por isso continua comentado no bloco. Este relatório não cita as empresas mencionadas no artigo.
+20. **Centenário (atividade 26): datas e correções.** As datas do campo estão resolvidas: o artigo informa 21 a 24/10/2024, e as fotos, de 22 e 23/10, cabem nesse período (item 43). O relatório de 2024 trazia três versões (22 e 23, 21 a 25 e 26 a 28/10). A nota dos dois mapas diz "pressumidos" (o certo é "presumidos"), e o mapa de localização saiu assim no artigo: corrija se puder gerar os mapas de novo para o site. Se o relatório estiver num repositório da UFAM, vale pôr o link.
+21. **Bacia do São Raimundo (atividade 27): situação do texto.** Resolvido: não há versão final, então o relatório apresenta o trabalho como "trabalho da graduação em coautoria", e não como artigo. Os coautores autorizaram a publicação no portfólio. O rascunho continua com falhas, o que impede divulgar o PDF: não tem lista de autores, há três trechos com "xxxxx" na página 8, três chamadas a "Figura X", e a Figura 7 repete a legenda da Figura 5. A atividade segue sem destaque.
+22. **Bacia do São Raimundo (atividade 27): números e citações.** A área da bacia aparece como 66,02 km² no texto, mas as classes de declividade somam 121,72 km² e a Tabela 1 soma 12.171,08 ha (121,71 km²); só os dois últimos batem entre si. As colunas de percentual da Tabela 1 estão trocadas entre 2011 e 2021: o texto e o gráfico da Figura 7 confirmam a ordem certa, usada na tabela da seção 9.3. No prognóstico, as classes 3 e 4 são atribuídas à Resolução CONAMA nº 430/2011, que trata de lançamento de efluentes; o enquadramento é da nº 357/2005. Uma norma estadual aparece como "(MANAUS, 2005)" no texto e como AMAZONAS, Decreto nº 28.678/2009, nas referências.
+23. **Bacia do São Raimundo (atividade 27): mapas e base legal das APPs.** Os quatro mapas trazem "Fonte: IBGE", mas o texto credita a SEMMAS (canais e APP) e o MapBiomas (uso do solo); o `relatorio.md` fala em três mapas, mas o erro está nos quatro. As legendas de 2011 e de 2021 usam nomes diferentes para as mesmas classes ("Área Urbanizada" e "Área Urbana", "Corpo D'água" e "Corpos D'água"), e a de 2021 escreve "Outras Áreas nao Florestadas", sem til. Segundo o `relatorio.md`, o artigo usa a Lei nº 9.433/1997 para dizer que as APPs não são respeitadas; essa é a lei da Política Nacional de Recursos Hídricos, e as faixas de APP ao longo de cursos d'água são definidas pelo Código Florestal (Lei nº 12.651/2012). Vale conferir a citação. Por fim, decida se os demais mapas do artigo (localização, elevação, declividade, setores censitários e enquadramento dos canais) também são seus: se forem, a sua parte passa a ser a cartografia do trabalho inteiro.
+24. **Dom Pedro I (atividade 28): assinatura e cliente.** A prancha completa traz a assinatura manuscrita do responsável técnico e o logotipo do cliente. O bloco usa só o recorte de detalhe, que não tem nenhum dos dois; para usar a prancha inteira no site, peça uma versão sem assinatura e mantenha a assinada no arquivo, fora do site. Resolvido: o mapa pode ser publicado no portfólio, nessa versão sem assinatura. A descrição do bloco não cita o nome do cliente; o modelo de dados do site também não tem campo para cliente.
+25. **Dom Pedro I (atividade 28): autoria, precisão e finalidade.** A prancha não traz o seu nome: o campo "Elaboração cartográfica:" é seguido pelo bloco do responsável técnico. Para o portfólio, considere pedir uma linha de crédito numa próxima versão ou uma declaração do cliente. Os vértices foram definidos remotamente, sem levantamento em campo: descreva o produto como mapa de localização e evidência, sem termos que sugiram georreferenciamento certificado. Confirme também o ano (2025, inferido da ART AM20250512411), a leitura de que o loteamento avança sobre a APP e o empreendimento não, e a finalidade formal do mapa (licenciamento, regularização, defesa em processo ou instrução de projeto).
 
-### Migração para a web (26 a 28)
+### Migração para a web (22 a 24)
 
 26. **Arquivos novos.** As três atividades ainda não existem no site. É preciso criar `src/content/activities/<slug>.ts` com o bloco de cada uma: `06-paineis-politicas-educacionais`, `07-padrao-minimo-ambientes-escolares` e `08-gestao-de-contratos-detin`, iguais ao nome das pastas. Na atividade 10 (Avaliação Contínua), o bloco mudou só no `papel`, que agora cita a migração para a web.
 27. **ProjectFlow desalinhado com a situação real.** O ProjectFlow marca a Recomposição e a Escola das Adolescências como "Concluído" (100%) e "No ar". As versões web, porém, estão em desenvolvimento, e o Power BI continua sendo o oficial. A Avaliação Contínua aparece como "Não iniciado" (0%), embora a migração já esteja em andamento. No Padrão Mínimo, o README do repositório ainda diz "Fase 0 (ambiente) pronta", enquanto o ProjectFlow mostra 82%. Vale alinhar os três registros.
-28. **Dados simulados e endereços.** As telas de Contratos e a do modelo SEDUC do Padrão Mínimo têm dados simulados, e as legendas avisam. Em Contratos, mantenha as telas simuladas mesmo depois da produção, porque os dados reais têm empresas, valores e nomes de fiscais. No Padrão Mínimo, quando o site estiver pronto, vale trocar a tela do modelo SEDUC por uma captura com dados reais (as do protótipo de 18/11 já são reais). O endereço da homologação de Contratos não aparece no relatório nem no bloco. O da central de painéis (9.1) aparece só no texto do relatório: se ela não deve circular antes da validação, tire-o também.
-29. **Sem imagem do sistema antigo de Contratos.** Não há captura da tela em Apps Script. Para mostrar o "antes", como na atividade 27, capture uma tela com dados de teste.
+28. **Dados fictícios e endereços.** As telas de Contratos e a do modelo SEDUC do Padrão Mínimo têm dados fictícios, e as legendas avisam. Em Contratos, mantenha as telas com dados fictícios mesmo depois da produção, porque os dados reais têm empresas, valores e nomes de fiscais. No Padrão Mínimo, quando o site estiver pronto, vale trocar a tela do modelo SEDUC por uma captura com dados reais (as do protótipo de 18/11 já são reais). O endereço da homologação de Contratos não aparece no relatório nem no bloco. O da central de painéis (8.1) aparece só no texto do relatório: se ela não deve circular antes da validação, tire-o também.
+29. **Sem imagem do sistema antigo de Contratos.** Não há captura da tela em Apps Script. Para mostrar o "antes", como na atividade 23, capture uma tela com dados de teste.
 30. **Capturas repetidas na pasta 06.** A pasta tem duas rodadas de captura. As quatro de 958 px são da rodada anterior, repetem números de outras e duas delas usam o número 07: `03-recomposicao-progressao-indicadores`, `06-adolescencias-nivel-por-coordenadoria`, `07-adolescencias-clubes` e `08-avaliacoes-continuas-power-bi-antes`. A `07-avaliacoes-continuas-power-bi-antes`, de 1527 px, mostra o mesmo painel da seção 6.2. Nenhuma delas está no relatório nem no bloco: vale apagá-las ou tirá-las de `public/`.
 31. **Captura do README do Padrão Mínimo.** O arquivo `07-padrao-minimo-ambientes-escolares/imagens/01-repositorio-readme.webp` mostra só o texto do repositório, não o painel, e traz um caminho de pasta do computador. Ficou fora do relatório e do bloco: vale apagá-lo.
 32. **Anotações das pastas 06 a 08.** Os três `imagens.md` foram escritos antes destas imagens: o do 08 ainda diz que não há imagem, e o do 07, que falta a captura do painel. Eles também citam a conta do repositório e quem aparece como responsável no ProjectFlow, informações que este relatório não usa. Por decisão sua (17/12/2026), ficam nas pastas por enquanto, como parte do mapeamento; antes de publicar o site, mova-os para `documentacao/` ou apague-os.
+
+### Separação e tags (todas as atividades)
+
+33. **Programas de SIG da SEDUC.** Resolvido: os mapas e as bases da SEDUC foram feitos no QGIS, com uma exceção: no mapeamento das escolas da capital e do interior (15), usei Google Earth, ArcGIS Pro, PostgreSQL e GeoServer. Na atividade 14, a ferramenta usada para localizar e conferir as escolas foi o `Google Earth Engine`, que substitui o `Google Maps`. Na atividade 26, a tag `Google Maps` fica, porque o artigo publicado cita o aplicativo na coleta de coordenadas por celular.
+34. **SQL no GeoServer.** Nas atividades 6 e 16, as tags `PostgreSQL`, `PostGIS` e `SQL` vêm do currículo ("armazenamento e consulta de bases cartográficas no PostgreSQL com PostGIS"). Confirme se a base do GeoServer está mesmo num banco PostGIS e se você escreveu consultas SQL nela.
+35. **DAX e Power Query nos painéis do Power BI.** Nas atividades 12 e 13, as medidas DAX e o Power Query estão documentados no inventário do `.pbix` feito para a migração. Nas atividades 10 e 11, `DAX` e `Power Query (M)` foram atribuídos por serem painéis do Power BI: confirme. Na atividade 10, a tag `Desenvolvimento web` se refere à migração em andamento.
+36. **BI Dados Educacionais (atividade 9).** Resolvido: Power BI, com Power Query, DAX, Python e SQL.
+37. **Sensoriamento remoto nos Estudos Espaciais (atividade 8).** O relatório fala em "levantamento detalhado da vegetação", sem dizer o método. A tag supõe análise de imagens: confirme.
+38. **SIG dos trabalhos externos.** Resolvido: QGIS na monografia (25), na Centenário (26) e na bacia do São Raimundo (27); QGIS e ArcGIS Pro no Dom Pedro I (28); ArcGIS Pro na SEMED (29). A ortofoto do Dom Pedro I chegou pronta, e o relatório deixou de dizer que você a processou.
+39. **O site ainda não tem tags nem origem.** O modelo de dados (`src/content/types.ts`) não tem campo para tags nem para separar interno e externo, e por isso os blocos "Dados prontos para o sistema" não mudaram. Para levar a separação e as tags ao site, seria preciso criar os campos (por exemplo, `origem: "interno" | "externo"` e `tags: { tipo, aplicativos, linguagens }`), os filtros e a validação.
+
+### Fotos de campo e SEMED (atividades 26 e 29)
+
+40. **SEMED (atividade 29): dados da atividade.** Resolvido o objetivo, a sua tarefa, os programas e as entregas. Na pasta ainda há só a foto: se você tiver o mapa das rotas, ele é a melhor imagem para o site. O mês de início e o de fim, em 2023, não estão registrados.
+41. **SEMED (atividade 29): vínculo.** Resolvido: trabalho voluntário, em 2023. O município, Manaus, vem dos dados do currículo.
+42. **SEMED (atividade 29): a foto.** É uma selfie, espelhada na versão web para a placa ficar legível. Duas pessoas aparecem ao fundo, de longe: uma funcionária da escola e uma pessoa na janela. Para o site, considere um recorte ou outra foto do campo, se preferir não mostrar terceiros.
+43. **Centenário (atividade 26): fotos de campo.** A foto do grupo mostra moradores da comunidade, entre eles crianças, ao lado da equipe da UFAM, numa comunidade em disputa fundiária. No relatório ela entra como registro do campo; no bloco do site ficou comentada, como o mapa de organização (item 19): só a publique com a autorização da comunidade e dos coautores. A foto da saída de campo, tirada de costas, não identifica ninguém e entrou no bloco, com a sua confirmação. Pelos metadados, as fotos são de 22/10/2024 (saída) e 23/10/2024 (grupo), dentro do período de campo informado no artigo (item 20). As versões web foram geradas sem os metadados, porque a foto do grupo trazia a localização GPS.
+
+### Artigo da Centenário (atividade 26)
+
+44. **Erros no artigo publicado.** Vale avisar os coautores e avaliar um pedido de errata à revista:
+    - as *keywords* em inglês são de outro trabalho ("Health management. Networked health. Territorialization."), o que atrapalha a indexação;
+    - o título em espanhol repete "la comunidad";
+    - a página 15 põe a comunidade na margem direita do rio Amazonas, mas a página 12 e o mapa indicam a margem esquerda;
+    - os sinais das faixas extremas estão trocados na Tabela 01 ("≥ 1970" e "≤ 2020"), na Figura 06 ("≥17" e "≤68") e na Figura 09 ("≤70");
+    - a legenda da Figura 09, que é a pirâmide etária, repete a da Figura 08;
+    - os percentuais das Figuras 06, 07 e 08 parecem calculados sobre 28 respostas, e não sobre os 26 formulários citados no texto.
+45. **Figura 02 do artigo.** O croqui esquemático das tensões territoriais é creditado a "os autores". Se foi você quem fez, vale acrescentá-lo às imagens e à sua atuação; este relatório não o atribui a você.
+46. **Pasta `centenario-atualizado`.** As três imagens são cópias idênticas das que já estão em `03-diagnostico-comunidade-centenario`. O `relatorio.md` foi escrito a partir da versão anônima enviada para avaliação e ficou desatualizado: fala em três autores, em artigo submetido e em artigo sem mapa. Os dados da seção 9.2 vêm do artigo publicado. Como tudo em `public/` vai para o site, vale apagar a pasta ou movê-la para `documentacao/`, junto com os outros `relatorio.md` (item 15).
 
 ---
 
 ## 11. Como alimentar o sistema
 
 1. Decida os pontos da seção 10 que mudam período, atuação ou destaque.
-2. Nas atividades 1 a 21, abra `src/content/activities/<slug>.ts` e substitua o conteúdo pelo bloco **"Dados prontos para o sistema"** da atividade, ajustando o que tiver decidido. Nas atividades 22 a 28, crie o arquivo com o nome indicado no bloco e cole o conteúdo; a lista de atividades do site é gerada de novo a cada `npm run dev` ou `npm run build`.
-3. As imagens dos blocos já estão nas pastas em versão web (`.webp`) com as dimensões reais declaradas: 1600 px de largura nas atividades 1 a 21, de 1298 a 2048 px nas atividades 22 a 25 e de 390 a 1600 px nas atividades 26 a 28. A partir da 22, as imagens ficam na subpasta `imagens/`. Os originais não precisam ser referenciados.
-4. Rode `npm run build` (ou `npm run dev`). A validação interrompe o build se faltar um campo, se a categoria ou a atuação não existir, se a descrição não tiver de 2 a 5 frases ou se uma imagem estiver fora da pasta da atividade.
-5. Atenção ao escrever descrições novas: a validação conta frases pelos pontos finais, então números com ponto (como "1.412", "1:1.300" ou "coleção 6.0"), abreviações com ponto (como "Eng.") ou nomes com ponto (como "Next.js" ou ".pbix") contam como frases a mais. Nos blocos deste relatório, números com ponto ficaram só nas legendas, que não passam por essa contagem.
+2. Nas atividades 1 a 21, abra `src/content/activities/<slug>.ts` e substitua o conteúdo pelo bloco **"Dados prontos para o sistema"** da atividade, ajustando o que tiver decidido. Nas atividades 22 a 29 (as três migrações e os cinco projetos externos), crie o arquivo com o nome indicado no bloco e cole o conteúdo; a lista de atividades do site é gerada de novo a cada `npm run dev` ou `npm run build`.
+3. As imagens dos blocos já estão nas pastas em versão web (`.webp`) com as dimensões reais declaradas: 1600 px de largura nas atividades 1 a 21, de 390 a 1600 px nas atividades 22 a 24 e de 1298 a 2048 px nas atividades 25 a 29. A partir da 22, as imagens ficam na subpasta `imagens/`. Os originais não precisam ser referenciados.
+4. As tags e a separação entre internos e externos ainda não vão para o site: veja o item 39 da seção 10.
+5. Rode `npm run build` (ou `npm run dev`). A validação interrompe o build se faltar um campo, se a categoria ou a atuação não existir, se a descrição não tiver de 2 a 5 frases ou se uma imagem estiver fora da pasta da atividade.
+6. Atenção ao escrever descrições novas: a validação conta frases pelos pontos finais, então números com ponto (como "1.412", "1:1.300" ou "coleção 6.0"), DOIs (por isso o da atividade 26 está no `papel`), abreviações com ponto (como "Eng.") ou nomes com ponto (como "Next.js" ou ".pbix") contam como frases a mais. Nos blocos deste relatório, números com ponto ficaram só nas legendas, que não passam por essa contagem.
 
 ---
 
@@ -2257,28 +2619,7 @@ O site só aceita imagens da pasta da própria atividade. Para reaproveitar uma 
 
 As versões web foram geradas em WebP (qualidade 90), com fundo branco e largura máxima de 1600 px, conforme o guia das pastas.
 
-### Imagens das atividades 22 a 25
-
-Estas imagens chegaram prontas, em WebP, e não têm originais nas pastas.
-
-| Atividade (pasta) | Arquivo | Dimensões | Tamanho | No bloco do site |
-| --- | --- | --- | ---: | --- |
-| 02-tcc-mineracao-ouro-humaita | `imagens/01-ocorrencia-atividade-aurifera-amazonas.webp` | 2048 × 1448 | 254 KB | Sim |
-| 02-tcc-mineracao-ouro-humaita | `imagens/02-localizacao-humaita.webp` | 2048 × 1448 | 272 KB | Sim |
-| 02-tcc-mineracao-ouro-humaita | `imagens/03-processos-auriferos-2010-2024.webp` | 2048 × 1448 | 261 KB | Sim (capa) |
-| 03-diagnostico-comunidade-centenario | `imagens/01-localizacao-comunidade-centenario.webp` | 2048 × 1448 | 579 KB | Sim (capa enquanto o mapa de organização estiver comentado) |
-| 03-diagnostico-comunidade-centenario | `imagens/02-organizacao-comunidade-centenario.webp` | 2048 × 1448 | 696 KB | Comentada (item 19) |
-| 03-diagnostico-comunidade-centenario | `imagens/03-croqui-manual-comunidade-centenario.webp` | 1678 × 1175 | 345 KB | Sim |
-| 04-bacia-sao-raimundo | `imagens/01-ordem-de-canais-bacia-sao-raimundo.webp` | 1298 × 921 | 130 KB | Sim |
-| 04-bacia-sao-raimundo | `imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp` | 1600 × 1131 | 140 KB | Sim |
-| 04-bacia-sao-raimundo | `imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp` | 2048 × 1448 | 196 KB | Sim |
-| 04-bacia-sao-raimundo | `imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp` | 1298 × 921 | 128 KB | Sim (capa) |
-| 05-mapa-localizacao-app-dom-pedro-i | `imagens/01-prancha-mapa-de-localizacao.webp` | 2048 × 1447 | 680 KB | Não: tem assinatura e logotipo (item 24) |
-| 05-mapa-localizacao-app-dom-pedro-i | `imagens/02-detalhe-vertices-e-app.webp` | 1895 × 1438 | 450 KB | Sim (capa) |
-
-As 12 imagens somam cerca de 4,0 MB.
-
-### Imagens das atividades 26 a 28
+### Imagens das atividades 22 a 24 (migração para a web)
 
 As imagens da pasta 06 já estavam na pasta, capturadas da central publicada. As das pastas 07 e 08 foram geradas para este relatório a partir das telas dos protótipos e das referências de cada projeto (em `D:\repositorio\projetos`), em WebP (qualidade 85) e com no máximo 1600 px de largura. As duas telas de celular foram cortadas na primeira tela.
 
@@ -2293,11 +2634,35 @@ As imagens da pasta 06 já estavam na pasta, capturadas da central publicada. As
 | 07-padrao-minimo-ambientes-escolares | `imagens/03-prototipo-resumo-da-coleta.webp` | 1440 × 1573 | 106 KB | FigCraft, `proposta-v6/png/01 Resumo da coleta.png` | Sim (capa) |
 | 07-padrao-minimo-ambientes-escolares | `imagens/04-prototipo-escolas.webp` | 1440 × 1489 | 97 KB | FigCraft, `proposta-v6/png/10 Escolas.png` | Sim |
 | 07-padrao-minimo-ambientes-escolares | `imagens/05-prototipo-celular-ambientes.webp` | 390 × 1230 | 37 KB | FigCraft, `proposta-v6/png/18 Celular · Ambientes.png` (sem o rodapé) | Sim |
-| 07-padrao-minimo-ambientes-escolares | `imagens/06-modelo-seduc-resumo.webp` | 1440 × 1550 | 142 KB | `modelo-seduc/capturas/geral-resumo.png` (dados simulados) | Sim |
+| 07-padrao-minimo-ambientes-escolares | `imagens/06-modelo-seduc-resumo.webp` | 1440 × 1550 | 142 KB | `modelo-seduc/capturas/geral-resumo.png` (dados fictícios) | Sim |
 | 08-gestao-de-contratos-detin | `imagens/01-entrar.webp` | 1440 × 1000 | 34 KB | FigCraft, `png/01 Entrar.png` | Sim |
-| 08-gestao-de-contratos-detin | `imagens/02-dashboard-visao-geral.webp` | 1440 × 1180 | 105 KB | FigCraft, `png/06 Visão geral` (dados simulados) | Sim (capa) |
-| 08-gestao-de-contratos-detin | `imagens/03-contrato-com-termos-aditivos.webp` | 1440 × 1816 | 171 KB | FigCraft, `png/15 Contrato aberto com os termos aditivos` (dados simulados) | Sim |
-| 08-gestao-de-contratos-detin | `imagens/04-liquidacoes-e-pagamentos.webp` | 1440 × 1480 | 164 KB | FigCraft, `png/33 Liquidações e pagamentos` (dados simulados) | Sim |
-| 08-gestao-de-contratos-detin | `imagens/05-celular-dashboard.webp` | 390 × 844 | 20 KB | FigCraft, `png/64 Celular · Visão geral` (primeira tela, dados simulados) | Sim |
+| 08-gestao-de-contratos-detin | `imagens/02-dashboard-visao-geral.webp` | 1440 × 1180 | 105 KB | FigCraft, `png/06 Visão geral` (dados fictícios) | Sim (capa) |
+| 08-gestao-de-contratos-detin | `imagens/03-contrato-com-termos-aditivos.webp` | 1440 × 1816 | 171 KB | FigCraft, `png/15 Contrato aberto com os termos aditivos` (dados fictícios) | Sim |
+| 08-gestao-de-contratos-detin | `imagens/04-liquidacoes-e-pagamentos.webp` | 1440 × 1480 | 164 KB | FigCraft, `png/33 Liquidações e pagamentos` (dados fictícios) | Sim |
+| 08-gestao-de-contratos-detin | `imagens/05-celular-dashboard.webp` | 390 × 844 | 20 KB | FigCraft, `png/64 Celular · Visão geral` (primeira tela, dados fictícios) | Sim |
 
 As 15 imagens somam cerca de 1,3 MB. Ficaram fora do relatório as capturas repetidas da pasta 06 (item 30) e a do README do Padrão Mínimo (item 31).
+
+### Imagens das atividades 25 a 29 (projetos externos)
+
+Os mapas e o croqui chegaram prontos, em WebP, e não têm originais nas pastas. As três fotos de campo (atividades 26 e 29) chegaram em JPEG, tiradas com celular, e foram convertidas para WebP (qualidade 85, 1600 px de largura), sem os metadados; a selfie da SEMED foi espelhada. Os originais das fotos também não ficaram nas pastas.
+
+| Atividade (pasta) | Arquivo | Dimensões | Tamanho | No bloco do site |
+| --- | --- | --- | ---: | --- |
+| 02-monografia-mineracao-ouro-humaita | `imagens/01-ocorrencia-atividade-aurifera-amazonas.webp` | 2048 × 1448 | 254 KB | Sim |
+| 02-monografia-mineracao-ouro-humaita | `imagens/02-localizacao-humaita.webp` | 2048 × 1448 | 272 KB | Sim |
+| 02-monografia-mineracao-ouro-humaita | `imagens/03-processos-auriferos-2010-2024.webp` | 2048 × 1448 | 261 KB | Sim (capa) |
+| 03-diagnostico-comunidade-centenario | `imagens/01-localizacao-comunidade-centenario.webp` | 2048 × 1448 | 579 KB | Sim (capa enquanto o mapa de organização estiver comentado) |
+| 03-diagnostico-comunidade-centenario | `imagens/02-organizacao-comunidade-centenario.webp` | 2048 × 1448 | 696 KB | Comentada (item 19) |
+| 03-diagnostico-comunidade-centenario | `imagens/03-croqui-manual-comunidade-centenario.webp` | 1678 × 1175 | 345 KB | Sim |
+| 03-diagnostico-comunidade-centenario | `imagens/04-saida-de-campo-ufam.webp` | 1600 × 1200 | 428 KB | Sim |
+| 03-diagnostico-comunidade-centenario | `imagens/05-equipe-e-moradores-comunidade-centenario.webp` | 1600 × 1200 | 460 KB | Comentada (item 43) |
+| 04-bacia-sao-raimundo | `imagens/01-ordem-de-canais-bacia-sao-raimundo.webp` | 1298 × 921 | 130 KB | Sim |
+| 04-bacia-sao-raimundo | `imagens/02-uso-do-solo-2011-bacia-sao-raimundo.webp` | 1600 × 1131 | 140 KB | Sim |
+| 04-bacia-sao-raimundo | `imagens/03-uso-do-solo-2021-bacia-sao-raimundo.webp` | 2048 × 1448 | 196 KB | Sim |
+| 04-bacia-sao-raimundo | `imagens/04-uso-do-solo-app-bacia-sao-raimundo.webp` | 1298 × 921 | 128 KB | Sim (capa) |
+| 05-mapa-localizacao-app-dom-pedro-i | `imagens/01-prancha-mapa-de-localizacao.webp` | 2048 × 1447 | 680 KB | Não: tem assinatura e logotipo (item 24) |
+| 05-mapa-localizacao-app-dom-pedro-i | `imagens/02-detalhe-vertices-e-app.webp` | 1895 × 1438 | 450 KB | Sim (capa) |
+| 09-mapeamento-rotas-fluviais-semed | `imagens/01-visita-escola-municipal-silvio-romero.webp` | 1600 × 1200 | 431 KB | Sim (capa) |
+
+As 15 imagens somam cerca de 5,3 MB. O mapa `01-localizacao-comunidade-centenario.webp` é o mesmo publicado no artigo como Figura 03.
