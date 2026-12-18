@@ -7,7 +7,7 @@ Texto do pedido que deu início ao site, copiado como foi escrito. Única mudan�
 - Etapa 1 feita: [DESIGN-NOTES.md](../DESIGN-NOTES.md).
 - Etapa 2 feita: [INVENTARIO.md](INVENTARIO.md), com as lacunas a responder.
 - Etapa 3 feita: [PROPOSTA.md](PROPOSTA.md), aguardando aprovação.
-- Etapa 4: só depois da aprovação da proposta e das respostas às lacunas.
+- Etapa 4: plano em [PLANO-DE-IMPLEMENTACAO.md](PLANO-DE-IMPLEMENTACAO.md); começa depois da aprovação da proposta e das respostas às lacunas.
 
 ---
 
